@@ -13,26 +13,26 @@ const CATEGORY_STROKE: Record<CategoryKind, string> = {
   symbols: '#c48f1d',
 };
 
-function ColorPill({ color }: { color: FlagColor }) {
+function ColorSwatch({ color, size = 'md' }: { color: FlagColor; size?: 'sm' | 'md' }) {
   const meta = COLOR_META[color];
+  const sizeClass = size === 'sm' ? 'w-3 h-3 sm:w-3.5 sm:h-3.5' : 'w-4 h-4 sm:w-[18px] sm:h-[18px]';
   return (
-    <span className="inline-flex items-center gap-1.5 rounded-full bg-[#fffdf9] border border-[#d8cdba] px-2.5 py-0.5 text-[11px] sm:text-xs font-semibold text-[#22201d] shadow-2xs whitespace-nowrap">
-      <span
-        className="w-2.5 h-2.5 rounded-full shrink-0"
-        style={{
-          backgroundColor: meta.hex,
-          border: meta.borderHex ? `1px solid ${meta.borderHex}` : '1px solid rgba(0,0,0,0.14)',
-        }}
-      />
-      {meta.tr}
-    </span>
+    <span
+      title={meta.tr}
+      aria-label={meta.tr}
+      className={`${sizeClass} inline-block rounded-full shrink-0 shadow-2xs`}
+      style={{
+        backgroundColor: meta.hex,
+        border: meta.borderHex ? `1.5px solid ${meta.borderHex}` : '1px solid rgba(0,0,0,0.16)',
+      }}
+    />
   );
 }
 
 function LayoutPill({ layout }: { layout: Layout }) {
   return (
-    <span className="inline-flex items-center gap-1 rounded-full bg-[#edf3f9] border border-[#c3d5e8] px-2.5 py-0.5 text-[11px] sm:text-xs font-semibold text-[#233b54] shadow-2xs whitespace-nowrap">
-      <LayoutGrid className="w-3 h-3 text-[#4b6f94] shrink-0" />
+    <span className="inline-flex items-center gap-1 rounded-full bg-[#edf3f9] border border-[#c3d5e8] px-2 sm:px-2.5 py-0.5 text-[10px] sm:text-xs font-semibold text-[#233b54] shadow-2xs whitespace-nowrap">
+      <LayoutGrid className="w-2.5 h-2.5 sm:w-3 sm:h-3 text-[#4b6f94] shrink-0" />
       {LAYOUT_LABELS[layout]}
     </span>
   );
@@ -40,8 +40,8 @@ function LayoutPill({ layout }: { layout: Layout }) {
 
 function SymbolPill({ symbol }: { symbol: FlagSymbol }) {
   return (
-    <span className="inline-flex items-center gap-1 rounded-full bg-[#fdf4da] border border-[#e7cc7e] px-2.5 py-0.5 text-[11px] sm:text-xs font-semibold text-[#6b4d08] shadow-2xs whitespace-nowrap">
-      <Sparkles className="w-3 h-3 text-[#b8820d] shrink-0" />
+    <span className="inline-flex items-center gap-1 rounded-full bg-[#fdf4da] border border-[#e7cc7e] px-2 sm:px-2.5 py-0.5 text-[10px] sm:text-xs font-semibold text-[#6b4d08] shadow-2xs whitespace-nowrap">
+      <Sparkles className="w-2.5 h-2.5 sm:w-3 sm:h-3 text-[#b8820d] shrink-0" />
       {SYMBOL_LABELS[symbol]}
     </span>
   );
@@ -53,7 +53,7 @@ function StackedAttributeRows({ flag }: { flag: Flag }) {
       {/* Row 1: Colors */}
       <div className="flex flex-wrap items-center gap-1.5">
         {flag.colors.map((c) => (
-          <ColorPill key={c} color={c} />
+          <ColorSwatch key={c} color={c} />
         ))}
       </div>
 
@@ -73,8 +73,8 @@ function StackedAttributeRows({ flag }: { flag: Flag }) {
         </div>
       ) : (
         <div className="flex flex-col items-start gap-1 pt-0.5">
-          <div className="w-20 h-[1.5px] rounded-full bg-[#d8644f]" />
-          <span className="inline-flex items-center rounded-full bg-[#fbeae5] border border-[#e7bcb1] px-2.5 py-0.5 text-[11px] sm:text-xs font-semibold text-[#a83622] whitespace-nowrap">
+          <div className="w-16 sm:w-20 h-[1.5px] rounded-full bg-[#d8644f]" />
+          <span className="inline-flex items-center rounded-full bg-[#fbeae5] border border-[#e7bcb1] px-2 sm:px-2.5 py-0.5 text-[10px] sm:text-xs font-semibold text-[#a83622] whitespace-nowrap">
             Sembol yok
           </span>
         </div>
@@ -92,12 +92,21 @@ function CategoryBadgeStack({
   shared: SharedFeatures;
   align: 'left' | 'right' | 'center';
 }) {
+  if (kind === 'colors') {
+    return (
+      <div className="inline-flex flex-wrap items-center gap-1.5 rounded-full bg-[#fffdf9] border border-[#d8cdba] px-2 py-1 shadow-2xs">
+        {shared.colors.map((c) => (
+          <ColorSwatch key={c} color={c} size="sm" />
+        ))}
+      </div>
+    );
+  }
+
   const alignClass =
     align === 'right' ? 'items-end' : align === 'center' ? 'items-center' : 'items-start';
 
   return (
     <div className={`flex flex-col gap-1 ${alignClass}`}>
-      {kind === 'colors' && shared.colors.map((c) => <ColorPill key={c} color={c} />)}
       {kind === 'layouts' && shared.layouts.map((l) => <LayoutPill key={l} layout={l} />)}
       {kind === 'symbols' && shared.symbols.map((s) => <SymbolPill key={s} symbol={s} />)}
     </div>
@@ -130,23 +139,18 @@ function FlagNodeRow({
 
   return (
     <div
-      className={`relative z-10 grid grid-cols-[minmax(0,1fr)_148px_minmax(0,1fr)] sm:grid-cols-[minmax(0,1fr)_172px_minmax(0,1fr)] items-center gap-3 sm:gap-4 ${
+      className={`relative z-10 grid grid-cols-[minmax(0,1fr)_120px_minmax(0,1fr)] sm:grid-cols-[minmax(0,1fr)_172px_minmax(0,1fr)] items-center gap-2 sm:gap-4 ${
         animated ? 'animate-chain-node' : ''
       }`}
     >
-      {/* Left column: Role label & status */}
-      <div className="flex flex-col items-end text-right gap-1 pr-1">
+      {/* Left column: Role label */}
+      <div className="flex flex-col items-end text-right gap-1 sm:pr-1">
         <span
-          className={`inline-flex items-center gap-1 text-[10px] sm:text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full ${badgeStyle}`}
+          className={`inline-flex items-center gap-1 text-[10px] sm:text-[11px] font-bold uppercase tracking-wider px-2 sm:px-2.5 py-0.5 rounded-full ${badgeStyle}`}
         >
           {isTarget && <FlagIcon className="w-3 h-3" />}
           {badgeLabel}
         </span>
-        {isCurrent && (
-          <span className="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-[#e6f3eb] text-[#215e3a] border border-[#b9dec6]">
-            Şu an buradasın
-          </span>
-        )}
       </div>
 
       {/* Center column: Sleek Flag Card */}
@@ -179,7 +183,7 @@ function FlagNodeRow({
       </div>
 
       {/* Right column: 3 stacked category rows */}
-      <div className="pl-1">
+      <div className="sm:pl-1">
         <StackedAttributeRows flag={flag} />
       </div>
     </div>
@@ -203,7 +207,7 @@ function LinkedArcConnector({ shared }: { shared: SharedFeatures }) {
 
   return (
     <div className="relative z-0 flex justify-center">
-      <div className="relative w-[148px] sm:w-[172px] h-[108px]">
+      <div className="relative w-[120px] sm:w-[172px] h-[108px]">
         {/* Left badge anchored tightly next to the left curve */}
         {leftKind && (
           <div className="absolute right-[calc(100%-16px)] top-1/2 -translate-y-1/2 animate-chain-badge">
@@ -299,7 +303,7 @@ function LinkedArcConnector({ shared }: { shared: SharedFeatures }) {
 function PendingDashedConnector() {
   return (
     <div className="relative z-0 flex justify-center">
-      <div className="relative w-[148px] sm:w-[172px] h-[112px]">
+      <div className="relative w-[120px] sm:w-[172px] h-[112px]">
         <svg
           viewBox="0 0 172 112"
           preserveAspectRatio="none"

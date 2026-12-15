@@ -24,19 +24,14 @@ export function FeatureBadges({
         return (
           <span
             key={`color-${color}`}
-            className={`inline-flex items-center gap-1.5 rounded-full bg-[#f6f1e7] border border-[#dfd5c2] text-[#22201d] font-medium ${
-              compact ? 'px-2 py-0.5 text-[11px]' : 'px-2.5 py-0.5 text-xs'
-            }`}
-          >
-            <span
-              className="w-2.5 h-2.5 rounded-full shrink-0"
-              style={{
-                backgroundColor: meta.hex,
-                border: meta.borderHex ? `1px solid ${meta.borderHex}` : '1px solid rgba(0,0,0,0.12)',
-              }}
-            />
-            {meta.tr}
-          </span>
+            title={meta.tr}
+            aria-label={meta.tr}
+            className={`${compact ? 'w-3.5 h-3.5' : 'w-4 h-4'} inline-block rounded-full shrink-0 shadow-2xs`}
+            style={{
+              backgroundColor: meta.hex,
+              border: meta.borderHex ? `1.5px solid ${meta.borderHex}` : '1px solid rgba(0,0,0,0.16)',
+            }}
+          />
         );
       })}
 

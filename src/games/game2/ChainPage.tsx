@@ -10,7 +10,7 @@ export function ChainPage() {
   const optimalMoves = Math.max(1, optimalPath.length - 2);
 
   return (
-    <main className="max-w-[1360px] mx-auto px-6 py-6 space-y-5">
+    <main className="max-w-[1360px] mx-auto px-3 sm:px-6 py-6 space-y-5">
       {/* Compact Start -> Target overview header */}
       <section className="max-w-2xl mx-auto w-full bg-[#fffdf9] border border-[#dfd5c2] rounded-2xl p-4 shadow-2xs">
         <div className="flex items-center justify-between gap-3">
