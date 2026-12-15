@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+:root {
+  --bg-cream: #f6f1e7;
+  --bg-cream-deep: #ede5d5;
+  --bg-card: #fffdf9;
+  --border-warm: #dfd5c2;
+  --border-strong: #c8bca4;
+  --ink-primary: #22201d;
+  --ink-secondary: #6b6359;
+  --ink-muted: #9a9083;
+
+  --verdict-match: #2d7a4d;
+  --verdict-match-border: #215e3a;
+  --verdict-partial: #de9e24;
+  --verdict-partial-border: #b87f13;
+  --verdict-miss: #c44932;
+  --verdict-miss-border: #9e3521;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--bg-cream);
+    color: var(--ink-primary);
+    font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  .font-display {
+    font-family: 'Fraunces', Georgia, serif;
+  }
+}
+
+@keyframes tileReveal {
+  0% {
+    opacity: 0;
+    transform: translateY(6px) scale(0.97);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-tile {
+  animation: tileReveal 0.28s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}

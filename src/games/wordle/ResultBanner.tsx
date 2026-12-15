@@ -1,0 +1,90 @@
+import { RotateCcw, SlidersHorizontal, Trophy, XCircle } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import {
+  COLOR_META,
+  CONTINENT_LABELS,
+  formatLayoutsDisplay,
+  SYMBOL_LABELS,
+} from '../../core/labels';
+import { useWordleStore } from './store';
+
+export function ResultBanner() {
+  const { status, target, guesses, startNewGame } = useWordleStore();
+
+  if (status === 'playing') return null;
+
+  const won = status === 'won';
+
+  return (
+    <div
+      className={`rounded-2xl border-2 p-5 shadow-sm flex flex-col md:flex-row items-center justify-between gap-5 ${
+        won
+          ? 'bg-[#eaf6ee] border-[#2d7a4d]'
+          : 'bg-[#fdf1ee] border-[#c44932]'
+      }`}
+    >
+      <div className="flex items-center gap-5">
+        <img
+          src={target.image}
+          alt={target.names.tr}
+          className="w-24 h-16 object-cover rounded-xl border border-[#cfc3ac] shadow-xs bg-white shrink-0"
+        />
+        <div>
+          <div className="flex items-center gap-2">
+            {won ? (
+              <Trophy className="w-5 h-5 text-[#2d7a4d]" />
+            ) : (
+              <XCircle className="w-5 h-5 text-[#c44932]" />
+            )}
+            <h3 className="font-display text-xl font-bold text-[#22201d]">
+              {won
+                ? `Tebrikler! ${guesses.length}. tahminde buldunuz: ${target.names.tr}`
+                : `Hedef Bayrak: ${target.names.tr}`}
+            </h3>
+          </div>
+          <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-[#4f4940] font-medium">
+            <span>
+              <strong>Bölge:</strong> {target.subregion} ({CONTINENT_LABELS[target.continent]})
+            </span>
+            <span>•</span>
+            <span>
+              <strong>Renkler ({target.colors.length}):</strong>{' '}
+              {target.colors.map((c) => COLOR_META[c].tr).join(', ')}
+            </span>
+            <span>•</span>
+            <span>
+              <strong>Biçim:</strong> {formatLayoutsDisplay(target.layouts)}
+            </span>
+            <span>•</span>
+            <span>
+              <strong>Sembol ({target.symbolCount}):</strong>{' '}
+              {target.symbols.length === 0
+                ? 'Yok'
+                : target.symbols.map((s) => SYMBOL_LABELS[s]).join(', ')}
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div className="flex items-center gap-2.5 shrink-0">
+        {import.meta.env.DEV && (
+          <Link
+            to={`/review?q=${target.code}`}
+            className="px-3.5 py-2.5 rounded-xl bg-[#fffdf9] hover:bg-[#ede5d5] border border-[#cfc3ac] text-xs font-bold text-[#4f4940] flex items-center gap-1.5 transition-colors"
+          >
+            <SlidersHorizontal className="w-3.5 h-3.5" />
+            Etiketi Düzenle
+          </Link>
+        )}
+        <button
+          type="button"
+          onClick={() => startNewGame()}
+          className="px-5 py-2.5 rounded-xl bg-[#22201d] hover:bg-[#383530] text-[#fffdf9] text-sm font-bold flex items-center gap-2 shadow-xs transition-all cursor-pointer"
+        >
+          <RotateCcw className="w-4 h-4" />
+          Yeni Oyun Başlat
+        </button>
+      </div>
+    </div>
+  );
+}

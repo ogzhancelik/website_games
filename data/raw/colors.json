@@ -1,0 +1,3284 @@
+{
+  "ad": {
+    "major": [
+      "red",
+      "yellow",
+      "blue"
+    ],
+    "minor": [
+      "maroon",
+      "orange"
+    ],
+    "percentages": {
+      "blue": 31.88,
+      "yellow": 33.12,
+      "orange": 0.79,
+      "red": 33.13,
+      "maroon": 0.89,
+      "white": 0.17,
+      "green": 0.01
+    }
+  },
+  "ae": {
+    "major": [
+      "red",
+      "green",
+      "white",
+      "black"
+    ],
+    "minor": [],
+    "percentages": {
+      "red": 34.38,
+      "green": 21.88,
+      "white": 21.88,
+      "black": 21.88
+    }
+  },
+  "af": {
+    "major": [
+      "green",
+      "black",
+      "red",
+      "white"
+    ],
+    "minor": [
+      "orange",
+      "maroon"
+    ],
+    "percentages": {
+      "black": 33.13,
+      "maroon": 0.92,
+      "red": 28.19,
+      "green": 33.44,
+      "white": 2.83,
+      "orange": 1.39,
+      "yellow": 0.11
+    }
+  },
+  "ag": {
+    "major": [
+      "red",
+      "black",
+      "blue",
+      "yellow",
+      "white"
+    ],
+    "minor": [
+      "maroon",
+      "green"
+    ],
+    "percentages": {
+      "maroon": 0.29,
+      "black": 23.54,
+      "red": 49.79,
+      "yellow": 8.09,
+      "green": 0.25,
+      "blue": 10.53,
+      "lightblue": 0.16,
+      "white": 7.35
+    }
+  },
+  "al": {
+    "major": [
+      "red",
+      "black"
+    ],
+    "minor": [
+      "maroon"
+    ],
+    "percentages": {
+      "red": 87.24,
+      "maroon": 0.66,
+      "black": 12.09
+    }
+  },
+  "am": {
+    "major": [
+      "red",
+      "blue",
+      "orange"
+    ],
+    "minor": [],
+    "percentages": {
+      "red": 33.33,
+      "blue": 33.33,
+      "orange": 33.33
+    }
+  },
+  "ao": {
+    "major": [
+      "red",
+      "black",
+      "yellow"
+    ],
+    "minor": [
+      "orange"
+    ],
+    "percentages": {
+      "red": 47.52,
+      "orange": 0.24,
+      "yellow": 4.8,
+      "black": 47.43,
+      "green": 0
+    }
+  },
+  "ar": {
+    "major": [
+      "lightblue",
+      "white",
+      "orange"
+    ],
+    "minor": [
+      "yellow"
+    ],
+    "percentages": {
+      "lightblue": 66.67,
+      "white": 30.69,
+      "yellow": 0.45,
+      "orange": 2.13,
+      "maroon": 0.06
+    }
+  },
+  "at": {
+    "major": [
+      "red",
+      "white"
+    ],
+    "minor": [],
+    "percentages": {
+      "red": 66.67,
+      "white": 33.33
+    }
+  },
+  "au": {
+    "major": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "minor": [
+      "lightblue"
+    ],
+    "percentages": {
+      "maroon": 0.19,
+      "white": 13.79,
+      "lightblue": 0.63,
+      "blue": 74.96,
+      "red": 10.43
+    }
+  },
+  "az": {
+    "major": [
+      "lightblue",
+      "green",
+      "red",
+      "white"
+    ],
+    "minor": [],
+    "percentages": {
+      "lightblue": 33.33,
+      "red": 30.71,
+      "maroon": 0.18,
+      "white": 2.44,
+      "green": 33.33
+    }
+  },
+  "ba": {
+    "major": [
+      "blue",
+      "yellow",
+      "white"
+    ],
+    "minor": [
+      "lightblue"
+    ],
+    "percentages": {
+      "blue": 56.69,
+      "white": 5.43,
+      "yellow": 37.37,
+      "lightblue": 0.38,
+      "black": 0.09,
+      "maroon": 0.04
+    }
+  },
+  "bb": {
+    "major": [
+      "blue",
+      "yellow",
+      "black"
+    ],
+    "minor": [
+      "green"
+    ],
+    "percentages": {
+      "blue": 66.25,
+      "green": 0.63,
+      "yellow": 29.82,
+      "black": 3.26,
+      "orange": 0.04,
+      "maroon": 0.01
+    }
+  },
+  "bd": {
+    "major": [
+      "green",
+      "red"
+    ],
+    "minor": [
+      "maroon"
+    ],
+    "percentages": {
+      "green": 73.71,
+      "black": 0.05,
+      "maroon": 0.25,
+      "red": 25.98
+    }
+  },
+  "be": {
+    "major": [
+      "yellow",
+      "red",
+      "black"
+    ],
+    "minor": [],
+    "percentages": {
+      "black": 33.13,
+      "yellow": 33.44,
+      "red": 33.44
+    }
+  },
+  "bf": {
+    "major": [
+      "green",
+      "red",
+      "yellow"
+    ],
+    "minor": [],
+    "percentages": {
+      "red": 48.65,
+      "orange": 0.15,
+      "yellow": 2.25,
+      "green": 48.95
+    }
+  },
+  "bg": {
+    "major": [
+      "white",
+      "green",
+      "red"
+    ],
+    "minor": [],
+    "percentages": {
+      "white": 33.33,
+      "green": 33.33,
+      "red": 33.33
+    }
+  },
+  "bh": {
+    "major": [
+      "red",
+      "white"
+    ],
+    "minor": [
+      "maroon"
+    ],
+    "percentages": {
+      "white": 23.61,
+      "maroon": 0.26,
+      "red": 76.13
+    }
+  },
+  "bi": {
+    "major": [
+      "white",
+      "red",
+      "green"
+    ],
+    "minor": [
+      "maroon"
+    ],
+    "percentages": {
+      "red": 35.96,
+      "maroon": 0.37,
+      "white": 40.94,
+      "green": 22.73
+    }
+  },
+  "bj": {
+    "major": [
+      "green",
+      "yellow",
+      "red"
+    ],
+    "minor": [],
+    "percentages": {
+      "green": 39.69,
+      "yellow": 30.16,
+      "maroon": 0.16,
+      "red": 30
+    }
+  },
+  "bn": {
+    "major": [
+      "yellow",
+      "white",
+      "black",
+      "red"
+    ],
+    "minor": [
+      "maroon",
+      "orange"
+    ],
+    "percentages": {
+      "yellow": 53.9,
+      "white": 20.45,
+      "orange": 0.75,
+      "red": 7.88,
+      "maroon": 0.77,
+      "lightblue": 0.07,
+      "black": 16.13,
+      "green": 0.04
+    }
+  },
+  "bo": {
+    "major": [
+      "red",
+      "green",
+      "yellow"
+    ],
+    "minor": [
+      "orange",
+      "lightblue",
+      "black"
+    ],
+    "percentages": {
+      "red": 34.39,
+      "yellow": 29.79,
+      "green": 34.17,
+      "white": 0.18,
+      "lightblue": 0.42,
+      "black": 0.23,
+      "maroon": 0.15,
+      "orange": 0.67
+    }
+  },
+  "br": {
+    "major": [
+      "green",
+      "yellow",
+      "blue"
+    ],
+    "minor": [
+      "white",
+      "lightblue"
+    ],
+    "percentages": {
+      "green": 62,
+      "yellow": 21.99,
+      "lightblue": 0.33,
+      "blue": 14.28,
+      "white": 1.4
+    }
+  },
+  "bs": {
+    "major": [
+      "lightblue",
+      "black",
+      "yellow"
+    ],
+    "minor": [
+      "green"
+    ],
+    "percentages": {
+      "black": 30.91,
+      "green": 0.54,
+      "lightblue": 52.44,
+      "yellow": 16.11,
+      "orange": 0.01
+    }
+  },
+  "bt": {
+    "major": [
+      "yellow",
+      "red",
+      "white"
+    ],
+    "minor": [
+      "maroon",
+      "orange"
+    ],
+    "percentages": {
+      "yellow": 43.27,
+      "orange": 0.4,
+      "red": 39.38,
+      "white": 16.08,
+      "lightblue": 0.18,
+      "maroon": 0.65,
+      "green": 0.01,
+      "black": 0.02
+    }
+  },
+  "bw": {
+    "major": [
+      "lightblue",
+      "black",
+      "white"
+    ],
+    "minor": [],
+    "percentages": {
+      "lightblue": 66.67,
+      "white": 10.83,
+      "black": 22.5
+    }
+  },
+  "by": {
+    "major": [
+      "red",
+      "green",
+      "white"
+    ],
+    "minor": [
+      "maroon"
+    ],
+    "percentages": {
+      "red": 63.9,
+      "maroon": 1.42,
+      "white": 7.07,
+      "green": 27.6
+    }
+  },
+  "bz": {
+    "major": [
+      "blue",
+      "red",
+      "white",
+      "green"
+    ],
+    "minor": [
+      "maroon",
+      "yellow",
+      "lightblue",
+      "black"
+    ],
+    "percentages": {
+      "red": 20,
+      "blue": 60.32,
+      "lightblue": 0.66,
+      "white": 11.42,
+      "green": 4.9,
+      "maroon": 1.19,
+      "orange": 0.19,
+      "black": 0.46,
+      "yellow": 0.87
+    }
+  },
+  "ca": {
+    "major": [
+      "red",
+      "white"
+    ],
+    "minor": [
+      "maroon"
+    ],
+    "percentages": {
+      "red": 56.6,
+      "white": 43.2,
+      "maroon": 0.2
+    }
+  },
+  "cd": {
+    "major": [
+      "blue",
+      "red",
+      "yellow"
+    ],
+    "minor": [
+      "orange",
+      "lightblue",
+      "green"
+    ],
+    "percentages": {
+      "blue": 66.68,
+      "yellow": 12.61,
+      "red": 19.92,
+      "green": 0.2,
+      "orange": 0.33,
+      "lightblue": 0.25
+    }
+  },
+  "cf": {
+    "major": [
+      "yellow",
+      "green",
+      "white",
+      "blue",
+      "red"
+    ],
+    "minor": [
+      "lightblue"
+    ],
+    "percentages": {
+      "blue": 18.79,
+      "maroon": 0.08,
+      "red": 18.67,
+      "green": 20.39,
+      "yellow": 21.4,
+      "black": 0.03,
+      "lightblue": 0.34,
+      "white": 20.31
+    }
+  },
+  "cg": {
+    "major": [
+      "yellow",
+      "green",
+      "red"
+    ],
+    "minor": [
+      "orange"
+    ],
+    "percentages": {
+      "green": 31.65,
+      "yellow": 36.69,
+      "orange": 0.29,
+      "red": 31.37
+    }
+  },
+  "ch": {
+    "major": [
+      "red",
+      "white"
+    ],
+    "minor": [
+      "maroon"
+    ],
+    "percentages": {
+      "red": 84.79,
+      "maroon": 0.54,
+      "white": 14.67
+    }
+  },
+  "ci": {
+    "major": [
+      "white",
+      "orange",
+      "green"
+    ],
+    "minor": [],
+    "percentages": {
+      "orange": 33.13,
+      "white": 33.75,
+      "green": 33.13
+    }
+  },
+  "cl": {
+    "major": [
+      "red",
+      "white",
+      "blue"
+    ],
+    "minor": [],
+    "percentages": {
+      "blue": 17.2,
+      "white": 32.73,
+      "lightblue": 0.07,
+      "red": 50
+    }
+  },
+  "cm": {
+    "major": [
+      "yellow",
+      "green",
+      "red"
+    ],
+    "minor": [
+      "orange",
+      "black"
+    ],
+    "percentages": {
+      "green": 33.13,
+      "black": 0.31,
+      "red": 31.89,
+      "orange": 0.46,
+      "yellow": 34.21
+    }
+  },
+  "cn": {
+    "major": [
+      "red",
+      "yellow"
+    ],
+    "minor": [
+      "orange"
+    ],
+    "percentages": {
+      "red": 96.99,
+      "orange": 0.3,
+      "yellow": 2.71
+    }
+  },
+  "co": {
+    "major": [
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "minor": [],
+    "percentages": {
+      "yellow": 50,
+      "blue": 25,
+      "red": 25
+    }
+  },
+  "cr": {
+    "major": [
+      "white",
+      "blue",
+      "red"
+    ],
+    "minor": [
+      "maroon"
+    ],
+    "percentages": {
+      "blue": 32.92,
+      "white": 34.17,
+      "red": 32.5,
+      "maroon": 0.42
+    }
+  },
+  "cu": {
+    "major": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "minor": [
+      "lightblue",
+      "maroon"
+    ],
+    "percentages": {
+      "maroon": 0.31,
+      "blue": 42.83,
+      "red": 29.94,
+      "white": 26.4,
+      "lightblue": 0.51
+    }
+  },
+  "cv": {
+    "major": [
+      "blue",
+      "white",
+      "red",
+      "yellow"
+    ],
+    "minor": [],
+    "percentages": {
+      "blue": 73.06,
+      "green": 0.06,
+      "black": 0.12,
+      "yellow": 2.95,
+      "lightblue": 0.01,
+      "white": 15.9,
+      "maroon": 0.02,
+      "red": 7.85,
+      "orange": 0.02
+    }
+  },
+  "cy": {
+    "major": [
+      "white",
+      "orange",
+      "green"
+    ],
+    "minor": [
+      "yellow"
+    ],
+    "percentages": {
+      "white": 88.52,
+      "yellow": 0.22,
+      "orange": 9.72,
+      "green": 1.53
+    }
+  },
+  "cz": {
+    "major": [
+      "white",
+      "red",
+      "blue"
+    ],
+    "minor": [],
+    "percentages": {
+      "lightblue": 0.16,
+      "white": 35.86,
+      "blue": 28.05,
+      "maroon": 0.08,
+      "red": 35.86
+    }
+  },
+  "de": {
+    "major": [
+      "black",
+      "red",
+      "yellow"
+    ],
+    "minor": [],
+    "percentages": {
+      "black": 33.33,
+      "red": 33.33,
+      "yellow": 33.33
+    }
+  },
+  "dj": {
+    "major": [
+      "lightblue",
+      "green",
+      "white"
+    ],
+    "minor": [
+      "red"
+    ],
+    "percentages": {
+      "white": 27.17,
+      "lightblue": 35.97,
+      "maroon": 0.08,
+      "red": 0.85,
+      "green": 35.94
+    }
+  },
+  "dk": {
+    "major": [
+      "red",
+      "white"
+    ],
+    "minor": [],
+    "percentages": {
+      "red": 76.71,
+      "white": 23.29,
+      "maroon": 0.01
+    }
+  },
+  "dm": {
+    "major": [
+      "green",
+      "red",
+      "yellow",
+      "white",
+      "black"
+    ],
+    "minor": [
+      "maroon",
+      "blue"
+    ],
+    "percentages": {
+      "green": 56.16,
+      "yellow": 10.6,
+      "black": 9.04,
+      "white": 9.59,
+      "maroon": 0.78,
+      "red": 13.19,
+      "orange": 0.11,
+      "blue": 0.53,
+      "lightblue": 0
+    }
+  },
+  "do": {
+    "major": [
+      "red",
+      "blue",
+      "white"
+    ],
+    "minor": [
+      "green",
+      "maroon"
+    ],
+    "percentages": {
+      "blue": 34.19,
+      "white": 30.2,
+      "red": 34.34,
+      "lightblue": 0.14,
+      "black": 0.19,
+      "green": 0.66,
+      "yellow": 0.04,
+      "orange": 0.04,
+      "maroon": 0.2
+    }
+  },
+  "dz": {
+    "major": [
+      "white",
+      "green",
+      "red"
+    ],
+    "minor": [
+      "maroon"
+    ],
+    "percentages": {
+      "green": 45.51,
+      "white": 47.64,
+      "black": 0.05,
+      "maroon": 0.35,
+      "red": 6.45
+    }
+  },
+  "ec": {
+    "major": [
+      "yellow",
+      "red",
+      "blue",
+      "lightblue",
+      "green"
+    ],
+    "minor": [
+      "black",
+      "maroon",
+      "white",
+      "orange"
+    ],
+    "percentages": {
+      "yellow": 43.08,
+      "orange": 0.64,
+      "red": 28.47,
+      "maroon": 1.43,
+      "green": 2.29,
+      "lightblue": 3.17,
+      "white": 1.3,
+      "black": 1.47,
+      "blue": 18.15
+    }
+  },
+  "ee": {
+    "major": [
+      "blue",
+      "black",
+      "white"
+    ],
+    "minor": [],
+    "percentages": {
+      "blue": 33.33,
+      "black": 33.33,
+      "white": 33.33
+    }
+  },
+  "eg": {
+    "major": [
+      "red",
+      "black",
+      "white",
+      "yellow"
+    ],
+    "minor": [],
+    "percentages": {
+      "red": 33.33,
+      "white": 30.91,
+      "yellow": 2.42,
+      "black": 33.33
+    }
+  },
+  "er": {
+    "major": [
+      "red",
+      "blue",
+      "green",
+      "yellow",
+      "orange"
+    ],
+    "minor": [
+      "maroon"
+    ],
+    "percentages": {
+      "red": 39.86,
+      "yellow": 8.39,
+      "green": 24.9,
+      "maroon": 0.21,
+      "orange": 1.65,
+      "blue": 25
+    }
+  },
+  "es": {
+    "major": [
+      "red",
+      "yellow"
+    ],
+    "minor": [
+      "maroon",
+      "white",
+      "green",
+      "lightblue",
+      "orange"
+    ],
+    "percentages": {
+      "red": 51.75,
+      "yellow": 45.32,
+      "blue": 0.17,
+      "green": 0.29,
+      "orange": 0.27,
+      "maroon": 0.95,
+      "white": 0.91,
+      "lightblue": 0.28,
+      "black": 0.06
+    }
+  },
+  "et": {
+    "major": [
+      "green",
+      "red",
+      "yellow",
+      "blue"
+    ],
+    "minor": [],
+    "percentages": {
+      "green": 33.04,
+      "lightblue": 0.16,
+      "blue": 7.84,
+      "yellow": 26.22,
+      "red": 32.71,
+      "maroon": 0.02
+    }
+  },
+  "fi": {
+    "major": [
+      "white",
+      "blue"
+    ],
+    "minor": [],
+    "percentages": {
+      "white": 57.66,
+      "blue": 42.23,
+      "lightblue": 0.11
+    }
+  },
+  "fj": {
+    "major": [
+      "lightblue",
+      "red",
+      "white",
+      "blue"
+    ],
+    "minor": [
+      "yellow",
+      "maroon",
+      "green",
+      "black"
+    ],
+    "percentages": {
+      "maroon": 0.99,
+      "white": 12.3,
+      "lightblue": 65.41,
+      "blue": 5.2,
+      "red": 13.45,
+      "black": 0.57,
+      "yellow": 1.14,
+      "orange": 0.03,
+      "green": 0.92
+    }
+  },
+  "fm": {
+    "major": [
+      "lightblue",
+      "white"
+    ],
+    "minor": [],
+    "percentages": {
+      "lightblue": 96.38,
+      "white": 3.62
+    }
+  },
+  "fr": {
+    "major": [
+      "red",
+      "blue",
+      "white"
+    ],
+    "minor": [
+      "lightblue"
+    ],
+    "percentages": {
+      "blue": 33.13,
+      "lightblue": 0.31,
+      "white": 33.13,
+      "red": 33.44
+    }
+  },
+  "ga": {
+    "major": [
+      "green",
+      "yellow",
+      "blue"
+    ],
+    "minor": [],
+    "percentages": {
+      "green": 33.33,
+      "yellow": 33.33,
+      "blue": 33.33
+    }
+  },
+  "gb": {
+    "major": [
+      "red",
+      "white",
+      "blue"
+    ],
+    "minor": [
+      "maroon",
+      "lightblue"
+    ],
+    "percentages": {
+      "maroon": 0.38,
+      "white": 36.39,
+      "lightblue": 0.38,
+      "blue": 20.99,
+      "red": 41.87
+    }
+  },
+  "gd": {
+    "major": [
+      "red",
+      "yellow",
+      "green"
+    ],
+    "minor": [
+      "orange",
+      "maroon"
+    ],
+    "percentages": {
+      "red": 42.63,
+      "orange": 0.93,
+      "yellow": 30.01,
+      "maroon": 0.49,
+      "green": 25.91,
+      "black": 0.02
+    }
+  },
+  "ge": {
+    "major": [
+      "white",
+      "red"
+    ],
+    "minor": [],
+    "percentages": {
+      "white": 63.25,
+      "red": 36.67,
+      "maroon": 0.08
+    }
+  },
+  "gh": {
+    "major": [
+      "green",
+      "red",
+      "yellow",
+      "black"
+    ],
+    "minor": [],
+    "percentages": {
+      "red": 33.33,
+      "yellow": 30.55,
+      "black": 2.76,
+      "green": 33.36
+    }
+  },
+  "gm": {
+    "major": [
+      "blue",
+      "green",
+      "red",
+      "white"
+    ],
+    "minor": [
+      "maroon",
+      "lightblue"
+    ],
+    "percentages": {
+      "red": 27.5,
+      "maroon": 0.42,
+      "white": 14.17,
+      "blue": 29.58,
+      "lightblue": 0.42,
+      "green": 27.92
+    }
+  },
+  "gn": {
+    "major": [
+      "green",
+      "red",
+      "yellow"
+    ],
+    "minor": [
+      "orange"
+    ],
+    "percentages": {
+      "red": 33.13,
+      "orange": 0.31,
+      "yellow": 33.13,
+      "green": 33.44
+    }
+  },
+  "gq": {
+    "major": [
+      "green",
+      "red",
+      "white",
+      "blue"
+    ],
+    "minor": [
+      "lightblue",
+      "yellow"
+    ],
+    "percentages": {
+      "green": 30.68,
+      "blue": 13.98,
+      "lightblue": 0.49,
+      "white": 24.22,
+      "yellow": 0.23,
+      "maroon": 0.15,
+      "orange": 0.02,
+      "black": 0.04,
+      "red": 30.18
+    }
+  },
+  "gr": {
+    "major": [
+      "blue",
+      "white"
+    ],
+    "minor": [
+      "lightblue"
+    ],
+    "percentages": {
+      "blue": 55.91,
+      "lightblue": 1.28,
+      "white": 42.8
+    }
+  },
+  "gt": {
+    "major": [
+      "lightblue",
+      "white",
+      "green"
+    ],
+    "minor": [
+      "yellow",
+      "maroon"
+    ],
+    "percentages": {
+      "lightblue": 66.97,
+      "white": 29.9,
+      "green": 1.88,
+      "yellow": 1.01,
+      "black": 0.01,
+      "maroon": 0.2,
+      "orange": 0.03
+    }
+  },
+  "gw": {
+    "major": [
+      "yellow",
+      "green",
+      "red",
+      "black"
+    ],
+    "minor": [],
+    "percentages": {
+      "red": 31.92,
+      "yellow": 32.81,
+      "maroon": 0.19,
+      "black": 2.26,
+      "green": 32.81
+    }
+  },
+  "gy": {
+    "major": [
+      "green",
+      "red",
+      "yellow",
+      "white",
+      "black"
+    ],
+    "minor": [],
+    "percentages": {
+      "white": 7.65,
+      "lightblue": 0.16,
+      "green": 51.44,
+      "black": 4.55,
+      "yellow": 17.86,
+      "orange": 0.09,
+      "red": 18.06,
+      "maroon": 0.18
+    }
+  },
+  "hn": {
+    "major": [
+      "blue",
+      "white"
+    ],
+    "minor": [
+      "lightblue"
+    ],
+    "percentages": {
+      "blue": 67.83,
+      "white": 31.94,
+      "lightblue": 0.23
+    }
+  },
+  "hr": {
+    "major": [
+      "red",
+      "blue",
+      "white",
+      "lightblue"
+    ],
+    "minor": [
+      "maroon",
+      "yellow"
+    ],
+    "percentages": {
+      "red": 34.85,
+      "white": 29.59,
+      "maroon": 0.38,
+      "lightblue": 1.82,
+      "blue": 32.86,
+      "yellow": 0.37,
+      "green": 0.09,
+      "black": 0.04,
+      "orange": 0
+    }
+  },
+  "ht": {
+    "major": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "minor": [
+      "green",
+      "yellow",
+      "maroon"
+    ],
+    "percentages": {
+      "blue": 47.46,
+      "white": 2.83,
+      "maroon": 0.23,
+      "red": 47.17,
+      "green": 1.31,
+      "lightblue": 0.12,
+      "yellow": 0.64,
+      "orange": 0.16,
+      "black": 0.08
+    }
+  },
+  "hu": {
+    "major": [
+      "red",
+      "white",
+      "green"
+    ],
+    "minor": [],
+    "percentages": {
+      "red": 33.33,
+      "white": 33.33,
+      "green": 33.33
+    }
+  },
+  "id": {
+    "major": [
+      "red",
+      "white"
+    ],
+    "minor": [],
+    "percentages": {
+      "red": 50,
+      "white": 50
+    }
+  },
+  "ie": {
+    "major": [
+      "green",
+      "orange",
+      "white"
+    ],
+    "minor": [],
+    "percentages": {
+      "green": 33.44,
+      "white": 33.13,
+      "orange": 33.44
+    }
+  },
+  "il": {
+    "major": [
+      "white",
+      "blue"
+    ],
+    "minor": [
+      "lightblue"
+    ],
+    "percentages": {
+      "white": 68.6,
+      "lightblue": 0.8,
+      "blue": 30.61
+    }
+  },
+  "in": {
+    "major": [
+      "orange",
+      "green",
+      "white",
+      "blue"
+    ],
+    "minor": [
+      "lightblue"
+    ],
+    "percentages": {
+      "orange": 33.33,
+      "white": 30.94,
+      "lightblue": 0.43,
+      "blue": 1.97,
+      "green": 33.33
+    }
+  },
+  "iq": {
+    "major": [
+      "red",
+      "black",
+      "white",
+      "green"
+    ],
+    "minor": [],
+    "percentages": {
+      "red": 33.33,
+      "white": 30.55,
+      "green": 2.74,
+      "lightblue": 0.05,
+      "black": 33.33
+    }
+  },
+  "ir": {
+    "major": [
+      "white",
+      "red",
+      "green"
+    ],
+    "minor": [
+      "maroon"
+    ],
+    "percentages": {
+      "green": 30.98,
+      "white": 35.27,
+      "maroon": 0.72,
+      "red": 33.04
+    }
+  },
+  "is": {
+    "major": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "minor": [
+      "lightblue"
+    ],
+    "percentages": {
+      "blue": 64.42,
+      "lightblue": 1.18,
+      "white": 16.32,
+      "red": 18.08,
+      "maroon": 0.01
+    }
+  },
+  "it": {
+    "major": [
+      "green",
+      "white",
+      "red"
+    ],
+    "minor": [
+      "maroon"
+    ],
+    "percentages": {
+      "green": 33.44,
+      "white": 33.13,
+      "maroon": 0.31,
+      "red": 33.13
+    }
+  },
+  "jm": {
+    "major": [
+      "orange",
+      "green",
+      "black"
+    ],
+    "minor": [
+      "yellow"
+    ],
+    "percentages": {
+      "orange": 33.22,
+      "yellow": 0.68,
+      "green": 33.09,
+      "black": 33.01
+    }
+  },
+  "jo": {
+    "major": [
+      "red",
+      "green",
+      "black",
+      "white"
+    ],
+    "minor": [
+      "maroon"
+    ],
+    "percentages": {
+      "red": 36.83,
+      "maroon": 0.37,
+      "black": 24.9,
+      "white": 12.9,
+      "green": 25
+    }
+  },
+  "jp": {
+    "major": [
+      "white",
+      "red"
+    ],
+    "minor": [
+      "maroon"
+    ],
+    "percentages": {
+      "white": 77.17,
+      "maroon": 0.3,
+      "red": 22.54
+    }
+  },
+  "ke": {
+    "major": [
+      "black",
+      "red",
+      "green",
+      "white"
+    ],
+    "minor": [
+      "maroon"
+    ],
+    "percentages": {
+      "black": 30.3,
+      "white": 10.53,
+      "lightblue": 0.08,
+      "green": 28.82,
+      "maroon": 0.64,
+      "red": 29.63
+    }
+  },
+  "kg": {
+    "major": [
+      "red",
+      "yellow",
+      "orange"
+    ],
+    "minor": [],
+    "percentages": {
+      "red": 89.35,
+      "orange": 2.05,
+      "yellow": 8.6
+    }
+  },
+  "kh": {
+    "major": [
+      "blue",
+      "red",
+      "white",
+      "black"
+    ],
+    "minor": [
+      "lightblue",
+      "green",
+      "maroon"
+    ],
+    "percentages": {
+      "blue": 50,
+      "red": 37.96,
+      "maroon": 0.24,
+      "white": 7.61,
+      "lightblue": 1.35,
+      "black": 1.87,
+      "green": 0.97
+    }
+  },
+  "ki": {
+    "major": [
+      "red",
+      "blue",
+      "white",
+      "yellow"
+    ],
+    "minor": [
+      "lightblue",
+      "orange"
+    ],
+    "percentages": {
+      "red": 47.16,
+      "orange": 0.54,
+      "yellow": 8.05,
+      "white": 21.15,
+      "maroon": 0.09,
+      "lightblue": 1.25,
+      "blue": 21.77
+    }
+  },
+  "km": {
+    "major": [
+      "green",
+      "yellow",
+      "blue",
+      "white",
+      "red"
+    ],
+    "minor": [],
+    "percentages": {
+      "green": 24.4,
+      "yellow": 21.5,
+      "white": 18.12,
+      "lightblue": 0.01,
+      "red": 14.45,
+      "maroon": 0.04,
+      "blue": 21.48
+    }
+  },
+  "kn": {
+    "major": [
+      "black",
+      "red",
+      "green",
+      "yellow",
+      "white"
+    ],
+    "minor": [
+      "orange"
+    ],
+    "percentages": {
+      "green": 27.54,
+      "yellow": 8.08,
+      "black": 32.93,
+      "lightblue": 0.1,
+      "white": 2.27,
+      "orange": 0.21,
+      "red": 28.87
+    }
+  },
+  "kp": {
+    "major": [
+      "red",
+      "blue",
+      "white"
+    ],
+    "minor": [],
+    "percentages": {
+      "blue": 33.33,
+      "white": 13.48,
+      "red": 53.01,
+      "maroon": 0.17
+    }
+  },
+  "kr": {
+    "major": [
+      "white",
+      "black",
+      "blue",
+      "red"
+    ],
+    "minor": [
+      "lightblue",
+      "maroon"
+    ],
+    "percentages": {
+      "white": 75.95,
+      "black": 8.72,
+      "green": 0.14,
+      "lightblue": 0.5,
+      "maroon": 0.2,
+      "red": 7.16,
+      "blue": 7.33
+    }
+  },
+  "kw": {
+    "major": [
+      "green",
+      "red",
+      "black",
+      "white"
+    ],
+    "minor": [],
+    "percentages": {
+      "black": 24.95,
+      "green": 27.08,
+      "white": 20.83,
+      "red": 27.07,
+      "maroon": 0.07
+    }
+  },
+  "kz": {
+    "major": [
+      "lightblue",
+      "yellow",
+      "green"
+    ],
+    "minor": [],
+    "percentages": {
+      "lightblue": 85.78,
+      "green": 2.46,
+      "yellow": 11.76
+    }
+  },
+  "la": {
+    "major": [
+      "red",
+      "blue",
+      "white"
+    ],
+    "minor": [
+      "maroon",
+      "lightblue"
+    ],
+    "percentages": {
+      "red": 49.17,
+      "maroon": 0.83,
+      "blue": 38.98,
+      "lightblue": 0.22,
+      "white": 10.8
+    }
+  },
+  "lb": {
+    "major": [
+      "red",
+      "white",
+      "green"
+    ],
+    "minor": [],
+    "percentages": {
+      "red": 50,
+      "white": 40.7,
+      "green": 9.25,
+      "lightblue": 0.05
+    }
+  },
+  "lc": {
+    "major": [
+      "lightblue",
+      "yellow",
+      "black",
+      "white"
+    ],
+    "minor": [],
+    "percentages": {
+      "lightblue": 79.27,
+      "white": 4.82,
+      "black": 5.45,
+      "green": 0.03,
+      "yellow": 10.43
+    }
+  },
+  "li": {
+    "major": [
+      "red",
+      "blue",
+      "yellow",
+      "black"
+    ],
+    "minor": [
+      "green"
+    ],
+    "percentages": {
+      "blue": 45.04,
+      "black": 1.62,
+      "green": 0.29,
+      "yellow": 3.05,
+      "red": 50
+    }
+  },
+  "lk": {
+    "major": [
+      "orange",
+      "maroon",
+      "green",
+      "black"
+    ],
+    "minor": [
+      "yellow"
+    ],
+    "percentages": {
+      "orange": 42.75,
+      "yellow": 1.07,
+      "green": 12.26,
+      "maroon": 41.97,
+      "black": 1.95
+    }
+  },
+  "lr": {
+    "major": [
+      "red",
+      "white",
+      "blue"
+    ],
+    "minor": [
+      "maroon"
+    ],
+    "percentages": {
+      "blue": 13.34,
+      "red": 43.98,
+      "maroon": 1.24,
+      "lightblue": 0.15,
+      "white": 41.29
+    }
+  },
+  "ls": {
+    "major": [
+      "white",
+      "green",
+      "blue",
+      "black"
+    ],
+    "minor": [],
+    "percentages": {
+      "blue": 30,
+      "white": 36.15,
+      "green": 30.05,
+      "black": 3.64,
+      "lightblue": 0.16
+    }
+  },
+  "lt": {
+    "major": [
+      "green",
+      "orange",
+      "red"
+    ],
+    "minor": [
+      "yellow",
+      "maroon"
+    ],
+    "percentages": {
+      "orange": 32.92,
+      "yellow": 0.42,
+      "green": 33.33,
+      "maroon": 0.42,
+      "red": 32.92
+    }
+  },
+  "lu": {
+    "major": [
+      "red",
+      "white",
+      "lightblue"
+    ],
+    "minor": [],
+    "percentages": {
+      "red": 33.33,
+      "white": 33.33,
+      "lightblue": 33.33
+    }
+  },
+  "lv": {
+    "major": [
+      "maroon",
+      "white"
+    ],
+    "minor": [],
+    "percentages": {
+      "maroon": 80,
+      "white": 20
+    }
+  },
+  "ly": {
+    "major": [
+      "black",
+      "green",
+      "red",
+      "white"
+    ],
+    "minor": [],
+    "percentages": {
+      "red": 25,
+      "black": 48.24,
+      "lightblue": 0.08,
+      "white": 1.65,
+      "green": 25.03
+    }
+  },
+  "ma": {
+    "major": [
+      "red",
+      "green"
+    ],
+    "minor": [
+      "maroon"
+    ],
+    "percentages": {
+      "red": 97.8,
+      "maroon": 0.23,
+      "green": 1.88,
+      "black": 0.1
+    }
+  },
+  "mc": {
+    "major": [
+      "red",
+      "white"
+    ],
+    "minor": [],
+    "percentages": {
+      "red": 50,
+      "white": 50
+    }
+  },
+  "md": {
+    "major": [
+      "red",
+      "blue",
+      "yellow",
+      "black"
+    ],
+    "minor": [
+      "green",
+      "maroon"
+    ],
+    "percentages": {
+      "blue": 32.88,
+      "green": 1.43,
+      "yellow": 27.97,
+      "red": 34.86,
+      "black": 1.96,
+      "maroon": 0.68,
+      "orange": 0.16,
+      "white": 0.03,
+      "lightblue": 0.04
+    }
+  },
+  "me": {
+    "major": [
+      "red",
+      "yellow",
+      "orange"
+    ],
+    "minor": [
+      "blue",
+      "green"
+    ],
+    "percentages": {
+      "yellow": 26.18,
+      "red": 69.96,
+      "orange": 2.47,
+      "maroon": 0.09,
+      "lightblue": 0.11,
+      "blue": 0.7,
+      "green": 0.49
+    }
+  },
+  "mg": {
+    "major": [
+      "white",
+      "red",
+      "green"
+    ],
+    "minor": [],
+    "percentages": {
+      "white": 33.44,
+      "red": 33.28,
+      "green": 33.28
+    }
+  },
+  "mh": {
+    "major": [
+      "blue",
+      "white",
+      "orange"
+    ],
+    "minor": [
+      "lightblue"
+    ],
+    "percentages": {
+      "blue": 69.72,
+      "maroon": 0.07,
+      "orange": 9.91,
+      "black": 0.11,
+      "lightblue": 0.94,
+      "white": 19.15,
+      "yellow": 0.1
+    }
+  },
+  "mk": {
+    "major": [
+      "red",
+      "yellow"
+    ],
+    "minor": [
+      "orange"
+    ],
+    "percentages": {
+      "orange": 1.24,
+      "yellow": 33.23,
+      "red": 65.54
+    }
+  },
+  "ml": {
+    "major": [
+      "yellow",
+      "green",
+      "red"
+    ],
+    "minor": [
+      "orange"
+    ],
+    "percentages": {
+      "green": 33.13,
+      "yellow": 33.44,
+      "orange": 0.31,
+      "red": 33.13
+    }
+  },
+  "mm": {
+    "major": [
+      "yellow",
+      "red",
+      "green",
+      "white"
+    ],
+    "minor": [],
+    "percentages": {
+      "yellow": 32.73,
+      "white": 10.76,
+      "green": 25.17,
+      "red": 31.27,
+      "maroon": 0.07
+    }
+  },
+  "mn": {
+    "major": [
+      "red",
+      "blue",
+      "yellow"
+    ],
+    "minor": [
+      "orange",
+      "maroon"
+    ],
+    "percentages": {
+      "red": 57.87,
+      "maroon": 0.63,
+      "blue": 33.13,
+      "orange": 0.96,
+      "yellow": 7.42
+    }
+  },
+  "mr": {
+    "major": [
+      "green",
+      "red",
+      "yellow"
+    ],
+    "minor": [],
+    "percentages": {
+      "red": 30,
+      "green": 64.1,
+      "yellow": 5.9
+    }
+  },
+  "mt": {
+    "major": [
+      "red",
+      "white"
+    ],
+    "minor": [
+      "lightblue",
+      "maroon",
+      "black"
+    ],
+    "percentages": {
+      "white": 47.31,
+      "red": 50.74,
+      "maroon": 0.48,
+      "lightblue": 0.9,
+      "black": 0.46,
+      "green": 0.1
+    }
+  },
+  "mu": {
+    "major": [
+      "red",
+      "blue",
+      "yellow",
+      "green"
+    ],
+    "minor": [],
+    "percentages": {
+      "red": 25,
+      "blue": 25,
+      "yellow": 25,
+      "green": 25
+    }
+  },
+  "mv": {
+    "major": [
+      "red",
+      "green",
+      "white"
+    ],
+    "minor": [],
+    "percentages": {
+      "red": 68.75,
+      "green": 29.7,
+      "white": 1.53,
+      "lightblue": 0.02
+    }
+  },
+  "mw": {
+    "major": [
+      "red",
+      "green",
+      "black"
+    ],
+    "minor": [
+      "maroon"
+    ],
+    "percentages": {
+      "black": 26.68,
+      "maroon": 0.77,
+      "red": 39.21,
+      "green": 33.33
+    }
+  },
+  "mx": {
+    "major": [
+      "green",
+      "red",
+      "white"
+    ],
+    "minor": [
+      "maroon",
+      "yellow",
+      "black",
+      "lightblue",
+      "orange"
+    ],
+    "percentages": {
+      "green": 33.86,
+      "white": 29.93,
+      "maroon": 1.12,
+      "red": 33.14,
+      "yellow": 0.78,
+      "orange": 0.21,
+      "black": 0.5,
+      "lightblue": 0.46
+    }
+  },
+  "my": {
+    "major": [
+      "red",
+      "white",
+      "blue",
+      "yellow"
+    ],
+    "minor": [
+      "maroon",
+      "black"
+    ],
+    "percentages": {
+      "blue": 24.78,
+      "red": 35.42,
+      "white": 34.79,
+      "black": 0.24,
+      "yellow": 3.47,
+      "green": 0.05,
+      "maroon": 1.26
+    }
+  },
+  "mz": {
+    "major": [
+      "yellow",
+      "green",
+      "red",
+      "black",
+      "white"
+    ],
+    "minor": [
+      "maroon",
+      "orange"
+    ],
+    "percentages": {
+      "maroon": 0.24,
+      "green": 26.48,
+      "red": 21.33,
+      "black": 19.36,
+      "white": 4.71,
+      "orange": 0.24,
+      "yellow": 27.56,
+      "lightblue": 0.08
+    }
+  },
+  "na": {
+    "major": [
+      "red",
+      "green",
+      "blue",
+      "white",
+      "yellow"
+    ],
+    "minor": [
+      "maroon"
+    ],
+    "percentages": {
+      "blue": 24.62,
+      "lightblue": 0.17,
+      "white": 7.98,
+      "maroon": 0.37,
+      "red": 35.16,
+      "black": 0.13,
+      "green": 29.09,
+      "yellow": 2.48
+    }
+  },
+  "ne": {
+    "major": [
+      "orange",
+      "green",
+      "white"
+    ],
+    "minor": [],
+    "percentages": {
+      "orange": 38.08,
+      "white": 28.59,
+      "green": 33.33
+    }
+  },
+  "ng": {
+    "major": [
+      "green",
+      "white"
+    ],
+    "minor": [],
+    "percentages": {
+      "green": 66.88,
+      "white": 33.13
+    }
+  },
+  "ni": {
+    "major": [
+      "blue",
+      "white"
+    ],
+    "minor": [
+      "yellow",
+      "lightblue",
+      "green"
+    ],
+    "percentages": {
+      "blue": 66.73,
+      "white": 31.76,
+      "yellow": 0.76,
+      "lightblue": 0.39,
+      "green": 0.31,
+      "maroon": 0.02,
+      "red": 0.02,
+      "orange": 0.02
+    }
+  },
+  "nl": {
+    "major": [
+      "red",
+      "white",
+      "blue"
+    ],
+    "minor": [],
+    "percentages": {
+      "red": 33.33,
+      "white": 33.33,
+      "blue": 33.33
+    }
+  },
+  "no": {
+    "major": [
+      "red",
+      "blue",
+      "white"
+    ],
+    "minor": [],
+    "percentages": {
+      "red": 60.94,
+      "white": 18.36,
+      "blue": 20.7
+    }
+  },
+  "np": {
+    "major": [
+      "red",
+      "blue",
+      "white",
+      "maroon"
+    ],
+    "minor": [],
+    "percentages": {
+      "blue": 20.75,
+      "maroon": 2.52,
+      "red": 62.54,
+      "white": 14.19
+    }
+  },
+  "nr": {
+    "major": [
+      "blue",
+      "orange",
+      "white"
+    ],
+    "minor": [
+      "black",
+      "lightblue"
+    ],
+    "percentages": {
+      "blue": 87.38,
+      "black": 0.83,
+      "orange": 8.33,
+      "lightblue": 0.2,
+      "green": 0,
+      "white": 3.26
+    }
+  },
+  "nz": {
+    "major": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "minor": [
+      "lightblue",
+      "maroon"
+    ],
+    "percentages": {
+      "maroon": 0.32,
+      "white": 9.72,
+      "lightblue": 0.43,
+      "blue": 78.58,
+      "red": 10.95
+    }
+  },
+  "om": {
+    "major": [
+      "red",
+      "white",
+      "green"
+    ],
+    "minor": [
+      "maroon"
+    ],
+    "percentages": {
+      "red": 50.01,
+      "white": 24.93,
+      "maroon": 0.48,
+      "green": 24.57
+    }
+  },
+  "pa": {
+    "major": [
+      "white",
+      "blue",
+      "red"
+    ],
+    "minor": [
+      "lightblue",
+      "maroon"
+    ],
+    "percentages": {
+      "white": 45.95,
+      "maroon": 0.42,
+      "red": 24.75,
+      "lightblue": 0.48,
+      "blue": 28.4
+    }
+  },
+  "pe": {
+    "major": [
+      "red",
+      "white"
+    ],
+    "minor": [
+      "maroon"
+    ],
+    "percentages": {
+      "red": 66.25,
+      "maroon": 0.63,
+      "white": 33.13
+    }
+  },
+  "pg": {
+    "major": [
+      "black",
+      "red",
+      "yellow"
+    ],
+    "minor": [
+      "white",
+      "orange"
+    ],
+    "percentages": {
+      "red": 43.4,
+      "black": 48.39,
+      "maroon": 0.16,
+      "orange": 0.42,
+      "yellow": 6.13,
+      "white": 1.38,
+      "lightblue": 0.09,
+      "green": 0.02
+    }
+  },
+  "ph": {
+    "major": [
+      "blue",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "minor": [],
+    "percentages": {
+      "lightblue": 0.1,
+      "blue": 33.73,
+      "white": 26.81,
+      "yellow": 5.58,
+      "maroon": 0.1,
+      "red": 33.68
+    }
+  },
+  "pk": {
+    "major": [
+      "green",
+      "white"
+    ],
+    "minor": [],
+    "percentages": {
+      "white": 26.45,
+      "green": 73.49,
+      "lightblue": 0.06
+    }
+  },
+  "pl": {
+    "major": [
+      "white",
+      "red"
+    ],
+    "minor": [],
+    "percentages": {
+      "white": 50,
+      "red": 50
+    }
+  },
+  "ps": {
+    "major": [
+      "green",
+      "black",
+      "red",
+      "white"
+    ],
+    "minor": [],
+    "percentages": {
+      "maroon": 0.14,
+      "black": 27.74,
+      "red": 24.9,
+      "white": 19.45,
+      "green": 27.78
+    }
+  },
+  "pt": {
+    "major": [
+      "red",
+      "green",
+      "yellow",
+      "white"
+    ],
+    "minor": [
+      "blue",
+      "maroon"
+    ],
+    "percentages": {
+      "green": 35.33,
+      "red": 57.39,
+      "orange": 0.12,
+      "yellow": 4.65,
+      "maroon": 0.34,
+      "white": 1.66,
+      "lightblue": 0.13,
+      "blue": 0.38
+    }
+  },
+  "pw": {
+    "major": [
+      "lightblue",
+      "yellow"
+    ],
+    "minor": [],
+    "percentages": {
+      "lightblue": 81.19,
+      "green": 0.12,
+      "yellow": 18.69
+    }
+  },
+  "py": {
+    "major": [
+      "red",
+      "blue",
+      "white"
+    ],
+    "minor": [
+      "green",
+      "black",
+      "lightblue"
+    ],
+    "percentages": {
+      "red": 33.33,
+      "white": 32.1,
+      "lightblue": 0.3,
+      "green": 0.49,
+      "black": 0.38,
+      "yellow": 0.06,
+      "blue": 33.33
+    }
+  },
+  "qa": {
+    "major": [
+      "maroon",
+      "white"
+    ],
+    "minor": [],
+    "percentages": {
+      "white": 32.41,
+      "maroon": 67.59
+    }
+  },
+  "ro": {
+    "major": [
+      "red",
+      "blue",
+      "yellow"
+    ],
+    "minor": [
+      "green"
+    ],
+    "percentages": {
+      "blue": 33.13,
+      "green": 0.31,
+      "yellow": 33.13,
+      "red": 33.44
+    }
+  },
+  "rs": {
+    "major": [
+      "white",
+      "red",
+      "blue",
+      "yellow",
+      "maroon"
+    ],
+    "minor": [
+      "lightblue",
+      "black"
+    ],
+    "percentages": {
+      "red": 33.29,
+      "maroon": 2.04,
+      "yellow": 2.66,
+      "orange": 0.08,
+      "black": 0.21,
+      "blue": 23.91,
+      "green": 0.1,
+      "white": 37.08,
+      "lightblue": 0.63
+    }
+  },
+  "ru": {
+    "major": [
+      "white",
+      "blue",
+      "red"
+    ],
+    "minor": [],
+    "percentages": {
+      "white": 33.33,
+      "blue": 33.33,
+      "red": 33.33
+    }
+  },
+  "rw": {
+    "major": [
+      "lightblue",
+      "yellow",
+      "green"
+    ],
+    "minor": [],
+    "percentages": {
+      "lightblue": 47.96,
+      "green": 25.49,
+      "yellow": 26.55
+    }
+  },
+  "sa": {
+    "major": [
+      "green",
+      "white"
+    ],
+    "minor": [
+      "lightblue"
+    ],
+    "percentages": {
+      "green": 91.79,
+      "white": 7.95,
+      "lightblue": 0.26
+    }
+  },
+  "sb": {
+    "major": [
+      "blue",
+      "green",
+      "yellow",
+      "white"
+    ],
+    "minor": [
+      "lightblue"
+    ],
+    "percentages": {
+      "blue": 56.88,
+      "white": 3.96,
+      "lightblue": 0.51,
+      "green": 28.25,
+      "yellow": 10.4
+    }
+  },
+  "sc": {
+    "major": [
+      "red",
+      "green",
+      "white",
+      "blue",
+      "yellow"
+    ],
+    "minor": [],
+    "percentages": {
+      "blue": 16.56,
+      "green": 16.77,
+      "yellow": 16.53,
+      "red": 33.26,
+      "orange": 0.17,
+      "lightblue": 0.03,
+      "white": 16.67,
+      "maroon": 0
+    }
+  },
+  "sd": {
+    "major": [
+      "black",
+      "red",
+      "green",
+      "white"
+    ],
+    "minor": [],
+    "percentages": {
+      "green": 25.03,
+      "red": 27.71,
+      "maroon": 0.07,
+      "white": 19.45,
+      "black": 27.74
+    }
+  },
+  "se": {
+    "major": [
+      "blue",
+      "yellow"
+    ],
+    "minor": [],
+    "percentages": {
+      "blue": 68,
+      "yellow": 32
+    }
+  },
+  "sg": {
+    "major": [
+      "white",
+      "red"
+    ],
+    "minor": [
+      "maroon"
+    ],
+    "percentages": {
+      "red": 46.57,
+      "maroon": 0.2,
+      "white": 53.23
+    }
+  },
+  "si": {
+    "major": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "minor": [],
+    "percentages": {
+      "white": 31.25,
+      "lightblue": 0.08,
+      "blue": 34.61,
+      "green": 0.01,
+      "yellow": 0.08,
+      "black": 0.01,
+      "red": 33.84,
+      "maroon": 0.11
+    }
+  },
+  "sk": {
+    "major": [
+      "red",
+      "white",
+      "blue"
+    ],
+    "minor": [
+      "maroon"
+    ],
+    "percentages": {
+      "white": 34.17,
+      "red": 39.63,
+      "maroon": 0.23,
+      "blue": 25.83,
+      "lightblue": 0.14
+    }
+  },
+  "sl": {
+    "major": [
+      "green",
+      "blue",
+      "white"
+    ],
+    "minor": [],
+    "percentages": {
+      "green": 33.75,
+      "white": 32.92,
+      "blue": 33.33
+    }
+  },
+  "sm": {
+    "major": [
+      "white",
+      "lightblue",
+      "green",
+      "yellow"
+    ],
+    "minor": [
+      "orange",
+      "red",
+      "black"
+    ],
+    "percentages": {
+      "white": 46.08,
+      "yellow": 2.91,
+      "lightblue": 44.31,
+      "green": 4.98,
+      "black": 0.29,
+      "maroon": 0.16,
+      "orange": 0.82,
+      "red": 0.45
+    }
+  },
+  "sn": {
+    "major": [
+      "green",
+      "red",
+      "yellow"
+    ],
+    "minor": [],
+    "percentages": {
+      "green": 35.51,
+      "yellow": 31.06,
+      "red": 33.44
+    }
+  },
+  "so": {
+    "major": [
+      "lightblue",
+      "white"
+    ],
+    "minor": [],
+    "percentages": {
+      "lightblue": 94.27,
+      "white": 5.73
+    }
+  },
+  "sr": {
+    "major": [
+      "green",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "minor": [],
+    "percentages": {
+      "green": 40,
+      "white": 20,
+      "red": 36.62,
+      "orange": 0.18,
+      "yellow": 3.2
+    }
+  },
+  "ss": {
+    "major": [
+      "lightblue",
+      "green",
+      "black",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "minor": [],
+    "percentages": {
+      "lightblue": 30.17,
+      "black": 23.89,
+      "blue": 0.01,
+      "green": 24.48,
+      "white": 5.77,
+      "yellow": 2.27,
+      "red": 13.37,
+      "maroon": 0.05
+    }
+  },
+  "st": {
+    "major": [
+      "green",
+      "yellow",
+      "red",
+      "black"
+    ],
+    "minor": [],
+    "percentages": {
+      "maroon": 0.09,
+      "green": 51.32,
+      "red": 18.59,
+      "orange": 0.14,
+      "yellow": 26.56,
+      "black": 3.3
+    }
+  },
+  "sv": {
+    "major": [
+      "blue",
+      "white"
+    ],
+    "minor": [
+      "yellow",
+      "green",
+      "lightblue"
+    ],
+    "percentages": {
+      "blue": 67.07,
+      "white": 30.78,
+      "yellow": 0.93,
+      "black": 0.03,
+      "lightblue": 0.29,
+      "green": 0.87,
+      "maroon": 0.02,
+      "orange": 0.01,
+      "red": 0
+    }
+  },
+  "sy": {
+    "major": [
+      "green",
+      "black",
+      "white",
+      "red"
+    ],
+    "minor": [
+      "maroon"
+    ],
+    "percentages": {
+      "green": 33.33,
+      "white": 28.47,
+      "maroon": 0.26,
+      "red": 4.6,
+      "black": 33.33
+    }
+  },
+  "sz": {
+    "major": [
+      "blue",
+      "red",
+      "yellow",
+      "black",
+      "white"
+    ],
+    "minor": [
+      "maroon",
+      "lightblue",
+      "green"
+    ],
+    "percentages": {
+      "blue": 37.5,
+      "yellow": 13.61,
+      "red": 30.55,
+      "maroon": 0.6,
+      "black": 9.94,
+      "lightblue": 0.36,
+      "white": 7.24,
+      "green": 0.2
+    }
+  },
+  "td": {
+    "major": [
+      "blue",
+      "red",
+      "yellow"
+    ],
+    "minor": [],
+    "percentages": {
+      "blue": 33.44,
+      "yellow": 33.13,
+      "red": 33.44
+    }
+  },
+  "tg": {
+    "major": [
+      "green",
+      "yellow",
+      "red",
+      "white"
+    ],
+    "minor": [
+      "maroon"
+    ],
+    "percentages": {
+      "red": 24.89,
+      "maroon": 0.43,
+      "green": 42,
+      "white": 2.06,
+      "yellow": 30.63
+    }
+  },
+  "th": {
+    "major": [
+      "maroon",
+      "white",
+      "black"
+    ],
+    "minor": [
+      "lightblue"
+    ],
+    "percentages": {
+      "maroon": 33.75,
+      "white": 32.92,
+      "lightblue": 0.42,
+      "black": 32.92
+    }
+  },
+  "tj": {
+    "major": [
+      "white",
+      "green",
+      "red",
+      "yellow"
+    ],
+    "minor": [
+      "maroon"
+    ],
+    "percentages": {
+      "red": 28.33,
+      "maroon": 0.42,
+      "white": 39.88,
+      "yellow": 2.62,
+      "green": 28.75
+    }
+  },
+  "tl": {
+    "major": [
+      "red",
+      "black",
+      "yellow",
+      "white"
+    ],
+    "minor": [
+      "orange"
+    ],
+    "percentages": {
+      "black": 22.6,
+      "red": 62.32,
+      "orange": 0.6,
+      "yellow": 12.12,
+      "lightblue": 0.07,
+      "white": 2.26,
+      "green": 0.03,
+      "maroon": 0
+    }
+  },
+  "tm": {
+    "major": [
+      "green",
+      "red",
+      "yellow",
+      "maroon",
+      "white"
+    ],
+    "minor": [
+      "orange"
+    ],
+    "percentages": {
+      "green": 81.66,
+      "yellow": 3.6,
+      "orange": 1.13,
+      "red": 9.02,
+      "maroon": 2.47,
+      "black": 0.16,
+      "white": 1.8,
+      "lightblue": 0.15
+    }
+  },
+  "tn": {
+    "major": [
+      "red",
+      "white"
+    ],
+    "minor": [
+      "maroon"
+    ],
+    "percentages": {
+      "red": 89.38,
+      "maroon": 0.23,
+      "white": 10.39
+    }
+  },
+  "to": {
+    "major": [
+      "red",
+      "white"
+    ],
+    "minor": [
+      "maroon"
+    ],
+    "percentages": {
+      "white": 13.07,
+      "red": 86.67,
+      "maroon": 0.26
+    }
+  },
+  "tr": {
+    "major": [
+      "red",
+      "white"
+    ],
+    "minor": [],
+    "percentages": {
+      "red": 93.13,
+      "maroon": 0.16,
+      "white": 6.71
+    }
+  },
+  "tt": {
+    "major": [
+      "red",
+      "black",
+      "white"
+    ],
+    "minor": [
+      "maroon"
+    ],
+    "percentages": {
+      "white": 8.71,
+      "green": 0.03,
+      "black": 18.74,
+      "lightblue": 0.15,
+      "red": 72.1,
+      "maroon": 0.27
+    }
+  },
+  "tv": {
+    "major": [
+      "lightblue",
+      "red",
+      "white",
+      "blue",
+      "yellow"
+    ],
+    "minor": [
+      "green",
+      "maroon"
+    ],
+    "percentages": {
+      "maroon": 0.21,
+      "white": 9.02,
+      "lightblue": 70.37,
+      "blue": 5.2,
+      "red": 10.37,
+      "green": 0.69,
+      "yellow": 4.13
+    }
+  },
+  "tz": {
+    "major": [
+      "black",
+      "green",
+      "lightblue",
+      "yellow"
+    ],
+    "minor": [],
+    "percentages": {
+      "green": 28.22,
+      "yellow": 12.56,
+      "black": 31.21,
+      "lightblue": 28
+    }
+  },
+  "ua": {
+    "major": [
+      "blue",
+      "yellow"
+    ],
+    "minor": [],
+    "percentages": {
+      "blue": 50,
+      "yellow": 50
+    }
+  },
+  "ug": {
+    "major": [
+      "yellow",
+      "black",
+      "red",
+      "white"
+    ],
+    "minor": [],
+    "percentages": {
+      "black": 31.21,
+      "yellow": 33.37,
+      "red": 30.67,
+      "maroon": 0.17,
+      "white": 4.28,
+      "lightblue": 0.18,
+      "green": 0.12
+    }
+  },
+  "us": {
+    "major": [
+      "white",
+      "maroon",
+      "blue",
+      "lightblue"
+    ],
+    "minor": [],
+    "percentages": {
+      "blue": 25.62,
+      "maroon": 35.44,
+      "lightblue": 1.88,
+      "white": 37.06
+    }
+  },
+  "uy": {
+    "major": [
+      "white",
+      "blue",
+      "yellow"
+    ],
+    "minor": [
+      "lightblue",
+      "black",
+      "green"
+    ],
+    "percentages": {
+      "white": 58.17,
+      "black": 1.39,
+      "green": 0.24,
+      "lightblue": 1.49,
+      "yellow": 3.73,
+      "blue": 34.99
+    }
+  },
+  "uz": {
+    "major": [
+      "white",
+      "green",
+      "lightblue",
+      "red"
+    ],
+    "minor": [
+      "maroon"
+    ],
+    "percentages": {
+      "lightblue": 30.9,
+      "white": 32.85,
+      "red": 3.33,
+      "maroon": 0.83,
+      "green": 32.08
+    }
+  },
+  "va": {
+    "major": [
+      "yellow",
+      "white"
+    ],
+    "minor": [
+      "maroon",
+      "lightblue",
+      "green",
+      "black"
+    ],
+    "percentages": {
+      "yellow": 52.3,
+      "white": 45.55,
+      "green": 0.42,
+      "lightblue": 0.54,
+      "black": 0.41,
+      "maroon": 0.65,
+      "red": 0.13
+    }
+  },
+  "vc": {
+    "major": [
+      "yellow",
+      "green",
+      "blue"
+    ],
+    "minor": [],
+    "percentages": {
+      "blue": 23.44,
+      "yellow": 46.82,
+      "green": 29.74
+    }
+  },
+  "ve": {
+    "major": [
+      "yellow",
+      "red",
+      "blue"
+    ],
+    "minor": [
+      "white",
+      "lightblue"
+    ],
+    "percentages": {
+      "yellow": 33.33,
+      "blue": 32.06,
+      "lightblue": 0.24,
+      "white": 1.03,
+      "red": 33.33
+    }
+  },
+  "vn": {
+    "major": [
+      "red",
+      "yellow"
+    ],
+    "minor": [
+      "orange"
+    ],
+    "percentages": {
+      "red": 91.96,
+      "orange": 0.31,
+      "yellow": 7.73
+    }
+  },
+  "vu": {
+    "major": [
+      "green",
+      "red",
+      "black",
+      "yellow"
+    ],
+    "minor": [],
+    "percentages": {
+      "maroon": 0.1,
+      "red": 31.2,
+      "black": 25.34,
+      "yellow": 12.03,
+      "green": 31.32
+    }
+  },
+  "ws": {
+    "major": [
+      "red",
+      "blue"
+    ],
+    "minor": [
+      "white",
+      "lightblue"
+    ],
+    "percentages": {
+      "blue": 23.32,
+      "red": 75,
+      "lightblue": 0.21,
+      "white": 1.47
+    }
+  },
+  "ye": {
+    "major": [
+      "red",
+      "white",
+      "black"
+    ],
+    "minor": [],
+    "percentages": {
+      "red": 33.33,
+      "white": 33.33,
+      "black": 33.33
+    }
+  },
+  "za": {
+    "major": [
+      "green",
+      "red",
+      "blue",
+      "white",
+      "black",
+      "orange"
+    ],
+    "minor": [
+      "yellow"
+    ],
+    "percentages": {
+      "green": 33.22,
+      "white": 11.92,
+      "red": 19.58,
+      "lightblue": 0.07,
+      "maroon": 0.06,
+      "yellow": 0.21,
+      "orange": 5.63,
+      "black": 9.74,
+      "blue": 19.58
+    }
+  },
+  "zm": {
+    "major": [
+      "green",
+      "orange",
+      "black",
+      "red"
+    ],
+    "minor": [
+      "maroon"
+    ],
+    "percentages": {
+      "green": 70.97,
+      "maroon": 0.87,
+      "orange": 10.85,
+      "black": 8.7,
+      "red": 8.42,
+      "yellow": 0.19
+    }
+  },
+  "zw": {
+    "major": [
+      "green",
+      "yellow",
+      "white",
+      "red",
+      "black"
+    ],
+    "minor": [
+      "orange",
+      "maroon"
+    ],
+    "percentages": {
+      "black": 10.25,
+      "green": 25.59,
+      "white": 20.52,
+      "lightblue": 0.09,
+      "yellow": 23.21,
+      "maroon": 0.2,
+      "red": 19.57,
+      "orange": 0.57
+    }
+  }
+}

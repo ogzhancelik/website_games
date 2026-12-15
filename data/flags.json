@@ -1,0 +1,5212 @@
+[
+  {
+    "code": "ad",
+    "names": {
+      "tr": "Andorra",
+      "en": "Andorra"
+    },
+    "aliases": [
+      "Andorra Prensliği",
+      "Principality of Andorra"
+    ],
+    "continent": "europe",
+    "subregion": "Güney Avrupa",
+    "colors": [
+      "blue",
+      "yellow",
+      "red"
+    ],
+    "symbols": [
+      "coat_of_arms"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/ad.svg",
+    "reviewed": false,
+    "layouts": [
+      "vertical_bands"
+    ]
+  },
+  {
+    "code": "ae",
+    "names": {
+      "tr": "Birleşik Arap Emirlikleri",
+      "en": "United Arab Emirates"
+    },
+    "aliases": [
+      "BAE",
+      "Dubai"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "colors": [
+      "red",
+      "green",
+      "white",
+      "black"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/ae.svg",
+    "reviewed": false,
+    "layouts": [
+      "vertical_bands",
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "af",
+    "names": {
+      "tr": "Afganistan",
+      "en": "Afghanistan"
+    },
+    "aliases": [
+      "Afganistan İslam Cumhuriyeti",
+      "Islamic Republic of Afghanistan"
+    ],
+    "continent": "asia",
+    "subregion": "Güney Asya",
+    "colors": [
+      "black",
+      "red",
+      "green"
+    ],
+    "symbols": [
+      "coat_of_arms"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/af.svg",
+    "reviewed": false,
+    "layouts": [
+      "vertical_bands"
+    ]
+  },
+  {
+    "code": "ag",
+    "names": {
+      "tr": "Antigua ve Barbuda",
+      "en": "Antigua and Barbuda"
+    },
+    "aliases": [],
+    "continent": "north_america",
+    "subregion": "Karayipler",
+    "colors": [
+      "red",
+      "black",
+      "blue",
+      "white",
+      "yellow"
+    ],
+    "symbols": [
+      "sun"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/ag.svg",
+    "reviewed": false,
+    "layouts": [
+      "other"
+    ]
+  },
+  {
+    "code": "al",
+    "names": {
+      "tr": "Arnavutluk",
+      "en": "Albania"
+    },
+    "aliases": [
+      "Arnavutluk Cumhuriyeti",
+      "Republic of Albania"
+    ],
+    "continent": "europe",
+    "subregion": "Güneydoğu Avrupa",
+    "colors": [
+      "red",
+      "black"
+    ],
+    "symbols": [
+      "animal"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/al.svg",
+    "reviewed": false,
+    "layouts": [
+      "plain"
+    ]
+  },
+  {
+    "code": "am",
+    "names": {
+      "tr": "Ermenistan",
+      "en": "Armenia"
+    },
+    "aliases": [
+      "Ermenistan Cumhuriyeti",
+      "Republic of Armenia"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "colors": [
+      "red",
+      "blue",
+      "orange"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/am.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "ao",
+    "names": {
+      "tr": "Angola",
+      "en": "Angola"
+    },
+    "aliases": [
+      "Angola Cumhuriyeti",
+      "Republic of Angola"
+    ],
+    "continent": "africa",
+    "subregion": "Orta Afrika",
+    "colors": [
+      "red",
+      "black",
+      "yellow"
+    ],
+    "symbols": [
+      "geometric_emblem",
+      "weapon",
+      "star"
+    ],
+    "symbolCount": 3,
+    "image": "/flags/ao.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "ar",
+    "names": {
+      "tr": "Arjantin",
+      "en": "Argentina"
+    },
+    "aliases": [
+      "Arjantin Cumhuriyeti",
+      "Argentine Republic"
+    ],
+    "continent": "south_america",
+    "subregion": "Güney Amerika",
+    "colors": [
+      "lightblue",
+      "white",
+      "yellow"
+    ],
+    "symbols": [
+      "sun"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/ar.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "at",
+    "names": {
+      "tr": "Avusturya",
+      "en": "Austria"
+    },
+    "aliases": [
+      "Avusturya Cumhuriyeti",
+      "Republic of Austria"
+    ],
+    "continent": "europe",
+    "subregion": "Orta Avrupa",
+    "colors": [
+      "red",
+      "white"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/at.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "au",
+    "names": {
+      "tr": "Avustralya",
+      "en": "Australia"
+    },
+    "aliases": [
+      "Avustralya Federal Devleti",
+      "Commonwealth of Australia"
+    ],
+    "continent": "oceania",
+    "subregion": "Avustralya ve Yeni Zelanda",
+    "colors": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "symbols": [
+      "union_jack",
+      "star"
+    ],
+    "symbolCount": 7,
+    "image": "/flags/au.svg",
+    "reviewed": false,
+    "layouts": [
+      "canton"
+    ]
+  },
+  {
+    "code": "az",
+    "names": {
+      "tr": "Azerbaycan",
+      "en": "Azerbaijan"
+    },
+    "aliases": [
+      "Azerbaycan Cumhuriyeti",
+      "Republic of Azerbaijan"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "colors": [
+      "lightblue",
+      "red",
+      "green",
+      "white"
+    ],
+    "symbols": [
+      "crescent",
+      "star"
+    ],
+    "symbolCount": 2,
+    "image": "/flags/az.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "ba",
+    "names": {
+      "tr": "Bosna-Hersek",
+      "en": "Bosnia and Herzegovina"
+    },
+    "aliases": [
+      "Bosna ve Hersek",
+      "Bosna"
+    ],
+    "continent": "europe",
+    "subregion": "Güneydoğu Avrupa",
+    "colors": [
+      "blue",
+      "yellow",
+      "white"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 9,
+    "image": "/flags/ba.svg",
+    "reviewed": false,
+    "layouts": [
+      "other"
+    ]
+  },
+  {
+    "code": "bb",
+    "names": {
+      "tr": "Barbados",
+      "en": "Barbados"
+    },
+    "aliases": [],
+    "continent": "north_america",
+    "subregion": "Karayipler",
+    "colors": [
+      "blue",
+      "yellow",
+      "black"
+    ],
+    "symbols": [
+      "weapon"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/bb.svg",
+    "reviewed": false,
+    "layouts": [
+      "vertical_bands"
+    ]
+  },
+  {
+    "code": "bd",
+    "names": {
+      "tr": "Bangladeş",
+      "en": "Bangladesh"
+    },
+    "aliases": [
+      "Bangladeş Halk Cumhuriyeti",
+      "People's Republic of Bangladesh"
+    ],
+    "continent": "asia",
+    "subregion": "Güney Asya",
+    "colors": [
+      "green",
+      "red"
+    ],
+    "symbols": [
+      "disc"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/bd.svg",
+    "reviewed": false,
+    "layouts": [
+      "plain"
+    ]
+  },
+  {
+    "code": "be",
+    "names": {
+      "tr": "Belçika",
+      "en": "Belgium"
+    },
+    "aliases": [
+      "Belçika Krallığı",
+      "Kingdom of Belgium"
+    ],
+    "continent": "europe",
+    "subregion": "Batı Avrupa",
+    "colors": [
+      "black",
+      "yellow",
+      "red"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/be.svg",
+    "reviewed": false,
+    "layouts": [
+      "vertical_bands"
+    ]
+  },
+  {
+    "code": "bf",
+    "names": {
+      "tr": "Burkina Faso",
+      "en": "Burkina Faso"
+    },
+    "aliases": [],
+    "continent": "africa",
+    "subregion": "Batı Afrika",
+    "colors": [
+      "red",
+      "green",
+      "yellow"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/bf.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "bg",
+    "names": {
+      "tr": "Bulgaristan",
+      "en": "Bulgaria"
+    },
+    "aliases": [
+      "Bulgaristan Cumhuriyeti",
+      "Republic of Bulgaria"
+    ],
+    "continent": "europe",
+    "subregion": "Güneydoğu Avrupa",
+    "colors": [
+      "white",
+      "green",
+      "red"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/bg.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "bh",
+    "names": {
+      "tr": "Bahreyn",
+      "en": "Bahrain"
+    },
+    "aliases": [
+      "Bahreyn Krallığı",
+      "Kingdom of Bahrain"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "colors": [
+      "white",
+      "red"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/bh.svg",
+    "reviewed": false,
+    "layouts": [
+      "other"
+    ]
+  },
+  {
+    "code": "bi",
+    "names": {
+      "tr": "Burundi",
+      "en": "Burundi"
+    },
+    "aliases": [
+      "Burundi Cumhuriyeti",
+      "Republic of Burundi"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "colors": [
+      "red",
+      "green",
+      "white"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 3,
+    "image": "/flags/bi.svg",
+    "reviewed": false,
+    "layouts": [
+      "saltire"
+    ]
+  },
+  {
+    "code": "bj",
+    "names": {
+      "tr": "Benin",
+      "en": "Benin"
+    },
+    "aliases": [
+      "Benin Cumhuriyeti",
+      "Republic of Benin"
+    ],
+    "continent": "africa",
+    "subregion": "Batı Afrika",
+    "colors": [
+      "green",
+      "yellow",
+      "red"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/bj.svg",
+    "reviewed": false,
+    "layouts": [
+      "vertical_bands",
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "bn",
+    "names": {
+      "tr": "Brunei",
+      "en": "Brunei"
+    },
+    "aliases": [
+      "Brunei Barış ülkesi Devleti (Darü's-Selam)",
+      "Nation of Brunei, Abode of Peace"
+    ],
+    "continent": "asia",
+    "subregion": "Güneydoğu Asya",
+    "colors": [
+      "yellow",
+      "white",
+      "black"
+    ],
+    "symbols": [
+      "coat_of_arms"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/bn.svg",
+    "reviewed": false,
+    "layouts": [
+      "diagonal"
+    ]
+  },
+  {
+    "code": "bo",
+    "names": {
+      "tr": "Bolivya",
+      "en": "Bolivia"
+    },
+    "aliases": [
+      "Bolivya çokuluslu Devleti",
+      "Plurinational State of Bolivia"
+    ],
+    "continent": "south_america",
+    "subregion": "Güney Amerika",
+    "colors": [
+      "red",
+      "yellow",
+      "green"
+    ],
+    "symbols": [
+      "coat_of_arms"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/bo.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "br",
+    "names": {
+      "tr": "Brezilya",
+      "en": "Brazil"
+    },
+    "aliases": [
+      "Brezilya Federal Cumhuriyeti",
+      "Federative Republic of Brazil"
+    ],
+    "continent": "south_america",
+    "subregion": "Güney Amerika",
+    "colors": [
+      "green",
+      "yellow",
+      "blue",
+      "white"
+    ],
+    "symbols": [
+      "disc",
+      "star",
+      "text"
+    ],
+    "symbolCount": 3,
+    "image": "/flags/br.svg",
+    "reviewed": false,
+    "layouts": [
+      "other"
+    ]
+  },
+  {
+    "code": "bs",
+    "names": {
+      "tr": "Bahamalar",
+      "en": "Bahamas"
+    },
+    "aliases": [
+      "Bahama Milletler Topluluğu",
+      "Commonwealth of the Bahamas"
+    ],
+    "continent": "north_america",
+    "subregion": "Karayipler",
+    "colors": [
+      "lightblue",
+      "yellow",
+      "black"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/bs.svg",
+    "reviewed": false,
+    "layouts": [
+      "hoist_triangle",
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "bt",
+    "names": {
+      "tr": "Butan",
+      "en": "Bhutan"
+    },
+    "aliases": [
+      "Butan Krallığı",
+      "Kingdom of Bhutan"
+    ],
+    "continent": "asia",
+    "subregion": "Güney Asya",
+    "colors": [
+      "yellow",
+      "orange",
+      "white"
+    ],
+    "symbols": [
+      "animal"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/bt.svg",
+    "reviewed": false,
+    "layouts": [
+      "diagonal"
+    ]
+  },
+  {
+    "code": "bw",
+    "names": {
+      "tr": "Botsvana",
+      "en": "Botswana"
+    },
+    "aliases": [
+      "Botsvana Cumhuriyeti",
+      "Republic of Botswana"
+    ],
+    "continent": "africa",
+    "subregion": "Güney Afrika",
+    "colors": [
+      "lightblue",
+      "black",
+      "white"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/bw.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "by",
+    "names": {
+      "tr": "Belarus",
+      "en": "Belarus"
+    },
+    "aliases": [
+      "Belarus Cumhuriyeti",
+      "Republic of Belarus",
+      "Beyaz Rusya"
+    ],
+    "continent": "europe",
+    "subregion": "Doğu Avrupa",
+    "colors": [
+      "red",
+      "green",
+      "white"
+    ],
+    "symbols": [
+      "geometric_emblem"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/by.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands",
+      "other"
+    ]
+  },
+  {
+    "code": "bz",
+    "names": {
+      "tr": "Belize",
+      "en": "Belize"
+    },
+    "aliases": [],
+    "continent": "north_america",
+    "subregion": "Orta Amerika",
+    "colors": [
+      "blue",
+      "red"
+    ],
+    "symbols": [
+      "coat_of_arms"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/bz.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "ca",
+    "names": {
+      "tr": "Kanada",
+      "en": "Canada"
+    },
+    "aliases": [],
+    "continent": "north_america",
+    "subregion": "Kuzey Amerika",
+    "colors": [
+      "red",
+      "white"
+    ],
+    "symbols": [
+      "plant"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/ca.svg",
+    "reviewed": false,
+    "layouts": [
+      "vertical_bands"
+    ]
+  },
+  {
+    "code": "cd",
+    "names": {
+      "tr": "Kongo Demokratik Cumhuriyeti",
+      "en": "DR Congo"
+    },
+    "aliases": [
+      "Democratic Republic of the Congo",
+      "Kongo DC",
+      "Demokratik Kongo"
+    ],
+    "continent": "africa",
+    "subregion": "Orta Afrika",
+    "colors": [
+      "lightblue",
+      "red",
+      "yellow"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/cd.svg",
+    "reviewed": false,
+    "layouts": [
+      "diagonal"
+    ]
+  },
+  {
+    "code": "cf",
+    "names": {
+      "tr": "Orta Afrika Cumhuriyeti",
+      "en": "Central African Republic"
+    },
+    "aliases": [
+      "OAC"
+    ],
+    "continent": "africa",
+    "subregion": "Orta Afrika",
+    "colors": [
+      "blue",
+      "white",
+      "green",
+      "yellow",
+      "red"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/cf.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands",
+      "vertical_bands"
+    ]
+  },
+  {
+    "code": "cg",
+    "names": {
+      "tr": "Kongo Cumhuriyeti",
+      "en": "Republic of the Congo"
+    },
+    "aliases": [
+      "Kongo"
+    ],
+    "continent": "africa",
+    "subregion": "Orta Afrika",
+    "colors": [
+      "green",
+      "yellow",
+      "red"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/cg.svg",
+    "reviewed": false,
+    "layouts": [
+      "diagonal"
+    ]
+  },
+  {
+    "code": "ch",
+    "names": {
+      "tr": "İsviçre",
+      "en": "Switzerland"
+    },
+    "aliases": [
+      "İsviçre Konfederasyonu",
+      "Swiss Confederation"
+    ],
+    "continent": "europe",
+    "subregion": "Batı Avrupa",
+    "colors": [
+      "red",
+      "white"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/ch.svg",
+    "reviewed": false,
+    "layouts": [
+      "cross"
+    ]
+  },
+  {
+    "code": "ci",
+    "names": {
+      "tr": "Fildişi Sahili",
+      "en": "Ivory Coast"
+    },
+    "aliases": [
+      "Republic of Côte d'Ivoire",
+      "Cote d'Ivoire"
+    ],
+    "continent": "africa",
+    "subregion": "Batı Afrika",
+    "colors": [
+      "orange",
+      "white",
+      "green"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/ci.svg",
+    "reviewed": false,
+    "layouts": [
+      "vertical_bands"
+    ]
+  },
+  {
+    "code": "cl",
+    "names": {
+      "tr": "Şili",
+      "en": "Chile"
+    },
+    "aliases": [
+      "şili Cumhuriyeti",
+      "Republic of Chile"
+    ],
+    "continent": "south_america",
+    "subregion": "Güney Amerika",
+    "colors": [
+      "white",
+      "red",
+      "blue"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/cl.svg",
+    "reviewed": false,
+    "layouts": [
+      "canton",
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "cm",
+    "names": {
+      "tr": "Kamerun",
+      "en": "Cameroon"
+    },
+    "aliases": [
+      "Kamerun Cumhuriyeti",
+      "Republic of Cameroon"
+    ],
+    "continent": "africa",
+    "subregion": "Orta Afrika",
+    "colors": [
+      "green",
+      "red",
+      "yellow"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/cm.svg",
+    "reviewed": false,
+    "layouts": [
+      "vertical_bands"
+    ]
+  },
+  {
+    "code": "cn",
+    "names": {
+      "tr": "Çin",
+      "en": "China"
+    },
+    "aliases": [
+      "çin Halk Cumhuriyeti",
+      "People's Republic of China"
+    ],
+    "continent": "asia",
+    "subregion": "Doğu Asya",
+    "colors": [
+      "red",
+      "yellow"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 5,
+    "image": "/flags/cn.svg",
+    "reviewed": false,
+    "layouts": [
+      "plain"
+    ]
+  },
+  {
+    "code": "co",
+    "names": {
+      "tr": "Kolombiya",
+      "en": "Colombia"
+    },
+    "aliases": [
+      "Kolombiya Cumhuriyeti",
+      "Republic of Colombia"
+    ],
+    "continent": "south_america",
+    "subregion": "Güney Amerika",
+    "colors": [
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/co.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "cr",
+    "names": {
+      "tr": "Kosta Rika",
+      "en": "Costa Rica"
+    },
+    "aliases": [
+      "Kosta Rika Cumhuriyeti",
+      "Republic of Costa Rica"
+    ],
+    "continent": "north_america",
+    "subregion": "Orta Amerika",
+    "colors": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/cr.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "cu",
+    "names": {
+      "tr": "Küba",
+      "en": "Cuba"
+    },
+    "aliases": [
+      "Küba Cumhuriyeti",
+      "Republic of Cuba"
+    ],
+    "continent": "north_america",
+    "subregion": "Karayipler",
+    "colors": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/cu.svg",
+    "reviewed": false,
+    "layouts": [
+      "hoist_triangle",
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "cv",
+    "names": {
+      "tr": "Yeşil Burun Adaları",
+      "en": "Cape Verde"
+    },
+    "aliases": [
+      "Yeşil Burun",
+      "Yeşil Burun Cumhuriyeti",
+      "Republic of Cabo Verde",
+      "Cabo Verde",
+      "Cape Verde"
+    ],
+    "continent": "africa",
+    "subregion": "Batı Afrika",
+    "colors": [
+      "blue",
+      "white",
+      "red",
+      "yellow"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 10,
+    "image": "/flags/cv.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "cy",
+    "names": {
+      "tr": "Kıbrıs",
+      "en": "Cyprus"
+    },
+    "aliases": [
+      "Kıbrıs Cumhuriyeti",
+      "Republic of Cyprus"
+    ],
+    "continent": "europe",
+    "subregion": "Güney Avrupa",
+    "colors": [
+      "white",
+      "orange",
+      "green"
+    ],
+    "symbols": [
+      "geometric_emblem",
+      "plant"
+    ],
+    "symbolCount": 2,
+    "image": "/flags/cy.svg",
+    "reviewed": false,
+    "layouts": [
+      "plain"
+    ]
+  },
+  {
+    "code": "cz",
+    "names": {
+      "tr": "Çekya",
+      "en": "Czechia"
+    },
+    "aliases": [
+      "çek Cumhuriyeti",
+      "Czech Republic",
+      "Çek Cumhuriyeti"
+    ],
+    "continent": "europe",
+    "subregion": "Orta Avrupa",
+    "colors": [
+      "white",
+      "red",
+      "blue"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/cz.svg",
+    "reviewed": false,
+    "layouts": [
+      "hoist_triangle",
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "de",
+    "names": {
+      "tr": "Almanya",
+      "en": "Germany"
+    },
+    "aliases": [
+      "Almanya Federal Cumhuriyeti",
+      "Federal Republic of Germany"
+    ],
+    "continent": "europe",
+    "subregion": "Batı Avrupa",
+    "colors": [
+      "black",
+      "red",
+      "yellow"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/de.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "dj",
+    "names": {
+      "tr": "Cibuti",
+      "en": "Djibouti"
+    },
+    "aliases": [
+      "Cibuti Cumhuriyeti",
+      "Republic of Djibouti"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "colors": [
+      "lightblue",
+      "green",
+      "white",
+      "red"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/dj.svg",
+    "reviewed": false,
+    "layouts": [
+      "hoist_triangle",
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "dk",
+    "names": {
+      "tr": "Danimarka",
+      "en": "Denmark"
+    },
+    "aliases": [
+      "Danimarka Krallığı",
+      "Kingdom of Denmark"
+    ],
+    "continent": "europe",
+    "subregion": "Kuzey Avrupa",
+    "colors": [
+      "red",
+      "white"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/dk.svg",
+    "reviewed": false,
+    "layouts": [
+      "cross"
+    ]
+  },
+  {
+    "code": "dm",
+    "names": {
+      "tr": "Dominika",
+      "en": "Dominica"
+    },
+    "aliases": [
+      "Dominika Topluluğu",
+      "Commonwealth of Dominica"
+    ],
+    "continent": "north_america",
+    "subregion": "Karayipler",
+    "colors": [
+      "green",
+      "yellow",
+      "black",
+      "white",
+      "red"
+    ],
+    "symbols": [
+      "disc",
+      "animal",
+      "star"
+    ],
+    "symbolCount": 12,
+    "image": "/flags/dm.svg",
+    "reviewed": false,
+    "layouts": [
+      "cross"
+    ]
+  },
+  {
+    "code": "do",
+    "names": {
+      "tr": "Dominik Cumhuriyeti",
+      "en": "Dominican Republic"
+    },
+    "aliases": [],
+    "continent": "north_america",
+    "subregion": "Karayipler",
+    "colors": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "symbols": [
+      "coat_of_arms"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/do.svg",
+    "reviewed": false,
+    "layouts": [
+      "cross",
+      "quartered"
+    ]
+  },
+  {
+    "code": "dz",
+    "names": {
+      "tr": "Cezayir",
+      "en": "Algeria"
+    },
+    "aliases": [
+      "Cezayir Demokratik Halk Cumhuriyeti",
+      "People's Democratic Republic of Algeria"
+    ],
+    "continent": "africa",
+    "subregion": "Kuzey Afrika",
+    "colors": [
+      "green",
+      "white",
+      "red"
+    ],
+    "symbols": [
+      "crescent",
+      "star"
+    ],
+    "symbolCount": 2,
+    "image": "/flags/dz.svg",
+    "reviewed": false,
+    "layouts": [
+      "vertical_bands"
+    ]
+  },
+  {
+    "code": "ec",
+    "names": {
+      "tr": "Ekvador",
+      "en": "Ecuador"
+    },
+    "aliases": [
+      "Ekvador Cumhuriyeti",
+      "Republic of Ecuador"
+    ],
+    "continent": "south_america",
+    "subregion": "Güney Amerika",
+    "colors": [
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "symbols": [
+      "coat_of_arms"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/ec.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "ee",
+    "names": {
+      "tr": "Estonya",
+      "en": "Estonia"
+    },
+    "aliases": [
+      "Estonya Cumhuriyeti",
+      "Republic of Estonia"
+    ],
+    "continent": "europe",
+    "subregion": "Kuzey Avrupa",
+    "colors": [
+      "blue",
+      "black",
+      "white"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/ee.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "eg",
+    "names": {
+      "tr": "Mısır",
+      "en": "Egypt"
+    },
+    "aliases": [
+      "Mısır Arap Cumhuriyeti",
+      "Arab Republic of Egypt"
+    ],
+    "continent": "africa",
+    "subregion": "Kuzey Afrika",
+    "colors": [
+      "red",
+      "white",
+      "black"
+    ],
+    "symbols": [
+      "coat_of_arms"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/eg.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "er",
+    "names": {
+      "tr": "Eritre",
+      "en": "Eritrea"
+    },
+    "aliases": [
+      "Eritre Devleti",
+      "State of Eritrea"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "colors": [
+      "green",
+      "blue",
+      "red",
+      "yellow"
+    ],
+    "symbols": [
+      "plant"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/er.svg",
+    "reviewed": false,
+    "layouts": [
+      "hoist_triangle"
+    ]
+  },
+  {
+    "code": "es",
+    "names": {
+      "tr": "İspanya",
+      "en": "Spain"
+    },
+    "aliases": [
+      "İspanya Krallığı",
+      "Kingdom of Spain"
+    ],
+    "continent": "europe",
+    "subregion": "Güney Avrupa",
+    "colors": [
+      "red",
+      "yellow"
+    ],
+    "symbols": [
+      "coat_of_arms"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/es.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "et",
+    "names": {
+      "tr": "Etiyopya",
+      "en": "Ethiopia"
+    },
+    "aliases": [
+      "Etiyopya Federal Demokratik Cumhuriyeti",
+      "Federal Democratic Republic of Ethiopia"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "colors": [
+      "green",
+      "yellow",
+      "red",
+      "blue"
+    ],
+    "symbols": [
+      "disc",
+      "star"
+    ],
+    "symbolCount": 2,
+    "image": "/flags/et.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "fi",
+    "names": {
+      "tr": "Finlandiya",
+      "en": "Finland"
+    },
+    "aliases": [
+      "Finlandiya Cumhuriyeti",
+      "Republic of Finland"
+    ],
+    "continent": "europe",
+    "subregion": "Kuzey Avrupa",
+    "colors": [
+      "white",
+      "blue"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/fi.svg",
+    "reviewed": false,
+    "layouts": [
+      "cross"
+    ]
+  },
+  {
+    "code": "fj",
+    "names": {
+      "tr": "Fiji",
+      "en": "Fiji"
+    },
+    "aliases": [
+      "Fiji Cumhuriyeti",
+      "Republic of Fiji"
+    ],
+    "continent": "oceania",
+    "subregion": "Melanezya",
+    "colors": [
+      "lightblue",
+      "red",
+      "white",
+      "blue"
+    ],
+    "symbols": [
+      "union_jack",
+      "coat_of_arms"
+    ],
+    "symbolCount": 2,
+    "image": "/flags/fj.svg",
+    "reviewed": false,
+    "layouts": [
+      "canton"
+    ]
+  },
+  {
+    "code": "fm",
+    "names": {
+      "tr": "Mikronezya",
+      "en": "Micronesia"
+    },
+    "aliases": [
+      "Mikronezya Federal Devletleri",
+      "Federated States of Micronesia"
+    ],
+    "continent": "oceania",
+    "subregion": "Mikronezya",
+    "colors": [
+      "lightblue",
+      "white"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 4,
+    "image": "/flags/fm.svg",
+    "reviewed": false,
+    "layouts": [
+      "plain"
+    ]
+  },
+  {
+    "code": "fr",
+    "names": {
+      "tr": "Fransa",
+      "en": "France"
+    },
+    "aliases": [
+      "Fransa Cumhuriyeti",
+      "French Republic"
+    ],
+    "continent": "europe",
+    "subregion": "Batı Avrupa",
+    "colors": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/fr.svg",
+    "reviewed": false,
+    "layouts": [
+      "vertical_bands"
+    ]
+  },
+  {
+    "code": "ga",
+    "names": {
+      "tr": "Gabon",
+      "en": "Gabon"
+    },
+    "aliases": [
+      "Gabon Cumhuriyeti",
+      "Gabonese Republic"
+    ],
+    "continent": "africa",
+    "subregion": "Orta Afrika",
+    "colors": [
+      "green",
+      "yellow",
+      "blue"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/ga.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "gb",
+    "names": {
+      "tr": "Birleşik Krallık",
+      "en": "United Kingdom"
+    },
+    "aliases": [
+      "Büyük Britanya ve Kuzey İrlanda Birleşik Krallığı",
+      "United Kingdom of Great Britain and Northern Ireland",
+      "İngiltere",
+      "Britanya",
+      "UK"
+    ],
+    "continent": "europe",
+    "subregion": "Kuzey Avrupa",
+    "colors": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/gb.svg",
+    "reviewed": false,
+    "layouts": [
+      "cross",
+      "saltire"
+    ]
+  },
+  {
+    "code": "gd",
+    "names": {
+      "tr": "Grenada",
+      "en": "Grenada"
+    },
+    "aliases": [],
+    "continent": "north_america",
+    "subregion": "Karayipler",
+    "colors": [
+      "red",
+      "yellow",
+      "green"
+    ],
+    "symbols": [
+      "disc",
+      "star",
+      "plant"
+    ],
+    "symbolCount": 9,
+    "image": "/flags/gd.svg",
+    "reviewed": false,
+    "layouts": [
+      "bordered",
+      "saltire"
+    ]
+  },
+  {
+    "code": "ge",
+    "names": {
+      "tr": "Gürcistan",
+      "en": "Georgia"
+    },
+    "aliases": [],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "colors": [
+      "white",
+      "red"
+    ],
+    "symbols": [
+      "cross_emblem"
+    ],
+    "symbolCount": 4,
+    "image": "/flags/ge.svg",
+    "reviewed": false,
+    "layouts": [
+      "cross"
+    ]
+  },
+  {
+    "code": "gh",
+    "names": {
+      "tr": "Gana",
+      "en": "Ghana"
+    },
+    "aliases": [
+      "Gana Cumhuriyeti",
+      "Republic of Ghana"
+    ],
+    "continent": "africa",
+    "subregion": "Batı Afrika",
+    "colors": [
+      "red",
+      "yellow",
+      "green",
+      "black"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/gh.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "gm",
+    "names": {
+      "tr": "Gambiya",
+      "en": "Gambia"
+    },
+    "aliases": [
+      "Gambiya Cumhuriyeti",
+      "Republic of the Gambia"
+    ],
+    "continent": "africa",
+    "subregion": "Batı Afrika",
+    "colors": [
+      "red",
+      "white",
+      "blue",
+      "green"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/gm.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "gn",
+    "names": {
+      "tr": "Gine",
+      "en": "Guinea"
+    },
+    "aliases": [
+      "Gine Cumhuriyeti",
+      "Republic of Guinea"
+    ],
+    "continent": "africa",
+    "subregion": "Batı Afrika",
+    "colors": [
+      "red",
+      "yellow",
+      "green"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/gn.svg",
+    "reviewed": false,
+    "layouts": [
+      "vertical_bands"
+    ]
+  },
+  {
+    "code": "gq",
+    "names": {
+      "tr": "Ekvator Ginesi",
+      "en": "Equatorial Guinea"
+    },
+    "aliases": [
+      "Ekvator Ginesi Cumhuriyeti",
+      "Republic of Equatorial Guinea"
+    ],
+    "continent": "africa",
+    "subregion": "Orta Afrika",
+    "colors": [
+      "green",
+      "white",
+      "red",
+      "blue"
+    ],
+    "symbols": [
+      "coat_of_arms"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/gq.svg",
+    "reviewed": false,
+    "layouts": [
+      "hoist_triangle",
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "gr",
+    "names": {
+      "tr": "Yunanistan",
+      "en": "Greece"
+    },
+    "aliases": [
+      "Helen Cumhuriyeti",
+      "Hellenic Republic"
+    ],
+    "continent": "europe",
+    "subregion": "Güney Avrupa",
+    "colors": [
+      "blue",
+      "white"
+    ],
+    "symbols": [
+      "cross_emblem"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/gr.svg",
+    "reviewed": false,
+    "layouts": [
+      "canton",
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "gt",
+    "names": {
+      "tr": "Guatemala",
+      "en": "Guatemala"
+    },
+    "aliases": [
+      "Guatemala Cumhuriyeti",
+      "Republic of Guatemala"
+    ],
+    "continent": "north_america",
+    "subregion": "Orta Amerika",
+    "colors": [
+      "lightblue",
+      "white"
+    ],
+    "symbols": [
+      "coat_of_arms"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/gt.svg",
+    "reviewed": false,
+    "layouts": [
+      "vertical_bands"
+    ]
+  },
+  {
+    "code": "gw",
+    "names": {
+      "tr": "Gine-Bissau",
+      "en": "Guinea-Bissau"
+    },
+    "aliases": [
+      "Gine-Bissau Cumhuriyeti",
+      "Republic of Guinea-Bissau"
+    ],
+    "continent": "africa",
+    "subregion": "Batı Afrika",
+    "colors": [
+      "red",
+      "yellow",
+      "green",
+      "black"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/gw.svg",
+    "reviewed": false,
+    "layouts": [
+      "vertical_bands",
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "gy",
+    "names": {
+      "tr": "Guyana",
+      "en": "Guyana"
+    },
+    "aliases": [
+      "Guyana Kooperatif Cumhuriyeti",
+      "Co-operative Republic of Guyana"
+    ],
+    "continent": "south_america",
+    "subregion": "Güney Amerika",
+    "colors": [
+      "green",
+      "yellow",
+      "red",
+      "white",
+      "black"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/gy.svg",
+    "reviewed": false,
+    "layouts": [
+      "hoist_triangle"
+    ]
+  },
+  {
+    "code": "hn",
+    "names": {
+      "tr": "Honduras",
+      "en": "Honduras"
+    },
+    "aliases": [
+      "Honduras Cumhuriyeti",
+      "Republic of Honduras"
+    ],
+    "continent": "north_america",
+    "subregion": "Orta Amerika",
+    "colors": [
+      "blue",
+      "white"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 5,
+    "image": "/flags/hn.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "hr",
+    "names": {
+      "tr": "Hırvatistan",
+      "en": "Croatia"
+    },
+    "aliases": [
+      "Hırvatistan Cumhuriyeti",
+      "Republic of Croatia"
+    ],
+    "continent": "europe",
+    "subregion": "Güneydoğu Avrupa",
+    "colors": [
+      "red",
+      "white",
+      "blue"
+    ],
+    "symbols": [
+      "coat_of_arms"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/hr.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "ht",
+    "names": {
+      "tr": "Haiti",
+      "en": "Haiti"
+    },
+    "aliases": [
+      "Haiti Cumhuriyeti",
+      "Republic of Haiti"
+    ],
+    "continent": "north_america",
+    "subregion": "Karayipler",
+    "colors": [
+      "blue",
+      "red"
+    ],
+    "symbols": [
+      "coat_of_arms"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/ht.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "hu",
+    "names": {
+      "tr": "Macaristan",
+      "en": "Hungary"
+    },
+    "aliases": [],
+    "continent": "europe",
+    "subregion": "Orta Avrupa",
+    "colors": [
+      "red",
+      "white",
+      "green"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/hu.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "id",
+    "names": {
+      "tr": "Endonezya",
+      "en": "Indonesia"
+    },
+    "aliases": [
+      "Endonezya Cumhuriyeti",
+      "Republic of Indonesia"
+    ],
+    "continent": "asia",
+    "subregion": "Güneydoğu Asya",
+    "colors": [
+      "red",
+      "white"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/id.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "ie",
+    "names": {
+      "tr": "İrlanda",
+      "en": "Ireland"
+    },
+    "aliases": [
+      "İrlanda Cumhuriyeti",
+      "Republic of Ireland"
+    ],
+    "continent": "europe",
+    "subregion": "Kuzey Avrupa",
+    "colors": [
+      "green",
+      "white",
+      "orange"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/ie.svg",
+    "reviewed": false,
+    "layouts": [
+      "vertical_bands"
+    ]
+  },
+  {
+    "code": "il",
+    "names": {
+      "tr": "İsrail",
+      "en": "Israel"
+    },
+    "aliases": [
+      "İsrail Devleti",
+      "State of Israel"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "colors": [
+      "white",
+      "blue"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/il.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "in",
+    "names": {
+      "tr": "Hindistan",
+      "en": "India"
+    },
+    "aliases": [
+      "Hindistan Cumhuriyeti",
+      "Republic of India"
+    ],
+    "continent": "asia",
+    "subregion": "Güney Asya",
+    "colors": [
+      "orange",
+      "white",
+      "green",
+      "blue"
+    ],
+    "symbols": [
+      "geometric_emblem"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/in.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "iq",
+    "names": {
+      "tr": "Irak",
+      "en": "Iraq"
+    },
+    "aliases": [
+      "Irak Cumhuriyeti",
+      "Republic of Iraq"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "colors": [
+      "red",
+      "white",
+      "black",
+      "green"
+    ],
+    "symbols": [
+      "text"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/iq.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "ir",
+    "names": {
+      "tr": "İran",
+      "en": "Iran"
+    },
+    "aliases": [
+      "İran İslam Cumhuriyeti",
+      "Islamic Republic of Iran"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "colors": [
+      "green",
+      "white",
+      "red"
+    ],
+    "symbols": [
+      "geometric_emblem",
+      "text"
+    ],
+    "symbolCount": 2,
+    "image": "/flags/ir.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "is",
+    "names": {
+      "tr": "İzlanda",
+      "en": "Iceland"
+    },
+    "aliases": [],
+    "continent": "europe",
+    "subregion": "Kuzey Avrupa",
+    "colors": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/is.svg",
+    "reviewed": false,
+    "layouts": [
+      "cross"
+    ]
+  },
+  {
+    "code": "it",
+    "names": {
+      "tr": "İtalya",
+      "en": "Italy"
+    },
+    "aliases": [
+      "İtalya Cumhuriyeti",
+      "Italian Republic"
+    ],
+    "continent": "europe",
+    "subregion": "Güney Avrupa",
+    "colors": [
+      "green",
+      "white",
+      "red"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/it.svg",
+    "reviewed": false,
+    "layouts": [
+      "vertical_bands"
+    ]
+  },
+  {
+    "code": "jm",
+    "names": {
+      "tr": "Jamaika",
+      "en": "Jamaica"
+    },
+    "aliases": [],
+    "continent": "north_america",
+    "subregion": "Karayipler",
+    "colors": [
+      "green",
+      "yellow",
+      "black"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/jm.svg",
+    "reviewed": false,
+    "layouts": [
+      "saltire"
+    ]
+  },
+  {
+    "code": "jo",
+    "names": {
+      "tr": "Ürdün",
+      "en": "Jordan"
+    },
+    "aliases": [
+      "ürdün Hâşimi Krallığı",
+      "Hashemite Kingdom of Jordan"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "colors": [
+      "black",
+      "white",
+      "green",
+      "red"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/jo.svg",
+    "reviewed": false,
+    "layouts": [
+      "hoist_triangle",
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "jp",
+    "names": {
+      "tr": "Japonya",
+      "en": "Japan"
+    },
+    "aliases": [],
+    "continent": "asia",
+    "subregion": "Doğu Asya",
+    "colors": [
+      "white",
+      "red"
+    ],
+    "symbols": [
+      "disc"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/jp.svg",
+    "reviewed": false,
+    "layouts": [
+      "plain"
+    ]
+  },
+  {
+    "code": "ke",
+    "names": {
+      "tr": "Kenya",
+      "en": "Kenya"
+    },
+    "aliases": [
+      "Kenya Cumhuriyeti",
+      "Republic of Kenya"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "colors": [
+      "black",
+      "red",
+      "green",
+      "white"
+    ],
+    "symbols": [
+      "geometric_emblem",
+      "weapon"
+    ],
+    "symbolCount": 2,
+    "image": "/flags/ke.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "kg",
+    "names": {
+      "tr": "Kırgızistan",
+      "en": "Kyrgyzstan"
+    },
+    "aliases": [
+      "Kırgız Cumhuriyeti",
+      "Kyrgyz Republic"
+    ],
+    "continent": "asia",
+    "subregion": "Orta Asya",
+    "colors": [
+      "red",
+      "yellow"
+    ],
+    "symbols": [
+      "sun"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/kg.svg",
+    "reviewed": false,
+    "layouts": [
+      "plain"
+    ]
+  },
+  {
+    "code": "kh",
+    "names": {
+      "tr": "Kamboçya",
+      "en": "Cambodia"
+    },
+    "aliases": [
+      "Kamboçya Krallığı",
+      "Kingdom of Cambodia"
+    ],
+    "continent": "asia",
+    "subregion": "Güneydoğu Asya",
+    "colors": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "symbols": [
+      "geometric_emblem"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/kh.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "ki",
+    "names": {
+      "tr": "Kiribati",
+      "en": "Kiribati"
+    },
+    "aliases": [
+      "Kiribati Cumhuriyeti",
+      "Independent and Sovereign Republic of Kiribati"
+    ],
+    "continent": "oceania",
+    "subregion": "Mikronezya",
+    "colors": [
+      "red",
+      "white",
+      "blue",
+      "yellow"
+    ],
+    "symbols": [
+      "sun",
+      "animal"
+    ],
+    "symbolCount": 2,
+    "image": "/flags/ki.svg",
+    "reviewed": false,
+    "layouts": [
+      "other"
+    ]
+  },
+  {
+    "code": "km",
+    "names": {
+      "tr": "Komorlar",
+      "en": "Comoros"
+    },
+    "aliases": [
+      "Komorlar Birliği",
+      "Union of the Comoros"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "colors": [
+      "yellow",
+      "white",
+      "red",
+      "blue",
+      "green"
+    ],
+    "symbols": [
+      "crescent",
+      "star"
+    ],
+    "symbolCount": 5,
+    "image": "/flags/km.svg",
+    "reviewed": false,
+    "layouts": [
+      "hoist_triangle",
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "kn",
+    "names": {
+      "tr": "Saint Kitts ve Nevis",
+      "en": "Saint Kitts and Nevis"
+    },
+    "aliases": [
+      "Saint Kitts ve Nevis Federasyonu",
+      "Federation of Saint Christopher and Nevis",
+      "St. Kitts ve Nevis"
+    ],
+    "continent": "north_america",
+    "subregion": "Karayipler",
+    "colors": [
+      "green",
+      "red",
+      "yellow",
+      "black",
+      "white"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 2,
+    "image": "/flags/kn.svg",
+    "reviewed": false,
+    "layouts": [
+      "diagonal"
+    ]
+  },
+  {
+    "code": "kp",
+    "names": {
+      "tr": "Kuzey Kore",
+      "en": "North Korea"
+    },
+    "aliases": [
+      "Kore Demokratik Halk Cumhuriyeti",
+      "Democratic People's Republic of Korea"
+    ],
+    "continent": "asia",
+    "subregion": "Doğu Asya",
+    "colors": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "symbols": [
+      "disc",
+      "star"
+    ],
+    "symbolCount": 2,
+    "image": "/flags/kp.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "kr",
+    "names": {
+      "tr": "Güney Kore",
+      "en": "South Korea"
+    },
+    "aliases": [
+      "Kore Cumhuriyeti",
+      "Republic of Korea"
+    ],
+    "continent": "asia",
+    "subregion": "Doğu Asya",
+    "colors": [
+      "white",
+      "red",
+      "blue",
+      "black"
+    ],
+    "symbols": [
+      "geometric_emblem"
+    ],
+    "symbolCount": 5,
+    "image": "/flags/kr.svg",
+    "reviewed": false,
+    "layouts": [
+      "plain"
+    ]
+  },
+  {
+    "code": "kw",
+    "names": {
+      "tr": "Kuveyt",
+      "en": "Kuwait"
+    },
+    "aliases": [
+      "Kuveyt Devleti",
+      "State of Kuwait"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "colors": [
+      "green",
+      "white",
+      "red",
+      "black"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/kw.svg",
+    "reviewed": false,
+    "layouts": [
+      "hoist_triangle",
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "kz",
+    "names": {
+      "tr": "Kazakistan",
+      "en": "Kazakhstan"
+    },
+    "aliases": [
+      "Kazakistan Cumhuriyeti",
+      "Republic of Kazakhstan"
+    ],
+    "continent": "asia",
+    "subregion": "Orta Asya",
+    "colors": [
+      "lightblue",
+      "yellow"
+    ],
+    "symbols": [
+      "sun",
+      "animal",
+      "geometric_emblem"
+    ],
+    "symbolCount": 3,
+    "image": "/flags/kz.svg",
+    "reviewed": false,
+    "layouts": [
+      "plain"
+    ]
+  },
+  {
+    "code": "la",
+    "names": {
+      "tr": "Laos",
+      "en": "Laos"
+    },
+    "aliases": [
+      "Laos Demokratik Halk Cumhuriyeti",
+      "Lao People's Democratic Republic"
+    ],
+    "continent": "asia",
+    "subregion": "Güneydoğu Asya",
+    "colors": [
+      "red",
+      "blue",
+      "white"
+    ],
+    "symbols": [
+      "disc"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/la.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "lb",
+    "names": {
+      "tr": "Lübnan",
+      "en": "Lebanon"
+    },
+    "aliases": [
+      "Lübnan Cumhuriyeti",
+      "Lebanese Republic"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "colors": [
+      "red",
+      "white",
+      "green"
+    ],
+    "symbols": [
+      "plant"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/lb.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "lc",
+    "names": {
+      "tr": "Saint Lucia",
+      "en": "Saint Lucia"
+    },
+    "aliases": [
+      "St. Lucia"
+    ],
+    "continent": "north_america",
+    "subregion": "Karayipler",
+    "colors": [
+      "lightblue",
+      "yellow",
+      "black",
+      "white"
+    ],
+    "symbols": [
+      "geometric_emblem"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/lc.svg",
+    "reviewed": false,
+    "layouts": [
+      "plain"
+    ]
+  },
+  {
+    "code": "li",
+    "names": {
+      "tr": "Lihtenştayn",
+      "en": "Liechtenstein"
+    },
+    "aliases": [
+      "Lihtenştayn Prensliği",
+      "Principality of Liechtenstein"
+    ],
+    "continent": "europe",
+    "subregion": "Batı Avrupa",
+    "colors": [
+      "blue",
+      "red",
+      "yellow"
+    ],
+    "symbols": [
+      "crown"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/li.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "lk",
+    "names": {
+      "tr": "Sri Lanka",
+      "en": "Sri Lanka"
+    },
+    "aliases": [
+      "Sri Lanka Demokratik Sosyalist Cumhuriyeti",
+      "Democratic Socialist Republic of Sri Lanka"
+    ],
+    "continent": "asia",
+    "subregion": "Güney Asya",
+    "colors": [
+      "maroon",
+      "yellow",
+      "orange",
+      "green"
+    ],
+    "symbols": [
+      "animal",
+      "weapon",
+      "plant"
+    ],
+    "symbolCount": 3,
+    "image": "/flags/lk.svg",
+    "reviewed": false,
+    "layouts": [
+      "bordered",
+      "vertical_bands"
+    ]
+  },
+  {
+    "code": "lr",
+    "names": {
+      "tr": "Liberya",
+      "en": "Liberia"
+    },
+    "aliases": [
+      "Liberya Cumhuriyeti",
+      "Republic of Liberia"
+    ],
+    "continent": "africa",
+    "subregion": "Batı Afrika",
+    "colors": [
+      "red",
+      "white",
+      "blue"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/lr.svg",
+    "reviewed": false,
+    "layouts": [
+      "canton",
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "ls",
+    "names": {
+      "tr": "Lesotho",
+      "en": "Lesotho"
+    },
+    "aliases": [
+      "Lesotho Krallığı",
+      "Kingdom of Lesotho"
+    ],
+    "continent": "africa",
+    "subregion": "Güney Afrika",
+    "colors": [
+      "blue",
+      "white",
+      "green",
+      "black"
+    ],
+    "symbols": [
+      "geometric_emblem"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/ls.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "lt",
+    "names": {
+      "tr": "Litvanya",
+      "en": "Lithuania"
+    },
+    "aliases": [
+      "Litvanya Cumhuriyeti",
+      "Republic of Lithuania"
+    ],
+    "continent": "europe",
+    "subregion": "Kuzey Avrupa",
+    "colors": [
+      "yellow",
+      "green",
+      "red"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/lt.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "lu",
+    "names": {
+      "tr": "Lüksemburg",
+      "en": "Luxembourg"
+    },
+    "aliases": [
+      "Lüksemburg Büyük Dükalığı",
+      "Grand Duchy of Luxembourg"
+    ],
+    "continent": "europe",
+    "subregion": "Batı Avrupa",
+    "colors": [
+      "red",
+      "white",
+      "lightblue"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/lu.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "lv",
+    "names": {
+      "tr": "Letonya",
+      "en": "Latvia"
+    },
+    "aliases": [
+      "Letonya Cumhuriyeti",
+      "Republic of Latvia"
+    ],
+    "continent": "europe",
+    "subregion": "Kuzey Avrupa",
+    "colors": [
+      "maroon",
+      "white"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/lv.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "ly",
+    "names": {
+      "tr": "Libya",
+      "en": "Libya"
+    },
+    "aliases": [
+      "Libya Devleti",
+      "State of Libya"
+    ],
+    "continent": "africa",
+    "subregion": "Kuzey Afrika",
+    "colors": [
+      "red",
+      "black",
+      "green",
+      "white"
+    ],
+    "symbols": [
+      "crescent",
+      "star"
+    ],
+    "symbolCount": 2,
+    "image": "/flags/ly.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "ma",
+    "names": {
+      "tr": "Fas",
+      "en": "Morocco"
+    },
+    "aliases": [
+      "Fas Krallığı",
+      "Kingdom of Morocco"
+    ],
+    "continent": "africa",
+    "subregion": "Kuzey Afrika",
+    "colors": [
+      "red",
+      "green"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/ma.svg",
+    "reviewed": false,
+    "layouts": [
+      "plain"
+    ]
+  },
+  {
+    "code": "mc",
+    "names": {
+      "tr": "Monako",
+      "en": "Monaco"
+    },
+    "aliases": [
+      "Monako Prensliği",
+      "Principality of Monaco"
+    ],
+    "continent": "europe",
+    "subregion": "Batı Avrupa",
+    "colors": [
+      "red",
+      "white"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/mc.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "md",
+    "names": {
+      "tr": "Moldova",
+      "en": "Moldova"
+    },
+    "aliases": [
+      "Moldova Cumhuriyeti",
+      "Republic of Moldova"
+    ],
+    "continent": "europe",
+    "subregion": "Doğu Avrupa",
+    "colors": [
+      "blue",
+      "yellow",
+      "red"
+    ],
+    "symbols": [
+      "coat_of_arms"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/md.svg",
+    "reviewed": false,
+    "layouts": [
+      "vertical_bands"
+    ]
+  },
+  {
+    "code": "me",
+    "names": {
+      "tr": "Karadağ",
+      "en": "Montenegro"
+    },
+    "aliases": [],
+    "continent": "europe",
+    "subregion": "Güneydoğu Avrupa",
+    "colors": [
+      "red",
+      "yellow"
+    ],
+    "symbols": [
+      "coat_of_arms"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/me.svg",
+    "reviewed": false,
+    "layouts": [
+      "bordered"
+    ]
+  },
+  {
+    "code": "mg",
+    "names": {
+      "tr": "Madagaskar",
+      "en": "Madagascar"
+    },
+    "aliases": [
+      "Madagaskar Cumhuriyeti",
+      "Republic of Madagascar"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "colors": [
+      "white",
+      "red",
+      "green"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/mg.svg",
+    "reviewed": false,
+    "layouts": [
+      "vertical_bands",
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "mh",
+    "names": {
+      "tr": "Marshall Adaları",
+      "en": "Marshall Islands"
+    },
+    "aliases": [
+      "Marshall Adaları Cumhuriyeti",
+      "Republic of the Marshall Islands"
+    ],
+    "continent": "oceania",
+    "subregion": "Mikronezya",
+    "colors": [
+      "blue",
+      "orange",
+      "white"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/mh.svg",
+    "reviewed": false,
+    "layouts": [
+      "diagonal"
+    ]
+  },
+  {
+    "code": "mk",
+    "names": {
+      "tr": "Kuzey Makedonya",
+      "en": "North Macedonia"
+    },
+    "aliases": [
+      "Kuzey Makedonya Cumhuriyeti",
+      "Republic of North Macedonia",
+      "Makedonya"
+    ],
+    "continent": "europe",
+    "subregion": "Güneydoğu Avrupa",
+    "colors": [
+      "red",
+      "yellow"
+    ],
+    "symbols": [
+      "sun"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/mk.svg",
+    "reviewed": false,
+    "layouts": [
+      "other"
+    ]
+  },
+  {
+    "code": "ml",
+    "names": {
+      "tr": "Mali",
+      "en": "Mali"
+    },
+    "aliases": [
+      "Mali Cumhuriyeti",
+      "Republic of Mali"
+    ],
+    "continent": "africa",
+    "subregion": "Batı Afrika",
+    "colors": [
+      "green",
+      "yellow",
+      "red"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/ml.svg",
+    "reviewed": false,
+    "layouts": [
+      "vertical_bands"
+    ]
+  },
+  {
+    "code": "mm",
+    "names": {
+      "tr": "Myanmar",
+      "en": "Myanmar"
+    },
+    "aliases": [
+      "Myanmar Birliği Cumhuriyeti",
+      "Republic of the Union of Myanmar",
+      "Burma",
+      "Birmanya"
+    ],
+    "continent": "asia",
+    "subregion": "Güneydoğu Asya",
+    "colors": [
+      "yellow",
+      "green",
+      "red",
+      "white"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/mm.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "mn",
+    "names": {
+      "tr": "Moğolistan",
+      "en": "Mongolia"
+    },
+    "aliases": [],
+    "continent": "asia",
+    "subregion": "Doğu Asya",
+    "colors": [
+      "red",
+      "blue",
+      "yellow"
+    ],
+    "symbols": [
+      "geometric_emblem"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/mn.svg",
+    "reviewed": false,
+    "layouts": [
+      "vertical_bands"
+    ]
+  },
+  {
+    "code": "mr",
+    "names": {
+      "tr": "Moritanya",
+      "en": "Mauritania"
+    },
+    "aliases": [
+      "Moritanya İslam Cumhuriyeti",
+      "Islamic Republic of Mauritania"
+    ],
+    "continent": "africa",
+    "subregion": "Batı Afrika",
+    "colors": [
+      "red",
+      "green",
+      "yellow"
+    ],
+    "symbols": [
+      "crescent",
+      "star"
+    ],
+    "symbolCount": 2,
+    "image": "/flags/mr.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "mt",
+    "names": {
+      "tr": "Malta",
+      "en": "Malta"
+    },
+    "aliases": [
+      "Malta Cumhuriyeti",
+      "Republic of Malta"
+    ],
+    "continent": "europe",
+    "subregion": "Güney Avrupa",
+    "colors": [
+      "white",
+      "red"
+    ],
+    "symbols": [
+      "cross_emblem"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/mt.svg",
+    "reviewed": false,
+    "layouts": [
+      "vertical_bands"
+    ]
+  },
+  {
+    "code": "mu",
+    "names": {
+      "tr": "Mauritius",
+      "en": "Mauritius"
+    },
+    "aliases": [
+      "Mauritius Cumhuriyeti",
+      "Republic of Mauritius"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "colors": [
+      "red",
+      "blue",
+      "yellow",
+      "green"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/mu.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "mv",
+    "names": {
+      "tr": "Maldivler",
+      "en": "Maldives"
+    },
+    "aliases": [
+      "Maldivler Cumhuriyeti",
+      "Republic of the Maldives"
+    ],
+    "continent": "asia",
+    "subregion": "Güney Asya",
+    "colors": [
+      "red",
+      "green",
+      "white"
+    ],
+    "symbols": [
+      "crescent"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/mv.svg",
+    "reviewed": false,
+    "layouts": [
+      "bordered"
+    ]
+  },
+  {
+    "code": "mw",
+    "names": {
+      "tr": "Malavi",
+      "en": "Malawi"
+    },
+    "aliases": [
+      "Malavi Cumhuriyeti",
+      "Republic of Malawi"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "colors": [
+      "black",
+      "red",
+      "green"
+    ],
+    "symbols": [
+      "sun"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/mw.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "mx",
+    "names": {
+      "tr": "Meksika",
+      "en": "Mexico"
+    },
+    "aliases": [
+      "Birleşik Meksika Devletleri",
+      "United Mexican States"
+    ],
+    "continent": "north_america",
+    "subregion": "Kuzey Amerika",
+    "colors": [
+      "green",
+      "white",
+      "red"
+    ],
+    "symbols": [
+      "coat_of_arms"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/mx.svg",
+    "reviewed": false,
+    "layouts": [
+      "vertical_bands"
+    ]
+  },
+  {
+    "code": "my",
+    "names": {
+      "tr": "Malezya",
+      "en": "Malaysia"
+    },
+    "aliases": [],
+    "continent": "asia",
+    "subregion": "Güneydoğu Asya",
+    "colors": [
+      "red",
+      "white",
+      "blue",
+      "yellow"
+    ],
+    "symbols": [
+      "crescent",
+      "star"
+    ],
+    "symbolCount": 2,
+    "image": "/flags/my.svg",
+    "reviewed": false,
+    "layouts": [
+      "canton",
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "mz",
+    "names": {
+      "tr": "Mozambik",
+      "en": "Mozambique"
+    },
+    "aliases": [
+      "Mozambik Cumhuriyeti",
+      "Republic of Mozambique"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "colors": [
+      "green",
+      "black",
+      "yellow",
+      "white",
+      "red"
+    ],
+    "symbols": [
+      "star",
+      "weapon",
+      "geometric_emblem"
+    ],
+    "symbolCount": 3,
+    "image": "/flags/mz.svg",
+    "reviewed": false,
+    "layouts": [
+      "hoist_triangle",
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "na",
+    "names": {
+      "tr": "Namibya",
+      "en": "Namibia"
+    },
+    "aliases": [
+      "Namibya Cumhuriyeti",
+      "Republic of Namibia"
+    ],
+    "continent": "africa",
+    "subregion": "Güney Afrika",
+    "colors": [
+      "blue",
+      "red",
+      "green",
+      "white",
+      "yellow"
+    ],
+    "symbols": [
+      "sun"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/na.svg",
+    "reviewed": false,
+    "layouts": [
+      "diagonal"
+    ]
+  },
+  {
+    "code": "ne",
+    "names": {
+      "tr": "Nijer",
+      "en": "Niger"
+    },
+    "aliases": [
+      "Nijer Cumhuriyeti",
+      "Republic of Niger"
+    ],
+    "continent": "africa",
+    "subregion": "Batı Afrika",
+    "colors": [
+      "orange",
+      "white",
+      "green"
+    ],
+    "symbols": [
+      "disc"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/ne.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "ng",
+    "names": {
+      "tr": "Nijerya",
+      "en": "Nigeria"
+    },
+    "aliases": [
+      "Nijerya Federal Cumhuriyeti",
+      "Federal Republic of Nigeria"
+    ],
+    "continent": "africa",
+    "subregion": "Batı Afrika",
+    "colors": [
+      "green",
+      "white"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/ng.svg",
+    "reviewed": false,
+    "layouts": [
+      "vertical_bands"
+    ]
+  },
+  {
+    "code": "ni",
+    "names": {
+      "tr": "Nikaragua",
+      "en": "Nicaragua"
+    },
+    "aliases": [
+      "Nikaragua Cumhuriyeti",
+      "Republic of Nicaragua"
+    ],
+    "continent": "north_america",
+    "subregion": "Orta Amerika",
+    "colors": [
+      "blue",
+      "white"
+    ],
+    "symbols": [
+      "coat_of_arms"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/ni.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "nl",
+    "names": {
+      "tr": "Hollanda",
+      "en": "Netherlands"
+    },
+    "aliases": [
+      "Hollanda Krallığı",
+      "Kingdom of the Netherlands",
+      "Felemenk"
+    ],
+    "continent": "europe",
+    "subregion": "Batı Avrupa",
+    "colors": [
+      "red",
+      "white",
+      "blue"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/nl.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "no",
+    "names": {
+      "tr": "Norveç",
+      "en": "Norway"
+    },
+    "aliases": [
+      "Norveç Krallığı",
+      "Kingdom of Norway"
+    ],
+    "continent": "europe",
+    "subregion": "Kuzey Avrupa",
+    "colors": [
+      "red",
+      "white",
+      "blue"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/no.svg",
+    "reviewed": false,
+    "layouts": [
+      "cross"
+    ]
+  },
+  {
+    "code": "np",
+    "names": {
+      "tr": "Nepal",
+      "en": "Nepal"
+    },
+    "aliases": [
+      "Nepal Federal Demokratik Cumhuriyeti",
+      "Federal Democratic Republic of Nepal"
+    ],
+    "continent": "asia",
+    "subregion": "Güney Asya",
+    "colors": [
+      "red",
+      "blue",
+      "white"
+    ],
+    "symbols": [
+      "crescent",
+      "sun"
+    ],
+    "symbolCount": 2,
+    "image": "/flags/np.svg",
+    "reviewed": false,
+    "layouts": [
+      "other"
+    ]
+  },
+  {
+    "code": "nr",
+    "names": {
+      "tr": "Nauru",
+      "en": "Nauru"
+    },
+    "aliases": [
+      "Nauru Cumhuriyeti",
+      "Republic of Nauru"
+    ],
+    "continent": "oceania",
+    "subregion": "Mikronezya",
+    "colors": [
+      "blue",
+      "yellow",
+      "white"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/nr.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "nz",
+    "names": {
+      "tr": "Yeni Zelanda",
+      "en": "New Zealand"
+    },
+    "aliases": [],
+    "continent": "oceania",
+    "subregion": "Avustralya ve Yeni Zelanda",
+    "colors": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "symbols": [
+      "union_jack",
+      "star"
+    ],
+    "symbolCount": 5,
+    "image": "/flags/nz.svg",
+    "reviewed": false,
+    "layouts": [
+      "canton"
+    ]
+  },
+  {
+    "code": "om",
+    "names": {
+      "tr": "Umman",
+      "en": "Oman"
+    },
+    "aliases": [
+      "Umman Sultanlığı",
+      "Sultanate of Oman"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "colors": [
+      "white",
+      "red",
+      "green"
+    ],
+    "symbols": [
+      "coat_of_arms"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/om.svg",
+    "reviewed": false,
+    "layouts": [
+      "vertical_bands",
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "pa",
+    "names": {
+      "tr": "Panama",
+      "en": "Panama"
+    },
+    "aliases": [
+      "Panama Cumhuriyeti",
+      "Republic of Panama"
+    ],
+    "continent": "north_america",
+    "subregion": "Orta Amerika",
+    "colors": [
+      "white",
+      "red",
+      "blue"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 2,
+    "image": "/flags/pa.svg",
+    "reviewed": false,
+    "layouts": [
+      "quartered"
+    ]
+  },
+  {
+    "code": "pe",
+    "names": {
+      "tr": "Peru",
+      "en": "Peru"
+    },
+    "aliases": [
+      "Peru Cumhuriyeti",
+      "Republic of Peru"
+    ],
+    "continent": "south_america",
+    "subregion": "Güney Amerika",
+    "colors": [
+      "red",
+      "white"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/pe.svg",
+    "reviewed": false,
+    "layouts": [
+      "vertical_bands"
+    ]
+  },
+  {
+    "code": "pg",
+    "names": {
+      "tr": "Papua Yeni Gine",
+      "en": "Papua New Guinea"
+    },
+    "aliases": [
+      "Papua Yeni Gine Bağımsız Devleti",
+      "Independent State of Papua New Guinea"
+    ],
+    "continent": "oceania",
+    "subregion": "Melanezya",
+    "colors": [
+      "red",
+      "black",
+      "yellow",
+      "white"
+    ],
+    "symbols": [
+      "animal",
+      "star"
+    ],
+    "symbolCount": 6,
+    "image": "/flags/pg.svg",
+    "reviewed": false,
+    "layouts": [
+      "diagonal"
+    ]
+  },
+  {
+    "code": "ph",
+    "names": {
+      "tr": "Filipinler",
+      "en": "Philippines"
+    },
+    "aliases": [
+      "Filipinler Cumhuriyeti",
+      "Republic of the Philippines"
+    ],
+    "continent": "asia",
+    "subregion": "Güneydoğu Asya",
+    "colors": [
+      "blue",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "symbols": [
+      "sun",
+      "star"
+    ],
+    "symbolCount": 4,
+    "image": "/flags/ph.svg",
+    "reviewed": false,
+    "layouts": [
+      "hoist_triangle",
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "pk",
+    "names": {
+      "tr": "Pakistan",
+      "en": "Pakistan"
+    },
+    "aliases": [
+      "Pakistan İslam Cumhuriyeti",
+      "Islamic Republic of Pakistan"
+    ],
+    "continent": "asia",
+    "subregion": "Güney Asya",
+    "colors": [
+      "green",
+      "white"
+    ],
+    "symbols": [
+      "crescent",
+      "star"
+    ],
+    "symbolCount": 2,
+    "image": "/flags/pk.svg",
+    "reviewed": false,
+    "layouts": [
+      "vertical_bands"
+    ]
+  },
+  {
+    "code": "pl",
+    "names": {
+      "tr": "Polonya",
+      "en": "Poland"
+    },
+    "aliases": [
+      "Polonya Cumhuriyeti",
+      "Republic of Poland"
+    ],
+    "continent": "europe",
+    "subregion": "Orta Avrupa",
+    "colors": [
+      "white",
+      "red"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/pl.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "ps",
+    "names": {
+      "tr": "Filistin",
+      "en": "Palestine"
+    },
+    "aliases": [
+      "Filistin Devleti",
+      "State of Palestine"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "colors": [
+      "black",
+      "white",
+      "green",
+      "red"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/ps.svg",
+    "reviewed": false,
+    "layouts": [
+      "hoist_triangle",
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "pt",
+    "names": {
+      "tr": "Portekiz",
+      "en": "Portugal"
+    },
+    "aliases": [
+      "Portekiz Cumhuriyeti",
+      "Portuguese Republic"
+    ],
+    "continent": "europe",
+    "subregion": "Güney Avrupa",
+    "colors": [
+      "green",
+      "red"
+    ],
+    "symbols": [
+      "coat_of_arms"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/pt.svg",
+    "reviewed": false,
+    "layouts": [
+      "vertical_bands"
+    ]
+  },
+  {
+    "code": "pw",
+    "names": {
+      "tr": "Palau",
+      "en": "Palau"
+    },
+    "aliases": [
+      "Palau Cumhuriyeti",
+      "Republic of Palau"
+    ],
+    "continent": "oceania",
+    "subregion": "Mikronezya",
+    "colors": [
+      "lightblue",
+      "yellow"
+    ],
+    "symbols": [
+      "disc"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/pw.svg",
+    "reviewed": false,
+    "layouts": [
+      "plain"
+    ]
+  },
+  {
+    "code": "py",
+    "names": {
+      "tr": "Paraguay",
+      "en": "Paraguay"
+    },
+    "aliases": [
+      "Paraguay Cumhuriyeti",
+      "Republic of Paraguay"
+    ],
+    "continent": "south_america",
+    "subregion": "Güney Amerika",
+    "colors": [
+      "red",
+      "white",
+      "blue"
+    ],
+    "symbols": [
+      "coat_of_arms"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/py.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "qa",
+    "names": {
+      "tr": "Katar",
+      "en": "Qatar"
+    },
+    "aliases": [
+      "Katar Devleti",
+      "State of Qatar"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "colors": [
+      "white",
+      "maroon"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/qa.svg",
+    "reviewed": false,
+    "layouts": [
+      "other"
+    ]
+  },
+  {
+    "code": "ro",
+    "names": {
+      "tr": "Romanya",
+      "en": "Romania"
+    },
+    "aliases": [],
+    "continent": "europe",
+    "subregion": "Güneydoğu Avrupa",
+    "colors": [
+      "blue",
+      "yellow",
+      "red"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/ro.svg",
+    "reviewed": false,
+    "layouts": [
+      "vertical_bands"
+    ]
+  },
+  {
+    "code": "rs",
+    "names": {
+      "tr": "Sırbistan",
+      "en": "Serbia"
+    },
+    "aliases": [
+      "Sırbistan Cumhuriyeti",
+      "Republic of Serbia"
+    ],
+    "continent": "europe",
+    "subregion": "Güneydoğu Avrupa",
+    "colors": [
+      "red",
+      "blue",
+      "white"
+    ],
+    "symbols": [
+      "coat_of_arms"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/rs.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "ru",
+    "names": {
+      "tr": "Rusya",
+      "en": "Russia"
+    },
+    "aliases": [
+      "Rusya Federasyonu",
+      "Russian Federation"
+    ],
+    "continent": "europe",
+    "subregion": "Doğu Avrupa",
+    "colors": [
+      "white",
+      "blue",
+      "red"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/ru.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "rw",
+    "names": {
+      "tr": "Ruanda",
+      "en": "Rwanda"
+    },
+    "aliases": [
+      "Ruanda Cumhuriyeti",
+      "Republic of Rwanda"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "colors": [
+      "lightblue",
+      "yellow",
+      "green"
+    ],
+    "symbols": [
+      "sun"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/rw.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "sa",
+    "names": {
+      "tr": "Suudi Arabistan",
+      "en": "Saudi Arabia"
+    },
+    "aliases": [
+      "Suudi Arabistan Krallığı",
+      "Kingdom of Saudi Arabia"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "colors": [
+      "green",
+      "white"
+    ],
+    "symbols": [
+      "text",
+      "weapon"
+    ],
+    "symbolCount": 2,
+    "image": "/flags/sa.svg",
+    "reviewed": false,
+    "layouts": [
+      "plain"
+    ]
+  },
+  {
+    "code": "sb",
+    "names": {
+      "tr": "Solomon Adaları",
+      "en": "Solomon Islands"
+    },
+    "aliases": [],
+    "continent": "oceania",
+    "subregion": "Melanezya",
+    "colors": [
+      "blue",
+      "green",
+      "yellow",
+      "white"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 5,
+    "image": "/flags/sb.svg",
+    "reviewed": false,
+    "layouts": [
+      "diagonal"
+    ]
+  },
+  {
+    "code": "sc",
+    "names": {
+      "tr": "Seyşeller",
+      "en": "Seychelles"
+    },
+    "aliases": [
+      "Seyşeller Cumhuriyeti",
+      "Republic of Seychelles"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "colors": [
+      "blue",
+      "yellow",
+      "red",
+      "white",
+      "green"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/sc.svg",
+    "reviewed": false,
+    "layouts": [
+      "other"
+    ]
+  },
+  {
+    "code": "sd",
+    "names": {
+      "tr": "Sudan",
+      "en": "Sudan"
+    },
+    "aliases": [
+      "Sudan Cumhuriyeti",
+      "Republic of the Sudan"
+    ],
+    "continent": "africa",
+    "subregion": "Kuzey Afrika",
+    "colors": [
+      "red",
+      "white",
+      "black",
+      "green"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/sd.svg",
+    "reviewed": false,
+    "layouts": [
+      "hoist_triangle",
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "se",
+    "names": {
+      "tr": "İsveç",
+      "en": "Sweden"
+    },
+    "aliases": [
+      "İsveç Krallığı",
+      "Kingdom of Sweden"
+    ],
+    "continent": "europe",
+    "subregion": "Kuzey Avrupa",
+    "colors": [
+      "blue",
+      "yellow"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/se.svg",
+    "reviewed": false,
+    "layouts": [
+      "cross"
+    ]
+  },
+  {
+    "code": "sg",
+    "names": {
+      "tr": "Singapur",
+      "en": "Singapore"
+    },
+    "aliases": [
+      "Singapur Cumhuriyeti",
+      "Republic of Singapore"
+    ],
+    "continent": "asia",
+    "subregion": "Güneydoğu Asya",
+    "colors": [
+      "red",
+      "white"
+    ],
+    "symbols": [
+      "crescent",
+      "star"
+    ],
+    "symbolCount": 6,
+    "image": "/flags/sg.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "si",
+    "names": {
+      "tr": "Slovenya",
+      "en": "Slovenia"
+    },
+    "aliases": [
+      "Slovenya Cumhuriyeti",
+      "Republic of Slovenia"
+    ],
+    "continent": "europe",
+    "subregion": "Orta Avrupa",
+    "colors": [
+      "white",
+      "blue",
+      "red"
+    ],
+    "symbols": [
+      "coat_of_arms"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/si.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "sk",
+    "names": {
+      "tr": "Slovakya",
+      "en": "Slovakia"
+    },
+    "aliases": [
+      "Slovak Cumhuriyeti",
+      "Slovak Republic"
+    ],
+    "continent": "europe",
+    "subregion": "Orta Avrupa",
+    "colors": [
+      "white",
+      "blue",
+      "red"
+    ],
+    "symbols": [
+      "coat_of_arms"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/sk.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "sl",
+    "names": {
+      "tr": "Sierra Leone",
+      "en": "Sierra Leone"
+    },
+    "aliases": [
+      "Sierra Leone Cumhuriyeti",
+      "Republic of Sierra Leone"
+    ],
+    "continent": "africa",
+    "subregion": "Batı Afrika",
+    "colors": [
+      "green",
+      "white",
+      "blue"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/sl.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "sm",
+    "names": {
+      "tr": "San Marino",
+      "en": "San Marino"
+    },
+    "aliases": [
+      "San Marino Cumhuriyeti",
+      "Most Serene Republic of San Marino"
+    ],
+    "continent": "europe",
+    "subregion": "Güney Avrupa",
+    "colors": [
+      "white",
+      "lightblue"
+    ],
+    "symbols": [
+      "coat_of_arms"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/sm.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "sn",
+    "names": {
+      "tr": "Senegal",
+      "en": "Senegal"
+    },
+    "aliases": [
+      "Senegal Cumhuriyeti",
+      "Republic of Senegal"
+    ],
+    "continent": "africa",
+    "subregion": "Batı Afrika",
+    "colors": [
+      "green",
+      "yellow",
+      "red"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/sn.svg",
+    "reviewed": false,
+    "layouts": [
+      "vertical_bands"
+    ]
+  },
+  {
+    "code": "so",
+    "names": {
+      "tr": "Somali",
+      "en": "Somalia"
+    },
+    "aliases": [
+      "Somali Federal Cumhuriyeti",
+      "Federal Republic of Somalia"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "colors": [
+      "lightblue",
+      "white"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/so.svg",
+    "reviewed": false,
+    "layouts": [
+      "plain"
+    ]
+  },
+  {
+    "code": "sr",
+    "names": {
+      "tr": "Surinam",
+      "en": "Suriname"
+    },
+    "aliases": [
+      "Surinam Cumhuriyeti",
+      "Republic of Suriname"
+    ],
+    "continent": "south_america",
+    "subregion": "Güney Amerika",
+    "colors": [
+      "green",
+      "white",
+      "red",
+      "yellow"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/sr.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "ss",
+    "names": {
+      "tr": "Güney Sudan",
+      "en": "South Sudan"
+    },
+    "aliases": [
+      "Güney Sudan Cumhuriyeti",
+      "Republic of South Sudan"
+    ],
+    "continent": "africa",
+    "subregion": "Orta Afrika",
+    "colors": [
+      "black",
+      "white",
+      "red",
+      "green",
+      "lightblue",
+      "yellow"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/ss.svg",
+    "reviewed": false,
+    "layouts": [
+      "hoist_triangle",
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "st",
+    "names": {
+      "tr": "São Tomé ve Príncipe",
+      "en": "São Tomé and Príncipe"
+    },
+    "aliases": [
+      "São Tomé ve Príncipe Demokratik Cumhuriyeti",
+      "Democratic Republic of São Tomé and Príncipe",
+      "Sao Tome ve Principe"
+    ],
+    "continent": "africa",
+    "subregion": "Orta Afrika",
+    "colors": [
+      "green",
+      "yellow",
+      "red",
+      "black"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 2,
+    "image": "/flags/st.svg",
+    "reviewed": false,
+    "layouts": [
+      "hoist_triangle",
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "sv",
+    "names": {
+      "tr": "El Salvador",
+      "en": "El Salvador"
+    },
+    "aliases": [
+      "El Salvador Cumhuriyeti",
+      "Republic of El Salvador"
+    ],
+    "continent": "north_america",
+    "subregion": "Orta Amerika",
+    "colors": [
+      "blue",
+      "white"
+    ],
+    "symbols": [
+      "coat_of_arms"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/sv.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "sy",
+    "names": {
+      "tr": "Suriye",
+      "en": "Syria"
+    },
+    "aliases": [
+      "Suriye Arap Cumhuriyeti",
+      "Syrian Arab Republic"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "colors": [
+      "green",
+      "white",
+      "black",
+      "red"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 3,
+    "image": "/flags/sy.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "sz",
+    "names": {
+      "tr": "Esvatini",
+      "en": "Eswatini"
+    },
+    "aliases": [
+      "Esvatini Krallığı",
+      "Kingdom of Eswatini",
+      "Svaziland"
+    ],
+    "continent": "africa",
+    "subregion": "Güney Afrika",
+    "colors": [
+      "blue",
+      "yellow",
+      "red",
+      "black",
+      "white"
+    ],
+    "symbols": [
+      "geometric_emblem",
+      "weapon"
+    ],
+    "symbolCount": 2,
+    "image": "/flags/sz.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "td",
+    "names": {
+      "tr": "Çad",
+      "en": "Chad"
+    },
+    "aliases": [
+      "çad Cumhuriyeti",
+      "Republic of Chad"
+    ],
+    "continent": "africa",
+    "subregion": "Orta Afrika",
+    "colors": [
+      "blue",
+      "yellow",
+      "red"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/td.svg",
+    "reviewed": false,
+    "layouts": [
+      "vertical_bands"
+    ]
+  },
+  {
+    "code": "tg",
+    "names": {
+      "tr": "Togo",
+      "en": "Togo"
+    },
+    "aliases": [
+      "Togo Cumhuriyeti",
+      "Togolese Republic"
+    ],
+    "continent": "africa",
+    "subregion": "Batı Afrika",
+    "colors": [
+      "green",
+      "yellow",
+      "red",
+      "white"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/tg.svg",
+    "reviewed": false,
+    "layouts": [
+      "canton",
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "th",
+    "names": {
+      "tr": "Tayland",
+      "en": "Thailand"
+    },
+    "aliases": [
+      "Tayland Krallığı",
+      "Kingdom of Thailand"
+    ],
+    "continent": "asia",
+    "subregion": "Güneydoğu Asya",
+    "colors": [
+      "red",
+      "white",
+      "blue"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/th.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "tj",
+    "names": {
+      "tr": "Tacikistan",
+      "en": "Tajikistan"
+    },
+    "aliases": [
+      "Tacikistan Cumhuriyeti",
+      "Republic of Tajikistan"
+    ],
+    "continent": "asia",
+    "subregion": "Orta Asya",
+    "colors": [
+      "red",
+      "white",
+      "green",
+      "yellow"
+    ],
+    "symbols": [
+      "crown",
+      "star"
+    ],
+    "symbolCount": 8,
+    "image": "/flags/tj.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "tl",
+    "names": {
+      "tr": "Doğu Timor",
+      "en": "Timor-Leste"
+    },
+    "aliases": [
+      "Doğu Timor Demokratik Cumhuriyeti",
+      "Democratic Republic of Timor-Leste",
+      "Timor-Leste"
+    ],
+    "continent": "asia",
+    "subregion": "Güneydoğu Asya",
+    "colors": [
+      "red",
+      "yellow",
+      "black",
+      "white"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/tl.svg",
+    "reviewed": false,
+    "layouts": [
+      "hoist_triangle"
+    ]
+  },
+  {
+    "code": "tm",
+    "names": {
+      "tr": "Türkmenistan",
+      "en": "Turkmenistan"
+    },
+    "aliases": [],
+    "continent": "asia",
+    "subregion": "Orta Asya",
+    "colors": [
+      "green",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "symbols": [
+      "geometric_emblem",
+      "crescent",
+      "star"
+    ],
+    "symbolCount": 7,
+    "image": "/flags/tm.svg",
+    "reviewed": false,
+    "layouts": [
+      "other"
+    ]
+  },
+  {
+    "code": "tn",
+    "names": {
+      "tr": "Tunus",
+      "en": "Tunisia"
+    },
+    "aliases": [
+      "Tunus Cumhuriyeti",
+      "Tunisian Republic"
+    ],
+    "continent": "africa",
+    "subregion": "Kuzey Afrika",
+    "colors": [
+      "red",
+      "white"
+    ],
+    "symbols": [
+      "disc",
+      "crescent",
+      "star"
+    ],
+    "symbolCount": 3,
+    "image": "/flags/tn.svg",
+    "reviewed": false,
+    "layouts": [
+      "plain"
+    ]
+  },
+  {
+    "code": "to",
+    "names": {
+      "tr": "Tonga",
+      "en": "Tonga"
+    },
+    "aliases": [
+      "Tonga Krallığı",
+      "Kingdom of Tonga"
+    ],
+    "continent": "oceania",
+    "subregion": "Polinezya",
+    "colors": [
+      "red",
+      "white"
+    ],
+    "symbols": [
+      "cross_emblem"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/to.svg",
+    "reviewed": false,
+    "layouts": [
+      "canton"
+    ]
+  },
+  {
+    "code": "tr",
+    "names": {
+      "tr": "Türkiye",
+      "en": "Türkiye"
+    },
+    "aliases": [
+      "Türkiye Cumhuriyeti",
+      "Republic of Türkiye",
+      "Turkiye",
+      "Turkey"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "colors": [
+      "red",
+      "white"
+    ],
+    "symbols": [
+      "crescent",
+      "star"
+    ],
+    "symbolCount": 2,
+    "image": "/flags/tr.svg",
+    "reviewed": false,
+    "layouts": [
+      "plain"
+    ]
+  },
+  {
+    "code": "tt",
+    "names": {
+      "tr": "Trinidad ve Tobago",
+      "en": "Trinidad and Tobago"
+    },
+    "aliases": [
+      "Trinidad ve Tobago Cumhuriyeti",
+      "Republic of Trinidad and Tobago"
+    ],
+    "continent": "north_america",
+    "subregion": "Karayipler",
+    "colors": [
+      "red",
+      "white",
+      "black"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/tt.svg",
+    "reviewed": false,
+    "layouts": [
+      "diagonal"
+    ]
+  },
+  {
+    "code": "tv",
+    "names": {
+      "tr": "Tuvalu",
+      "en": "Tuvalu"
+    },
+    "aliases": [],
+    "continent": "oceania",
+    "subregion": "Polinezya",
+    "colors": [
+      "lightblue",
+      "red",
+      "white",
+      "blue",
+      "yellow"
+    ],
+    "symbols": [
+      "union_jack",
+      "star"
+    ],
+    "symbolCount": 10,
+    "image": "/flags/tv.svg",
+    "reviewed": false,
+    "layouts": [
+      "canton"
+    ]
+  },
+  {
+    "code": "tz",
+    "names": {
+      "tr": "Tanzanya",
+      "en": "Tanzania"
+    },
+    "aliases": [
+      "Tanzanya Birleşik Cumhuriyeti",
+      "United Republic of Tanzania"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "colors": [
+      "green",
+      "yellow",
+      "black",
+      "lightblue"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/tz.svg",
+    "reviewed": false,
+    "layouts": [
+      "diagonal"
+    ]
+  },
+  {
+    "code": "ua",
+    "names": {
+      "tr": "Ukrayna",
+      "en": "Ukraine"
+    },
+    "aliases": [],
+    "continent": "europe",
+    "subregion": "Doğu Avrupa",
+    "colors": [
+      "blue",
+      "yellow"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/ua.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "ug",
+    "names": {
+      "tr": "Uganda",
+      "en": "Uganda"
+    },
+    "aliases": [
+      "Uganda Cumhuriyeti",
+      "Republic of Uganda"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "colors": [
+      "black",
+      "yellow",
+      "red",
+      "white"
+    ],
+    "symbols": [
+      "disc",
+      "animal"
+    ],
+    "symbolCount": 2,
+    "image": "/flags/ug.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "us",
+    "names": {
+      "tr": "Amerika Birleşik Devletleri",
+      "en": "United States"
+    },
+    "aliases": [
+      "United States of America",
+      "ABD",
+      "Amerika",
+      "USA"
+    ],
+    "continent": "north_america",
+    "subregion": "Kuzey Amerika",
+    "colors": [
+      "red",
+      "white",
+      "blue"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 50,
+    "image": "/flags/us.svg",
+    "reviewed": false,
+    "layouts": [
+      "canton",
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "uy",
+    "names": {
+      "tr": "Uruguay",
+      "en": "Uruguay"
+    },
+    "aliases": [
+      "Uruguay Doğu Cumhuriyeti",
+      "Oriental Republic of Uruguay"
+    ],
+    "continent": "south_america",
+    "subregion": "Güney Amerika",
+    "colors": [
+      "white",
+      "blue",
+      "yellow"
+    ],
+    "symbols": [
+      "sun"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/uy.svg",
+    "reviewed": false,
+    "layouts": [
+      "canton",
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "uz",
+    "names": {
+      "tr": "Özbekistan",
+      "en": "Uzbekistan"
+    },
+    "aliases": [
+      "özbekistan Cumhuriyeti",
+      "Republic of Uzbekistan"
+    ],
+    "continent": "asia",
+    "subregion": "Orta Asya",
+    "colors": [
+      "lightblue",
+      "white",
+      "green",
+      "red"
+    ],
+    "symbols": [
+      "crescent",
+      "star"
+    ],
+    "symbolCount": 13,
+    "image": "/flags/uz.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "va",
+    "names": {
+      "tr": "Vatikan",
+      "en": "Vatican City"
+    },
+    "aliases": [
+      "Vatikan şehir Devleti",
+      "Vatican City State",
+      "Vatikan Şehri"
+    ],
+    "continent": "europe",
+    "subregion": "Güney Avrupa",
+    "colors": [
+      "yellow",
+      "white"
+    ],
+    "symbols": [
+      "coat_of_arms"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/va.svg",
+    "reviewed": false,
+    "layouts": [
+      "vertical_bands"
+    ]
+  },
+  {
+    "code": "vc",
+    "names": {
+      "tr": "Saint Vincent ve Grenadinler",
+      "en": "Saint Vincent and the Grenadines"
+    },
+    "aliases": [
+      "St. Vincent"
+    ],
+    "continent": "north_america",
+    "subregion": "Karayipler",
+    "colors": [
+      "blue",
+      "yellow",
+      "green"
+    ],
+    "symbols": [
+      "geometric_emblem"
+    ],
+    "symbolCount": 3,
+    "image": "/flags/vc.svg",
+    "reviewed": false,
+    "layouts": [
+      "vertical_bands"
+    ]
+  },
+  {
+    "code": "ve",
+    "names": {
+      "tr": "Venezuela",
+      "en": "Venezuela"
+    },
+    "aliases": [
+      "Bolivarcı Venezuela Cumhuriyeti",
+      "Bolivarian Republic of Venezuela"
+    ],
+    "continent": "south_america",
+    "subregion": "Güney Amerika",
+    "colors": [
+      "yellow",
+      "blue",
+      "red",
+      "white"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 8,
+    "image": "/flags/ve.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "vn",
+    "names": {
+      "tr": "Vietnam",
+      "en": "Vietnam"
+    },
+    "aliases": [
+      "Vietnam Sosyalist Cumhuriyeti",
+      "Socialist Republic of Vietnam"
+    ],
+    "continent": "asia",
+    "subregion": "Güneydoğu Asya",
+    "colors": [
+      "red",
+      "yellow"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/vn.svg",
+    "reviewed": false,
+    "layouts": [
+      "plain"
+    ]
+  },
+  {
+    "code": "vu",
+    "names": {
+      "tr": "Vanuatu",
+      "en": "Vanuatu"
+    },
+    "aliases": [
+      "Vanuatu Cumhuriyeti",
+      "Republic of Vanuatu"
+    ],
+    "continent": "oceania",
+    "subregion": "Melanezya",
+    "colors": [
+      "red",
+      "green",
+      "black",
+      "yellow"
+    ],
+    "symbols": [
+      "geometric_emblem",
+      "plant"
+    ],
+    "symbolCount": 2,
+    "image": "/flags/vu.svg",
+    "reviewed": false,
+    "layouts": [
+      "hoist_triangle",
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "ws",
+    "names": {
+      "tr": "Samoa",
+      "en": "Samoa"
+    },
+    "aliases": [
+      "Bağımsız Samoa Devleti",
+      "Independent State of Samoa",
+      "Batı Samoa"
+    ],
+    "continent": "oceania",
+    "subregion": "Polinezya",
+    "colors": [
+      "red",
+      "blue",
+      "white"
+    ],
+    "symbols": [
+      "star"
+    ],
+    "symbolCount": 5,
+    "image": "/flags/ws.svg",
+    "reviewed": false,
+    "layouts": [
+      "canton"
+    ]
+  },
+  {
+    "code": "ye",
+    "names": {
+      "tr": "Yemen",
+      "en": "Yemen"
+    },
+    "aliases": [
+      "Yemen Cumhuriyeti",
+      "Republic of Yemen"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "colors": [
+      "red",
+      "white",
+      "black"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/ye.svg",
+    "reviewed": false,
+    "layouts": [
+      "horizontal_bands"
+    ]
+  },
+  {
+    "code": "za",
+    "names": {
+      "tr": "Güney Afrika",
+      "en": "South Africa"
+    },
+    "aliases": [
+      "Güney Afrika Cumhuriyeti",
+      "Republic of South Africa"
+    ],
+    "continent": "africa",
+    "subregion": "Güney Afrika",
+    "colors": [
+      "red",
+      "white",
+      "blue",
+      "green",
+      "yellow",
+      "black"
+    ],
+    "symbols": [],
+    "symbolCount": 0,
+    "image": "/flags/za.svg",
+    "reviewed": false,
+    "layouts": [
+      "other"
+    ]
+  },
+  {
+    "code": "zm",
+    "names": {
+      "tr": "Zambiya",
+      "en": "Zambia"
+    },
+    "aliases": [
+      "Zambiya Cumhuriyeti",
+      "Republic of Zambia"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "colors": [
+      "green",
+      "red",
+      "black",
+      "orange"
+    ],
+    "symbols": [
+      "animal"
+    ],
+    "symbolCount": 1,
+    "image": "/flags/zm.svg",
+    "reviewed": false,
+    "layouts": [
+      "other"
+    ]
+  },
+  {
+    "code": "zw",
+    "names": {
+      "tr": "Zimbabve",
+      "en": "Zimbabwe"
+    },
+    "aliases": [
+      "Zimbabve Cumhuriyeti",
+      "Republic of Zimbabwe"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "colors": [
+      "green",
+      "yellow",
+      "red",
+      "black",
+      "white"
+    ],
+    "symbols": [
+      "star",
+      "animal"
+    ],
+    "symbolCount": 2,
+    "image": "/flags/zw.svg",
+    "reviewed": false,
+    "layouts": [
+      "hoist_triangle",
+      "horizontal_bands"
+    ]
+  }
+]

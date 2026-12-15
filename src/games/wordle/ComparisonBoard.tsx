@@ -1,0 +1,164 @@
+import { ArrowDown, ArrowUp, Info } from 'lucide-react';
+import { getActiveCategories } from '../../core/compare';
+import { MAX_GUESSES } from '../../core/config';
+import { COLOR_META } from '../../core/labels';
+import type { CellComparison, Verdict } from '../../core/types';
+import { useWordleStore } from './store';
+
+const VERDICT_STYLES: Record<Verdict, string> = {
+  match: 'bg-[#2d7a4d] border-[#215e3a] text-white',
+  partial: 'bg-[#de9e24] border-[#b87f13] text-[#1f180c]',
+  miss: 'bg-[#c44932] border-[#9e3521] text-white',
+  neutral: 'bg-[#7c766e] border-[#5f5a53] text-white',
+};
+
+const SUBTEXT_STYLES: Record<Verdict, string> = {
+  match: 'bg-black/15 text-white',
+  partial: 'bg-black/12 text-[#1f180c]',
+  miss: 'bg-black/15 text-white/95',
+  neutral: 'bg-black/15 text-white/95',
+};
+
+function ComparisonCell({ cell, delayMs }: { cell: CellComparison; delayMs: number }) {
+  const isNumeric = cell.categoryId === 'colorCount' || cell.categoryId === 'symbolCount';
+
+  return (
+    <div
+      style={{ animationDelay: `${delayMs}ms` }}
+      className={`animate-tile rounded-xl border-b-3 px-2.5 py-2.5 min-h-[82px] flex flex-col items-center justify-center text-center shadow-2xs ${VERDICT_STYLES[cell.verdict]}`}
+    >
+      {cell.colorDots && cell.colorDots.length > 0 && (
+        <div className="flex items-center justify-center gap-1 mb-1 flex-wrap">
+          {cell.colorDots.map((c) => (
+            <span
+              key={c}
+              title={COLOR_META[c].tr}
+              style={{ backgroundColor: COLOR_META[c].hex }}
+              className="w-3.5 h-3.5 rounded-full border border-black/30 shadow-2xs inline-block"
+            />
+          ))}
+        </div>
+      )}
+
+      <div className="flex items-center justify-center gap-1">
+        <span
+          className={
+            isNumeric
+              ? 'text-2xl font-extrabold leading-none tracking-tight'
+              : 'text-[13px] font-bold leading-snug line-clamp-2'
+          }
+        >
+          {cell.primaryText}
+        </span>
+        {cell.direction === 'up' && (
+          <ArrowUp className="w-5 h-5 stroke-[2.75] shrink-0" aria-label="Hedefte daha fazla" />
+        )}
+        {cell.direction === 'down' && (
+          <ArrowDown className="w-5 h-5 stroke-[2.75] shrink-0" aria-label="Hedefte daha az" />
+        )}
+      </div>
+
+      {cell.secondaryText && (
+        <span
+          className={`mt-1.5 text-[11px] font-bold px-2 py-0.5 rounded-full leading-tight ${SUBTEXT_STYLES[cell.verdict]}`}
+        >
+          {cell.secondaryText}
+        </span>
+      )}
+    </div>
+  );
+}
+
+export function ComparisonBoard() {
+  const { guesses } = useWordleStore();
+  const categories = getActiveCategories();
+  const emptyCount = Math.max(0, MAX_GUESSES - guesses.length);
+
+  return (
+    <div className="w-full overflow-x-auto pb-1">
+      <div className="min-w-[980px]">
+        {/* Column Headers */}
+        <div className="grid grid-cols-[200px_repeat(6,minmax(0,1fr))] gap-2.5 px-1 pb-2.5">
+          <div className="text-xs font-bold uppercase tracking-wider text-[#6b6359] pl-2">
+            Tahmin Edilen Ülke
+          </div>
+          {categories.map((cat) => (
+            <div
+              key={cat.id}
+              title={cat.description}
+              className="group relative flex items-center justify-center gap-1 text-xs font-bold uppercase tracking-wider text-[#595248] text-center cursor-help"
+            >
+              <span>{cat.label}</span>
+              <Info className="w-3.5 h-3.5 text-[#9a9083] group-hover:text-[#22201d] transition-colors shrink-0" />
+            </div>
+          ))}
+        </div>
+
+        {/* Rows */}
+        <div className="space-y-2.5">
+          {guesses.map((record) => (
+            <div key={record.flag.code} className="space-y-1">
+              <div className="grid grid-cols-[200px_repeat(6,minmax(0,1fr))] gap-2.5 items-stretch">
+                {/* Country Identity Card */}
+                <div className="rounded-xl bg-[#fffdf9] border border-[#dfd5c2] px-3 py-2 flex items-center gap-3 shadow-2xs">
+                  <img
+                    src={record.flag.image}
+                    alt={record.flag.names.tr}
+                    className="w-13 h-9 object-cover rounded-md border border-[#dfd5c2] shrink-0 bg-[#f6f1e7]"
+                  />
+                  <div className="min-w-0">
+                    <div className="font-bold text-sm text-[#22201d] leading-tight truncate">
+                      {record.flag.names.tr}
+                    </div>
+                    <div className="text-[11px] text-[#8a8073] uppercase font-semibold mt-0.5">
+                      {record.flag.code.toUpperCase()}
+                    </div>
+                  </div>
+                </div>
+
+                {/* 6 CategoryVerdict Cells */}
+                {record.cells.map((cell, idx) => (
+                  <ComparisonCell
+                    key={cell.categoryId}
+                    cell={cell}
+                    delayMs={idx * 55}
+                  />
+                ))}
+              </div>
+
+              {record.allAttributesMatch && !record.isCorrectCountry && (
+                <div className="text-xs font-semibold text-[#8c5e0b] bg-[#faeccd] border border-[#e5c98b] rounded-lg px-3 py-1.5 text-center">
+                  Tüm 6 kategori özelliği birebir eşleşti ama hedefimiz bu ikiz bayrak değil!
+                </div>
+              )}
+            </div>
+          ))}
+
+          {/* Remaining Empty Slots */}
+          {Array.from({ length: emptyCount }).map((_, idx) => {
+            const rowNum = guesses.length + idx + 1;
+            return (
+              <div
+                key={`empty-${rowNum}`}
+                className="grid grid-cols-[200px_repeat(6,minmax(0,1fr))] gap-2.5"
+              >
+                <div className="rounded-xl border border-dashed border-[#d8ccb6] bg-[#efe8da]/45 h-[78px] px-4 flex items-center gap-3 text-[#9a9083]">
+                  <span className="w-6 h-6 rounded-full bg-[#e5dccb] text-[#6b6359] text-xs font-bold flex items-center justify-center">
+                    {rowNum}
+                  </span>
+                  <span className="text-xs font-medium">Tahmin bekleniyor</span>
+                </div>
+                {categories.map((cat) => (
+                  <div
+                    key={cat.id}
+                    className="rounded-xl border border-dashed border-[#dfd5c2] bg-[#efe8da]/35 h-[78px]"
+                  />
+                ))}
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    </div>
+  );
+}
