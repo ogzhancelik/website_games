@@ -152,7 +152,7 @@ export function ChainInput() {
                     <img
                       src={flag.image}
                       alt={flag.names.tr}
-                      className="w-9 h-6 object-cover rounded-sm border border-[#dfd5c2] shadow-2xs bg-[#f6f1e7]"
+                      className="w-8 h-6 object-cover rounded-sm border border-[#dfd5c2] shadow-2xs bg-[#f6f1e7]"
                     />
                     <div>
                       <div className="font-semibold text-sm text-[#22201d] flex items-center gap-2">

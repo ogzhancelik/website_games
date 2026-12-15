@@ -1,4 +1,5 @@
 import { ArrowDown, ArrowUp, Info } from 'lucide-react';
+import { useEffect, useRef } from 'react';
 import { getActiveCategories } from '../../core/compare';
 import { MAX_GUESSES } from '../../core/config';
 import { COLOR_META } from '../../core/labels';
@@ -136,15 +137,39 @@ export function ComparisonBoard() {
   const categories = getActiveCategories();
   const categoryLabels = Object.fromEntries(categories.map((c) => [c.id, c.label]));
   const emptyCount = Math.max(0, MAX_GUESSES - guesses.length);
+  const latestMobileGuessRef = useRef<HTMLDivElement>(null);
+  const prevGuessCountRef = useRef(guesses.length);
+
+  useEffect(() => {
+    const prevCount = prevGuessCountRef.current;
+    prevGuessCountRef.current = guesses.length;
+
+    if (
+      guesses.length > prevCount &&
+      typeof window !== 'undefined' &&
+      window.matchMedia('(max-width: 1023px)').matches
+    ) {
+      const timer = window.setTimeout(() => {
+        latestMobileGuessRef.current?.scrollIntoView({
+          behavior: 'smooth',
+          block: 'center',
+        });
+      }, 80);
+      return () => window.clearTimeout(timer);
+    }
+  }, [guesses.length]);
 
   return (
     <>
       {/* Mobile & Tablet Card Layout (< lg) */}
       <div className="lg:hidden space-y-3">
-        {guesses.map((record, guessIdx) => (
+        {guesses.map((record, guessIdx) => {
+          const isLast = guessIdx === guesses.length - 1;
+          return (
           <div
             key={record.flag.code}
-            className="rounded-2xl bg-[#fffdf9] border border-[#dfd5c2] p-3 shadow-2xs space-y-2.5"
+            ref={isLast ? latestMobileGuessRef : undefined}
+            className="scroll-mt-32 sm:scroll-mt-36 md:scroll-mt-20 rounded-2xl bg-[#fffdf9] border border-[#dfd5c2] p-3 shadow-2xs space-y-2.5"
           >
             <div className="flex items-center justify-between gap-2.5">
               <div className="flex items-center gap-2.5 min-w-0">
@@ -154,7 +179,7 @@ export function ComparisonBoard() {
                 <img
                   src={record.flag.image}
                   alt={record.flag.names.tr}
-                  className="w-10 h-7 object-cover rounded-md border border-[#dfd5c2] shrink-0 bg-[#f6f1e7]"
+                  className="w-10 aspect-[4/3] object-cover rounded-md border border-[#dfd5c2] shrink-0 bg-[#f6f1e7]"
                 />
                 <span className="font-bold text-sm text-[#22201d] truncate">
                   {record.flag.names.tr}
@@ -182,7 +207,8 @@ export function ComparisonBoard() {
               </div>
             )}
           </div>
-        ))}
+          );
+        })}
 
         {status === 'playing' && emptyCount > 0 && (
           <div className="rounded-2xl border border-dashed border-[#d8ccb6] bg-[#efe8da]/50 p-3.5 text-center space-y-2">
@@ -247,7 +273,7 @@ export function ComparisonBoard() {
                     <img
                       src={record.flag.image}
                       alt={record.flag.names.tr}
-                      className="w-13 h-9 object-cover rounded-md border border-[#dfd5c2] shrink-0 bg-[#f6f1e7]"
+                      className="w-12 h-9 object-cover rounded-md border border-[#dfd5c2] shrink-0 bg-[#f6f1e7]"
                     />
                     <div className="min-w-0">
                       <div className="font-bold text-sm text-[#22201d] leading-tight truncate">

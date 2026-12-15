@@ -161,11 +161,11 @@ function FlagNodeRow({
                 : 'bg-[#fffdf9] border border-[#d6cbb6] shadow-xs'
         }`}
       >
-        <div className="aspect-[3/2] w-full bg-[#f6f1e7] overflow-hidden">
+        <div className="aspect-[4/3] w-full bg-[#f6f1e7] overflow-hidden">
           <img
             src={flag.image}
             alt={flag.names.tr}
-            className="w-full h-full object-cover"
+            className="w-full h-full object-contain"
           />
         </div>
         <div className="px-2.5 py-1.5 border-t border-[#ece3d3] flex items-center justify-center gap-1.5">

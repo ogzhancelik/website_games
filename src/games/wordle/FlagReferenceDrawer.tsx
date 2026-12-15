@@ -125,7 +125,7 @@ export function FlagReferenceDrawer() {
                     src={flag.image}
                     alt={flag.names.tr}
                     loading="lazy"
-                    className="w-9 h-6.5 sm:w-11 sm:h-7.5 object-cover rounded-sm border border-[#dfd5c2] shrink-0 bg-[#f6f1e7]"
+                    className="w-9 sm:w-11 aspect-[4/3] object-cover rounded-sm border border-[#dfd5c2] shrink-0 bg-[#f6f1e7]"
                   />
                   <div className="min-w-0">
                     <div className="text-xs font-bold text-[#22201d] truncate" title={flag.names.tr}>

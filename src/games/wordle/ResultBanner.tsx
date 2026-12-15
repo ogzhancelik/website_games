@@ -28,7 +28,7 @@ export function ResultBanner() {
           <img
             src={target.image}
             alt={target.names.tr}
-            className="w-18 h-12 sm:w-24 sm:h-16 object-cover rounded-xl border border-[#cfc3ac] shadow-xs bg-white shrink-0"
+            className="w-16 h-12 sm:w-24 sm:h-18 object-cover rounded-xl border border-[#cfc3ac] shadow-xs bg-white shrink-0"
           />
           <div className="flex items-center gap-2 sm:hidden">
             {won ? (

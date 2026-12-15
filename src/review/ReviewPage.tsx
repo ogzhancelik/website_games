@@ -181,7 +181,7 @@ export function ReviewPage() {
                 <img
                   src={f.image}
                   alt={f.names.tr}
-                  className="w-12 h-8 object-cover rounded-sm border border-[#dfd5c2] shrink-0 bg-[#f6f1e7]"
+                  className="w-12 h-9 object-cover rounded-sm border border-[#dfd5c2] shrink-0 bg-[#f6f1e7]"
                 />
                 <div className="min-w-0">
                   <div className="font-bold text-xs text-[#22201d] truncate">{f.names.tr}</div>
@@ -202,7 +202,7 @@ export function ReviewPage() {
                 <img
                   src={selectedFlag.image}
                   alt={selectedFlag.names.tr}
-                  className="w-20 h-14 object-cover rounded-lg border border-[#dfd5c2] shadow-2xs"
+                  className="w-20 h-15 object-cover rounded-lg border border-[#dfd5c2] shadow-2xs"
                 />
                 <div>
                   <h2 className="font-display text-lg font-bold text-[#22201d]">

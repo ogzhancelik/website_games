@@ -18,7 +18,7 @@ export function ChainPage() {
             <img
               src={start.image}
               alt={start.names.tr}
-              className="w-12 h-8 object-cover rounded-md border border-[#dfd5c2] shrink-0 bg-[#f6f1e7]"
+              className="w-12 h-9 object-cover rounded-md border border-[#dfd5c2] shrink-0 bg-[#f6f1e7]"
             />
             <div className="min-w-0">
               <div className="text-[10px] font-bold uppercase tracking-wider text-[#8a8073]">
@@ -50,7 +50,7 @@ export function ChainPage() {
             <img
               src={target.image}
               alt={target.names.tr}
-              className="w-12 h-8 object-cover rounded-md border border-[#dfd5c2] shrink-0 bg-[#f6f1e7]"
+              className="w-12 h-9 object-cover rounded-md border border-[#dfd5c2] shrink-0 bg-[#f6f1e7]"
             />
           </div>
         </div>

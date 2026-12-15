@@ -82,7 +82,7 @@ export function ChainResultBanner() {
                     <img
                       src={flag.image}
                       alt={flag.names.tr}
-                      className="w-7 h-5 object-cover rounded-xs border border-[#dfd5c2]"
+                      className="w-7 aspect-[4/3] object-cover rounded-xs border border-[#dfd5c2]"
                     />
                     <span className="text-xs font-bold text-[#22201d]">{flag.names.tr}</span>
                   </div>

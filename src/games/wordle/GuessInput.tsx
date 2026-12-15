@@ -122,7 +122,7 @@ export function GuessInput() {
                     <img
                       src={flag.image}
                       alt={flag.names.tr}
-                      className="w-9 h-6 object-cover rounded-sm border border-[#dfd5c2] shadow-2xs bg-[#f6f1e7] shrink-0"
+                      className="w-8 h-6 object-cover rounded-sm border border-[#dfd5c2] shadow-2xs bg-[#f6f1e7] shrink-0"
                     />
                     <div className="min-w-0">
                       <div className="font-semibold text-sm text-[#22201d] truncate">
