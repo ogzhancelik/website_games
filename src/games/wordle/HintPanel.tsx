@@ -56,13 +56,13 @@ export function HintPanel() {
   }, [hints, showAllLayouts]);
 
   return (
-    <section className="grid grid-cols-1 lg:grid-cols-3 gap-4 items-start">
+    <section className="grid grid-cols-1 lg:grid-cols-3 gap-3 sm:gap-4 items-start">
       {/* 1. Renkler */}
-      <div className="bg-[#fffdf9] border border-[#dfd5c2] rounded-2xl p-4 shadow-2xs">
+      <div className="bg-[#fffdf9] border border-[#dfd5c2] rounded-2xl p-3.5 sm:p-4 shadow-2xs">
         <button
           type="button"
           onClick={() => setShowAllColors((prev) => !prev)}
-          className="w-full flex items-center justify-between text-left mb-3 group cursor-pointer"
+          className="w-full flex items-center justify-between text-left mb-2.5 sm:mb-3 group cursor-pointer"
           aria-expanded={showAllColors}
         >
           <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#595248] group-hover:text-[#22201d] transition-colors">
@@ -72,6 +72,9 @@ export function HintPanel() {
             ) : (
               <ChevronDown className="w-4 h-4 text-[#8a8073] group-hover:text-[#22201d]" />
             )}
+          </span>
+          <span className="text-[11px] font-medium text-[#8a8073]">
+            {showAllColors ? 'Sadece ipuçları' : 'Tümünü gör'}
           </span>
         </button>
 
@@ -105,11 +108,11 @@ export function HintPanel() {
       </div>
 
       {/* 2. Semboller */}
-      <div className="bg-[#fffdf9] border border-[#dfd5c2] rounded-2xl p-4 shadow-2xs">
+      <div className="bg-[#fffdf9] border border-[#dfd5c2] rounded-2xl p-3.5 sm:p-4 shadow-2xs">
         <button
           type="button"
           onClick={() => setShowAllSymbols((prev) => !prev)}
-          className="w-full flex items-center justify-between text-left mb-3 group cursor-pointer"
+          className="w-full flex items-center justify-between text-left mb-2.5 sm:mb-3 group cursor-pointer"
           aria-expanded={showAllSymbols}
         >
           <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#595248] group-hover:text-[#22201d] transition-colors">
@@ -120,12 +123,15 @@ export function HintPanel() {
               <ChevronDown className="w-4 h-4 text-[#8a8073] group-hover:text-[#22201d]" />
             )}
           </span>
+          <span className="text-[11px] font-medium text-[#8a8073]">
+            {showAllSymbols ? 'Sadece ipuçları' : 'Tümünü gör'}
+          </span>
         </button>
 
         {visibleSymbols.length === 0 ? (
           <p className="text-xs text-[#9a9083] py-1">Henüz ipucu yok.</p>
         ) : (
-          <div className="grid grid-cols-3 gap-2">
+          <div className="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-3 gap-2">
             {visibleSymbols.map((sym) => {
               const st = hints.symbols[sym];
               return (
@@ -149,11 +155,11 @@ export function HintPanel() {
       </div>
 
       {/* 3. Biçim / Düzen */}
-      <div className="bg-[#fffdf9] border border-[#dfd5c2] rounded-2xl p-4 shadow-2xs">
+      <div className="bg-[#fffdf9] border border-[#dfd5c2] rounded-2xl p-3.5 sm:p-4 shadow-2xs">
         <button
           type="button"
           onClick={() => setShowAllLayouts((prev) => !prev)}
-          className="w-full flex items-center justify-between text-left mb-3 group cursor-pointer"
+          className="w-full flex items-center justify-between text-left mb-2.5 sm:mb-3 group cursor-pointer"
           aria-expanded={showAllLayouts}
         >
           <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#595248] group-hover:text-[#22201d] transition-colors">
@@ -164,12 +170,15 @@ export function HintPanel() {
               <ChevronDown className="w-4 h-4 text-[#8a8073] group-hover:text-[#22201d]" />
             )}
           </span>
+          <span className="text-[11px] font-medium text-[#8a8073]">
+            {showAllLayouts ? 'Sadece ipuçları' : 'Tümünü gör'}
+          </span>
         </button>
 
         {visibleLayouts.length === 0 ? (
           <p className="text-xs text-[#9a9083] py-1">Henüz ipucu yok.</p>
         ) : (
-          <div className="grid grid-cols-3 gap-2">
+          <div className="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-3 gap-2">
             {visibleLayouts.map((lay) => {
               const st = hints.layouts[lay];
               return (

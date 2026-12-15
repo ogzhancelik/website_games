@@ -10,20 +10,21 @@ export function HelpModal({ open, onClose }: HelpModalProps) {
 
   return (
     <div
-      className="fixed inset-0 z-50 bg-black/40 backdrop-blur-[2px] flex items-center justify-center p-4"
+      className="fixed inset-0 z-50 bg-black/40 backdrop-blur-[2px] flex items-center justify-center p-3 sm:p-4"
       onClick={onClose}
     >
       <div
-        className="bg-[#fffdf9] border border-[#cfc3ac] rounded-2xl max-w-2xl w-full p-6 shadow-2xl space-y-4"
+        className="bg-[#fffdf9] border border-[#cfc3ac] rounded-2xl max-w-2xl w-full max-h-[90dvh] overflow-y-auto overscroll-contain p-4 sm:p-6 shadow-2xl space-y-3.5 sm:space-y-4"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-center justify-between border-b border-[#ece4d4] pb-3">
-          <h2 className="font-display text-xl font-bold text-[#22201d]">
+          <h2 className="font-display text-lg sm:text-xl font-bold text-[#22201d]">
             Nasıl Oynanır? (Kurallar)
           </h2>
           <button
             type="button"
             onClick={onClose}
+            aria-label="Kapat"
             className="p-1.5 rounded-lg hover:bg-[#ede5d5] text-[#6b6359] cursor-pointer"
           >
             <X className="w-5 h-5" />
@@ -35,26 +36,26 @@ export function HelpModal({ open, onClose }: HelpModalProps) {
           6 sütunun rengi hedefe ne kadar yaklaştığınızı gösterir:
         </p>
 
-        <div className="grid grid-cols-1 sm:grid-cols-4 gap-2.5 text-xs">
-          <div className="rounded-xl bg-[#2d7a4d] text-white p-3">
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-2.5 text-xs">
+          <div className="rounded-xl bg-[#2d7a4d] text-white p-2.5 sm:p-3">
             <div className="font-bold text-sm mb-0.5">Yeşil</div>
             Özellik hedef bayrakla birebir aynı.
           </div>
-          <div className="rounded-xl bg-[#de9e24] text-[#1f180c] p-3">
+          <div className="rounded-xl bg-[#de9e24] text-[#1f180c] p-2.5 sm:p-3">
             <div className="font-bold text-sm mb-0.5">Sarı</div>
             Ortak eleman var (örn. <strong>"2 ortak"</strong>) veya yakın kategori.
           </div>
-          <div className="rounded-xl bg-[#c44932] text-white p-3">
+          <div className="rounded-xl bg-[#c44932] text-white p-2.5 sm:p-3">
             <div className="font-bold text-sm mb-0.5">Kırmızı</div>
             Ortak özellik yok.
           </div>
-          <div className="rounded-xl bg-[#7c766e] text-white p-3">
+          <div className="rounded-xl bg-[#7c766e] text-white p-2.5 sm:p-3">
             <div className="font-bold text-sm mb-0.5">Gri (Sayılar)</div>
             Sayı farklı; ok hedef yönünü gösterir.
           </div>
         </div>
 
-        <ul className="text-xs text-[#4f4940] space-y-2 bg-[#f6f1e7] border border-[#dfd5c2] rounded-xl p-4">
+        <ul className="text-xs text-[#4f4940] space-y-2 bg-[#f6f1e7] border border-[#dfd5c2] rounded-xl p-3.5 sm:p-4">
           <li>
             <strong>• Arma Tek Parça Kuralı:</strong> Bayrakta devlet arması varsa yalnızca{' '}
             <em>Arma</em> (1 sembol) olarak kabul edilir; armanın içindeki küçük renkler ve

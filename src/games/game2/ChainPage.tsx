@@ -1,0 +1,64 @@
+import { ArrowRight } from 'lucide-react';
+import { ChainBoard } from './ChainBoard';
+import { ChainInput } from './ChainInput';
+import { ChainResultBanner } from './ChainResultBanner';
+import { useChainStore } from './store';
+
+export function ChainPage() {
+  const { start, target, steps, optimalPath } = useChainStore();
+  const movesCount = steps.filter((s) => !s.autoCompleted).length;
+  const optimalMoves = Math.max(1, optimalPath.length - 2);
+
+  return (
+    <main className="max-w-[1360px] mx-auto px-6 py-6 space-y-5">
+      {/* Compact Start -> Target overview header */}
+      <section className="max-w-2xl mx-auto w-full bg-[#fffdf9] border border-[#dfd5c2] rounded-2xl p-4 shadow-2xs">
+        <div className="flex items-center justify-between gap-3">
+          <div className="flex items-center gap-3 min-w-0">
+            <img
+              src={start.image}
+              alt={start.names.tr}
+              className="w-12 h-8 object-cover rounded-md border border-[#dfd5c2] shrink-0 bg-[#f6f1e7]"
+            />
+            <div className="min-w-0">
+              <div className="text-[10px] font-bold uppercase tracking-wider text-[#8a8073]">
+                Başlangıç
+              </div>
+              <div className="font-display font-bold text-base text-[#22201d] truncate">
+                {start.names.tr}
+              </div>
+            </div>
+          </div>
+
+          <div className="flex flex-col items-center shrink-0 px-2">
+            <div className="flex items-center gap-1 text-xs font-bold text-[#2d7a4d]">
+              <span>{movesCount} hamle</span>
+              <ArrowRight className="w-3.5 h-3.5" />
+            </div>
+            <span className="text-[11px] text-[#8a8073]">En kısa: {optimalMoves}</span>
+          </div>
+
+          <div className="flex items-center gap-3 min-w-0 justify-end text-right">
+            <div className="min-w-0">
+              <div className="text-[10px] font-bold uppercase tracking-wider text-[#2d7a4d]">
+                Hedef
+              </div>
+              <div className="font-display font-bold text-base text-[#22201d] truncate">
+                {target.names.tr}
+              </div>
+            </div>
+            <img
+              src={target.image}
+              alt={target.names.tr}
+              className="w-12 h-8 object-cover rounded-md border border-[#dfd5c2] shrink-0 bg-[#f6f1e7]"
+            />
+          </div>
+        </div>
+      </section>
+
+      <ChainResultBanner />
+      <ChainInput />
+      <ChainBoard />
+    </main>
+  );
+}

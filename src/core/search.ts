@@ -51,14 +51,19 @@ export function searchFlags(
       best = 100;
     } else if (trNorm.startsWith(q)) {
       best = 85;
-    } else if (enNorm.startsWith(q) || aliasNorms.some((a) => a.startsWith(q))) {
+    } else if (enNorm.startsWith(q) || (q.length >= 2 && aliasNorms.some((a) => a.startsWith(q)))) {
       best = 75;
-    } else if (trNorm.split(' ').some((word) => word.startsWith(q))) {
+    } else if (
+      trNorm.split(' ').some((word) => word.startsWith(q)) ||
+      enNorm.split(' ').some((word) => word.startsWith(q))
+    ) {
       best = 65;
-    } else if (trNorm.includes(q)) {
+    } else if (q.length >= 2 && trNorm.includes(q)) {
       best = 50;
-    } else if (enNorm.includes(q) || aliasNorms.some((a) => a.includes(q))) {
+    } else if (q.length >= 2 && enNorm.includes(q)) {
       best = 40;
+    } else if (q.length >= 3 && aliasNorms.some((a) => a.includes(q))) {
+      best = 35;
     }
 
     if (best > 0) {

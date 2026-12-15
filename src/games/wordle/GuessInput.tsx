@@ -19,7 +19,7 @@ export function GuessInput() {
   const hasQuery = query.trim().length > 0;
 
   const results = useMemo(
-    () => (hasQuery ? searchFlags(ALL_FLAGS, query, excluded, 8) : []),
+    () => (hasQuery ? searchFlags(ALL_FLAGS, query, excluded, ALL_FLAGS.length) : []),
     [hasQuery, query, excluded],
   );
 
@@ -28,13 +28,13 @@ export function GuessInput() {
   }, [query]);
 
   useEffect(() => {
-    function handleOutside(e: MouseEvent) {
+    function handleOutside(e: PointerEvent) {
       if (containerRef.current && !containerRef.current.contains(e.target as Node)) {
         setOpen(false);
       }
     }
-    document.addEventListener('mousedown', handleOutside);
-    return () => document.removeEventListener('mousedown', handleOutside);
+    document.addEventListener('pointerdown', handleOutside);
+    return () => document.removeEventListener('pointerdown', handleOutside);
   }, []);
 
   if (status !== 'playing') return null;
@@ -43,17 +43,24 @@ export function GuessInput() {
     submitGuess(code);
     setQuery('');
     setOpen(false);
-    inputRef.current?.focus();
+    if (typeof window !== 'undefined' && window.matchMedia('(pointer: fine)').matches) {
+      inputRef.current?.focus();
+    } else {
+      inputRef.current?.blur();
+    }
   };
 
   return (
     <div ref={containerRef} className="relative max-w-xl mx-auto w-full">
-      <div className="flex items-center bg-[#fffdf9] border-2 border-[#cfc3ac] focus-within:border-[#22201d] rounded-2xl px-4 py-2.5 shadow-xs transition-colors">
-        <Search className="w-5 h-5 text-[#8a8073] shrink-0 mr-3" />
+      <div className="flex items-center bg-[#fffdf9] border-2 border-[#cfc3ac] focus-within:border-[#22201d] rounded-2xl px-3 sm:px-4 py-2 sm:py-2.5 shadow-xs transition-colors">
+        <Search className="w-4 h-4 sm:w-5 sm:h-5 text-[#8a8073] shrink-0 mr-2.5 sm:mr-3" />
         <input
           ref={inputRef}
           type="text"
           value={query}
+          enterKeyHint="search"
+          autoCorrect="off"
+          spellCheck={false}
           onFocus={() => {
             if (query.trim().length > 0) setOpen(true);
           }}
@@ -82,17 +89,22 @@ export function GuessInput() {
               setOpen(false);
             }
           }}
-          placeholder="Ülke adı yazın"
-          className="w-full bg-transparent text-[#22201d] placeholder-[#9a9083] text-base font-medium focus:outline-none"
+          placeholder="Ülke adı yazın..."
+          className="w-full min-w-0 bg-transparent text-[#22201d] placeholder-[#9a9083] text-base font-medium focus:outline-none"
           autoComplete="off"
         />
-        <span className="ml-3 shrink-0 text-xs font-bold px-2.5 py-1 rounded-lg bg-[#ede5d5] text-[#595248]">
-          Tahmin {guesses.length + 1} / {MAX_GUESSES}
+        <span className="ml-2 sm:ml-3 shrink-0 text-xs font-bold px-2 sm:px-2.5 py-1 rounded-lg bg-[#ede5d5] text-[#595248] whitespace-nowrap">
+          <span className="sm:hidden">
+            {guesses.length + 1}/{MAX_GUESSES}
+          </span>
+          <span className="hidden sm:inline">
+            Tahmin {guesses.length + 1} / {MAX_GUESSES}
+          </span>
         </span>
       </div>
 
       {open && hasQuery && results.length > 0 && (
-        <ul className="absolute left-0 right-0 mt-2 bg-[#fffdf9] border border-[#cfc3ac] rounded-2xl shadow-xl overflow-hidden z-40 max-h-80 overflow-y-auto">
+        <ul className="absolute left-0 right-0 mt-1.5 sm:mt-2 bg-[#fffdf9] border border-[#cfc3ac] rounded-2xl shadow-xl overflow-hidden z-40 max-h-64 sm:max-h-80 overflow-y-auto overscroll-contain">
           {results.map((flag, idx) => {
             const active = idx === activeIndex;
             return (
@@ -101,23 +113,26 @@ export function GuessInput() {
                   type="button"
                   onMouseEnter={() => setActiveIndex(idx)}
                   onClick={() => choose(flag.code)}
-                  className={`w-full px-4 py-2.5 flex items-center justify-between text-left transition-colors cursor-pointer ${active ? 'bg-[#ede5d5]' : 'hover:bg-[#f6f1e7]'
-                    }`}
+                  className={`w-full px-3 sm:px-4 py-3 sm:py-2.5 flex items-center justify-between gap-2 text-left transition-colors cursor-pointer ${
+                    active ? 'bg-[#ede5d5]' : 'hover:bg-[#f6f1e7]'
+                  }`}
                 >
-                  <div className="flex items-center gap-3">
+                  <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
                     <img
                       src={flag.image}
                       alt={flag.names.tr}
-                      className="w-9 h-6 object-cover rounded-sm border border-[#dfd5c2] shadow-2xs bg-[#f6f1e7]"
+                      className="w-9 h-6 object-cover rounded-sm border border-[#dfd5c2] shadow-2xs bg-[#f6f1e7] shrink-0"
                     />
-                    <div>
-                      <div className="font-semibold text-sm text-[#22201d]">{flag.names.tr}</div>
+                    <div className="min-w-0">
+                      <div className="font-semibold text-sm text-[#22201d] truncate">
+                        {flag.names.tr}
+                      </div>
                       {flag.names.en !== flag.names.tr && (
-                        <div className="text-xs text-[#8a8073]">{flag.names.en}</div>
+                        <div className="text-xs text-[#8a8073] truncate">{flag.names.en}</div>
                       )}
                     </div>
                   </div>
-                  <span className="text-xs font-medium px-2.5 py-0.5 rounded-full bg-[#f6f1e7] border border-[#dfd5c2] text-[#6b6359]">
+                  <span className="shrink-0 text-[11px] sm:text-xs font-medium px-2 sm:px-2.5 py-0.5 rounded-full bg-[#f6f1e7] border border-[#dfd5c2] text-[#6b6359]">
                     {CONTINENT_LABELS[flag.continent]}
                   </span>
                 </button>

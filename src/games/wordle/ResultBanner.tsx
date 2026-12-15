@@ -17,24 +17,38 @@ export function ResultBanner() {
 
   return (
     <div
-      className={`rounded-2xl border-2 p-5 shadow-sm flex flex-col md:flex-row items-center justify-between gap-5 ${
+      className={`rounded-2xl border-2 p-4 sm:p-5 shadow-sm flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4 sm:gap-5 ${
         won
           ? 'bg-[#eaf6ee] border-[#2d7a4d]'
           : 'bg-[#fdf1ee] border-[#c44932]'
       }`}
     >
-      <div className="flex items-center gap-5">
-        <img
-          src={target.image}
-          alt={target.names.tr}
-          className="w-24 h-16 object-cover rounded-xl border border-[#cfc3ac] shadow-xs bg-white shrink-0"
-        />
-        <div>
-          <div className="flex items-center gap-2">
+      <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3.5 sm:gap-5">
+        <div className="flex items-center gap-3.5 sm:contents">
+          <img
+            src={target.image}
+            alt={target.names.tr}
+            className="w-18 h-12 sm:w-24 sm:h-16 object-cover rounded-xl border border-[#cfc3ac] shadow-xs bg-white shrink-0"
+          />
+          <div className="flex items-center gap-2 sm:hidden">
             {won ? (
-              <Trophy className="w-5 h-5 text-[#2d7a4d]" />
+              <Trophy className="w-5 h-5 text-[#2d7a4d] shrink-0" />
             ) : (
-              <XCircle className="w-5 h-5 text-[#c44932]" />
+              <XCircle className="w-5 h-5 text-[#c44932] shrink-0" />
+            )}
+            <h3 className="font-display text-lg font-bold text-[#22201d] leading-snug">
+              {won
+                ? `Tebrikler! ${guesses.length}. tahminde buldunuz: ${target.names.tr}`
+                : `Hedef Bayrak: ${target.names.tr}`}
+            </h3>
+          </div>
+        </div>
+        <div>
+          <div className="hidden sm:flex items-center gap-2">
+            {won ? (
+              <Trophy className="w-5 h-5 text-[#2d7a4d] shrink-0" />
+            ) : (
+              <XCircle className="w-5 h-5 text-[#c44932] shrink-0" />
             )}
             <h3 className="font-display text-xl font-bold text-[#22201d]">
               {won
@@ -42,20 +56,20 @@ export function ResultBanner() {
                 : `Hedef Bayrak: ${target.names.tr}`}
             </h3>
           </div>
-          <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-[#4f4940] font-medium">
+          <div className="sm:mt-1.5 flex flex-wrap items-center gap-x-2.5 sm:gap-x-3 gap-y-1 text-xs text-[#4f4940] font-medium">
             <span>
               <strong>Bölge:</strong> {target.subregion} ({CONTINENT_LABELS[target.continent]})
             </span>
-            <span>•</span>
+            <span className="text-[#b8ad9b]">•</span>
             <span>
               <strong>Renkler ({target.colors.length}):</strong>{' '}
               {target.colors.map((c) => COLOR_META[c].tr).join(', ')}
             </span>
-            <span>•</span>
+            <span className="text-[#b8ad9b]">•</span>
             <span>
               <strong>Biçim:</strong> {formatLayoutsDisplay(target.layouts)}
             </span>
-            <span>•</span>
+            <span className="text-[#b8ad9b]">•</span>
             <span>
               <strong>Sembol ({target.symbolCount}):</strong>{' '}
               {target.symbols.length === 0
@@ -66,11 +80,11 @@ export function ResultBanner() {
         </div>
       </div>
 
-      <div className="flex items-center gap-2.5 shrink-0">
+      <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 sm:gap-2.5 shrink-0">
         {import.meta.env.DEV && (
           <Link
             to={`/review?q=${target.code}`}
-            className="px-3.5 py-2.5 rounded-xl bg-[#fffdf9] hover:bg-[#ede5d5] border border-[#cfc3ac] text-xs font-bold text-[#4f4940] flex items-center gap-1.5 transition-colors"
+            className="px-3.5 py-2.5 rounded-xl bg-[#fffdf9] hover:bg-[#ede5d5] border border-[#cfc3ac] text-xs font-bold text-[#4f4940] flex items-center justify-center gap-1.5 transition-colors"
           >
             <SlidersHorizontal className="w-3.5 h-3.5" />
             Etiketi Düzenle
@@ -79,7 +93,7 @@ export function ResultBanner() {
         <button
           type="button"
           onClick={() => startNewGame()}
-          className="px-5 py-2.5 rounded-xl bg-[#22201d] hover:bg-[#383530] text-[#fffdf9] text-sm font-bold flex items-center gap-2 shadow-xs transition-all cursor-pointer"
+          className="px-5 py-2.5 rounded-xl bg-[#22201d] hover:bg-[#383530] text-[#fffdf9] text-sm font-bold flex items-center justify-center gap-2 shadow-xs transition-all cursor-pointer active:scale-[0.98]"
         >
           <RotateCcw className="w-4 h-4" />
           Yeni Oyun Başlat

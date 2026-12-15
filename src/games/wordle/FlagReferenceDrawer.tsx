@@ -46,27 +46,29 @@ export function FlagReferenceDrawer() {
       <button
         type="button"
         onClick={() => setOpen((prev) => !prev)}
-        className="w-full px-5 py-4 flex items-center justify-between text-left hover:bg-[#fbf7ef] transition-colors cursor-pointer"
+        className="w-full px-4 sm:px-5 py-3.5 sm:py-4 flex items-center justify-between gap-2 text-left hover:bg-[#fbf7ef] transition-colors cursor-pointer"
       >
-        <div className="flex items-center gap-2.5">
-          <BookOpen className="w-4 h-4 text-[#6b6359]" />
-          <span className="font-display text-base font-bold text-[#22201d]">
-            Bayrak Listesi ({ALL_FLAGS.length} Ülke)
-          </span>
-          <span className="text-xs text-[#8a8073]">
-            {open ? 'Gizlemek için tıklayın' : 'Tüm bayraklara göz atmak için açın'}
-          </span>
+        <div className="flex items-center gap-2.5 min-w-0">
+          <BookOpen className="w-4 h-4 text-[#6b6359] shrink-0" />
+          <div className="flex flex-col sm:flex-row sm:items-center sm:gap-2.5 min-w-0">
+            <span className="font-display text-sm sm:text-base font-bold text-[#22201d]">
+              Bayrak Listesi ({ALL_FLAGS.length} Ülke)
+            </span>
+            <span className="text-[11px] sm:text-xs text-[#8a8073]">
+              {open ? 'Gizlemek için dokunun' : 'Tüm bayraklara göz atın'}
+            </span>
+          </div>
         </div>
         {open ? (
-          <ChevronUp className="w-5 h-5 text-[#6b6359]" />
+          <ChevronUp className="w-5 h-5 text-[#6b6359] shrink-0" />
         ) : (
-          <ChevronDown className="w-5 h-5 text-[#6b6359]" />
+          <ChevronDown className="w-5 h-5 text-[#6b6359] shrink-0" />
         )}
       </button>
 
       {open && (
-        <div className="border-t border-[#ece4d4] p-5 space-y-4">
-          <div className="flex flex-wrap items-center justify-between gap-3">
+        <div className="border-t border-[#ece4d4] p-3.5 sm:p-5 space-y-3.5 sm:space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-2.5 sm:gap-3">
             <div className="relative w-full sm:w-72">
               <Search className="w-4 h-4 text-[#8a8073] absolute left-3 top-1/2 -translate-y-1/2" />
               <input
@@ -74,7 +76,7 @@ export function FlagReferenceDrawer() {
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="Listede ülke ara..."
-                className="w-full pl-9 pr-3 py-1.5 rounded-xl bg-[#f6f1e7] border border-[#dfd5c2] text-sm font-medium focus:outline-none focus:border-[#22201d]"
+                className="w-full pl-9 pr-3 py-2 sm:py-1.5 rounded-xl bg-[#f6f1e7] border border-[#dfd5c2] text-base sm:text-sm font-medium focus:outline-none focus:border-[#22201d]"
               />
             </div>
 
@@ -82,7 +84,7 @@ export function FlagReferenceDrawer() {
               <button
                 type="button"
                 onClick={() => setContinent('all')}
-                className={`px-2.5 py-1 rounded-lg text-xs font-semibold border cursor-pointer transition-colors ${
+                className={`px-2.5 py-1.5 sm:py-1 rounded-lg text-xs font-semibold border cursor-pointer transition-colors ${
                   continent === 'all'
                     ? 'bg-[#22201d] text-[#fffdf9] border-[#22201d]'
                     : 'bg-[#f6f1e7] text-[#595248] border-[#dfd5c2] hover:bg-[#ede5d5]'
@@ -95,7 +97,7 @@ export function FlagReferenceDrawer() {
                   key={c}
                   type="button"
                   onClick={() => setContinent(c)}
-                  className={`px-2.5 py-1 rounded-lg text-xs font-semibold border cursor-pointer transition-colors ${
+                  className={`px-2.5 py-1.5 sm:py-1 rounded-lg text-xs font-semibold border cursor-pointer transition-colors ${
                     continent === c
                       ? 'bg-[#22201d] text-[#fffdf9] border-[#22201d]'
                       : 'bg-[#f6f1e7] text-[#595248] border-[#dfd5c2] hover:bg-[#ede5d5]'
@@ -107,13 +109,13 @@ export function FlagReferenceDrawer() {
             </div>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-2.5 max-h-[520px] overflow-y-auto pr-1">
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-2 sm:gap-2.5 max-h-[420px] sm:max-h-[520px] overflow-y-auto overscroll-contain pr-0.5 sm:pr-1">
             {filtered.map((flag) => {
               const tried = guessedCodes.has(flag.code);
               return (
                 <div
                   key={flag.code}
-                  className={`rounded-xl border p-2.5 flex items-center gap-2.5 transition-opacity ${
+                  className={`rounded-xl border p-2 sm:p-2.5 flex items-center gap-2 sm:gap-2.5 transition-opacity ${
                     tried
                       ? 'bg-[#f3ede1] border-[#dfd5c2] opacity-55'
                       : 'bg-[#fffdf9] border-[#e4dccb]'
@@ -123,7 +125,7 @@ export function FlagReferenceDrawer() {
                     src={flag.image}
                     alt={flag.names.tr}
                     loading="lazy"
-                    className="w-11 h-7.5 object-cover rounded-sm border border-[#dfd5c2] shrink-0 bg-[#f6f1e7]"
+                    className="w-9 h-6.5 sm:w-11 sm:h-7.5 object-cover rounded-sm border border-[#dfd5c2] shrink-0 bg-[#f6f1e7]"
                   />
                   <div className="min-w-0">
                     <div className="text-xs font-bold text-[#22201d] truncate" title={flag.names.tr}>
