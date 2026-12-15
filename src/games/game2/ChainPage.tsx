@@ -57,7 +57,9 @@ export function ChainPage() {
       </section>
 
       <ChainResultBanner />
-      <ChainInput />
+      <div className="sticky top-[72px] z-20 py-1.5 bg-[#f6f1e7]/90 backdrop-blur-xs -mx-2 px-2">
+        <ChainInput />
+      </div>
       <ChainBoard />
     </main>
   );

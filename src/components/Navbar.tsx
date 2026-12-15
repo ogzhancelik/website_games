@@ -1,4 +1,4 @@
-import { Eye, Flag as FlagIcon, HelpCircle, RotateCcw, SlidersHorizontal, Sparkles } from 'lucide-react';
+import { Eye, Flag as FlagIcon, HelpCircle, RotateCcw, SlidersHorizontal } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
 import { useChainStore } from '../games/game2/store';
 import { useWordleStore } from '../games/wordle/store';
@@ -46,7 +46,7 @@ export function Navbar({ onOpenHelp }: NavbarProps) {
             </div>
             <div className="flex items-center min-w-0">
               <span className="font-display text-lg sm:text-xl font-bold tracking-tight text-[#22201d] truncate">
-                Bayrak Bulmaca
+                Flagsle
               </span>
               <span className="hidden sm:inline-block ml-2 text-[11px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-full bg-[#ede5d5] text-[#6b6359] shrink-0">
                 Test Sürümü
@@ -67,13 +67,12 @@ export function Navbar({ onOpenHelp }: NavbarProps) {
             </Link>
             <Link
               to="/oyun2"
-              className={`px-3.5 py-1.5 rounded-lg text-sm font-semibold transition-all flex items-center gap-1.5 ${
+              className={`px-3.5 py-1.5 rounded-lg text-sm font-semibold transition-all ${
                 isGame2
                   ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
                   : 'text-[#6b6359] hover:text-[#22201d]'
               }`}
             >
-              <Sparkles className="w-3.5 h-3.5" />
               2. Oyun: Bayrak Zinciri
             </Link>
             {import.meta.env.DEV && (
@@ -140,47 +139,6 @@ export function Navbar({ onOpenHelp }: NavbarProps) {
                 <span className="hidden sm:inline">Yeni Oyun</span>
               </button>
             </>
-          )}
-        </div>
-      </div>
-
-      {/* Mobile & Tablet sub-bar: game switcher + score/streak */}
-      <div className="lg:hidden border-t border-[#ece4d4] bg-[#f6f1e7]/80">
-        <div className="max-w-[1360px] mx-auto px-3 sm:px-6 py-1.5 flex items-center justify-between gap-2">
-          <nav className="flex md:hidden items-center gap-1">
-            <Link
-              to="/"
-              className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition-all ${
-                isWordle
-                  ? 'bg-[#fffdf9] text-[#22201d] shadow-2xs border border-[#dfd5c2]'
-                  : 'text-[#6b6359]'
-              }`}
-            >
-              1. Oyun
-            </Link>
-            <Link
-              to="/oyun2"
-              className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition-all flex items-center gap-1 ${
-                isGame2
-                  ? 'bg-[#fffdf9] text-[#22201d] shadow-2xs border border-[#dfd5c2]'
-                  : 'text-[#6b6359]'
-              }`}
-            >
-              <Sparkles className="w-3 h-3" />
-              2. Oyun
-            </Link>
-          </nav>
-
-          {activeGame && (
-            <div className="flex items-center gap-2.5 text-xs font-medium text-[#6b6359] ml-auto">
-              <span>
-                Skor: <strong className="text-[#22201d]">{activeGame.stats.won}/{activeGame.stats.played}</strong>
-              </span>
-              <span className="text-[#cfc3ac]">•</span>
-              <span>
-                Seri: <strong className="text-[#2d7a4d]">{activeGame.stats.streak}</strong>
-              </span>
-            </div>
           )}
         </div>
       </div>

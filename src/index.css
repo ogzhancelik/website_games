@@ -55,3 +55,50 @@
 .animate-tile {
   animation: tileReveal 0.28s cubic-bezier(0.2, 0.8, 0.2, 1) both;
 }
+
+@keyframes drawChainArc {
+  0% {
+    stroke-dashoffset: 100;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-chain-arc {
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+  animation: drawChainArc 0.42s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes fadePop {
+  0% {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-chain-badge {
+  opacity: 0;
+  animation: fadePop 0.28s cubic-bezier(0.2, 0.8, 0.2, 1) 0.18s forwards;
+}
+
+@keyframes fadeSlideIn {
+  0% {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-chain-node {
+  opacity: 0;
+  animation: fadeSlideIn 0.34s cubic-bezier(0.2, 0.8, 0.2, 1) 0.24s forwards;
+}

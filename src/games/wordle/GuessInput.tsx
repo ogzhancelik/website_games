@@ -51,7 +51,8 @@ export function GuessInput() {
   };
 
   return (
-    <div ref={containerRef} className="relative max-w-xl mx-auto w-full">
+    <div className="sticky top-14 sm:top-16 md:static z-20 -mx-3 px-3 py-2 sm:-mx-6 sm:px-6 md:mx-0 md:px-0 md:py-0 bg-[#f6f1e7]/95 backdrop-blur-sm md:bg-transparent md:backdrop-blur-none">
+      <div ref={containerRef} className="relative max-w-xl mx-auto w-full">
       <div className="flex items-center bg-[#fffdf9] border-2 border-[#cfc3ac] focus-within:border-[#22201d] rounded-2xl px-3 sm:px-4 py-2 sm:py-2.5 shadow-xs transition-colors">
         <Search className="w-4 h-4 sm:w-5 sm:h-5 text-[#8a8073] shrink-0 mr-2.5 sm:mr-3" />
         <input
@@ -147,6 +148,7 @@ export function GuessInput() {
           Eşleşen veya henüz denenmemiş ülke bulunamadı.
         </div>
       )}
+      </div>
     </div>
   );
 }
