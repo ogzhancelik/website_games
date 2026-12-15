@@ -131,7 +131,6 @@ export function FlagReferenceDrawer() {
                     <div className="text-xs font-bold text-[#22201d] truncate" title={flag.names.tr}>
                       {flag.names.tr}
                     </div>
-                    <div className="text-[10px] text-[#8a8073] truncate">{flag.subregion}</div>
                   </div>
                 </div>
               );

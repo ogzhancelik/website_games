@@ -16,7 +16,7 @@ type CuratedAttrs = [
 const CURATED: Record<string, CuratedAttrs> = {
   ad: [['blue', 'yellow', 'red'], ['vertical_bands'], ['coat_of_arms'], 1],
   ae: [['red', 'green', 'white', 'black'], ['vertical_bands', 'horizontal_bands'], [], 0],
-  af: [['black', 'red', 'green'], ['vertical_bands'], ['coat_of_arms'], 1],
+  af: [['black', 'red', 'green', 'white'], ['vertical_bands'], ['coat_of_arms'], 1],
   ag: [['red', 'black', 'blue', 'white', 'yellow'], ['other'], ['sun'], 1],
   al: [['red', 'black'], ['plain'], ['animal'], 1],
   am: [['red', 'blue', 'orange'], ['horizontal_bands'], [], 0],
