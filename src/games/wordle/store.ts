@@ -13,17 +13,23 @@ const DAILY_STORAGE_KEY = 'flagsle.daily.wordle';
 
 interface PersistedDailyWordle {
   date: string;
+  targetCode?: string;
   guessCodes: string[];
   gaveUp?: boolean;
 }
 
-function loadDailyProgress(date: string): PersistedDailyWordle | null {
+function loadDailyProgress(date: string, targetCode: string): PersistedDailyWordle | null {
   if (typeof window === 'undefined') return null;
   try {
     const raw = window.localStorage.getItem(DAILY_STORAGE_KEY);
     if (!raw) return null;
     const parsed = JSON.parse(raw) as PersistedDailyWordle;
-    if (parsed && parsed.date === date && Array.isArray(parsed.guessCodes)) {
+    if (
+      parsed &&
+      parsed.date === date &&
+      parsed.targetCode === targetCode &&
+      Array.isArray(parsed.guessCodes)
+    ) {
       return parsed;
     }
   } catch {
@@ -47,7 +53,7 @@ function buildDailyState(daily: DailyPuzzlePayload): {
   status: GameStatus;
 } {
   const target = getFlagByCode(daily.wordleCode) ?? ALL_FLAGS[0];
-  const saved = loadDailyProgress(daily.date);
+  const saved = loadDailyProgress(daily.date, target.code);
   if (!saved) {
     return { target, guesses: [], status: 'playing' };
   }
@@ -228,6 +234,7 @@ export const useWordleStore = create<WordleState>((set, get) => ({
     if (activeMode === 'daily' && activeDailyDate) {
       saveDailyProgress({
         date: activeDailyDate,
+        targetCode: target.code,
         guessCodes: nextGuesses.map((g) => g.flag.code),
       });
     }
@@ -240,12 +247,13 @@ export const useWordleStore = create<WordleState>((set, get) => ({
   },
 
   giveUp() {
-    const { status, stats, guesses, activeMode, activeDailyDate } = get();
+    const { status, stats, guesses, target, activeMode, activeDailyDate } = get();
     if (status !== 'playing') return;
 
     if (activeMode === 'daily' && activeDailyDate) {
       saveDailyProgress({
         date: activeDailyDate,
+        targetCode: target.code,
         guessCodes: guesses.map((g) => g.flag.code),
         gaveUp: true,
       });

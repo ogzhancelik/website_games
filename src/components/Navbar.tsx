@@ -256,7 +256,7 @@ export function Navbar({ onOpenHelp, onOpenBugReport }: NavbarProps) {
                 </button>
               )}
 
-              {endlessUnlocked ? (
+              {endlessUnlocked && (
                 <div
                   role="group"
                   aria-label={t('mode.label')}
@@ -289,11 +289,6 @@ export function Navbar({ onOpenHelp, onOpenBugReport }: NavbarProps) {
                     <span className="hidden sm:inline">{t('mode.endless')}</span>
                   </button>
                 </div>
-              ) : (
-                <span className="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-[#ede5d5]/70 border border-[#dfd5c2] text-xs font-semibold text-[#595248]">
-                  <Calendar className="w-3.5 h-3.5 text-[#6b6359]" />
-                  {t('mode.daily')}
-                </span>
               )}
 
               {mode === 'endless' && (

@@ -3,7 +3,6 @@ import { type FormEvent, useEffect, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 import { useI18n } from '../i18n';
 
-type BugCategory = 'data' | 'gameplay' | 'ui' | 'other';
 type SubmitState = 'idle' | 'submitting' | 'success' | 'error';
 
 interface BugReportModalProps {
@@ -24,10 +23,7 @@ export function BugReportModal({ open, onClose }: BugReportModalProps) {
   const { t, locale } = useI18n();
   const location = useLocation();
 
-  const [category, setCategory] = useState<BugCategory>('data');
   const [description, setDescription] = useState('');
-  const [email, setEmail] = useState('');
-  const [includeDiagnostics, setIncludeDiagnostics] = useState(true);
   const [submitState, setSubmitState] = useState<SubmitState>('idle');
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
 
@@ -51,19 +47,10 @@ export function BugReportModal({ open, onClose }: BugReportModalProps) {
 
   if (!open) return null;
 
-  const categories: { id: BugCategory; label: string }[] = [
-    { id: 'data', label: t('bugReport.categories.data') },
-    { id: 'gameplay', label: t('bugReport.categories.gameplay') },
-    { id: 'ui', label: t('bugReport.categories.ui') },
-    { id: 'other', label: t('bugReport.categories.other') },
-  ];
-
   const handleClose = () => {
     if (submitState === 'submitting') return;
     if (submitState === 'success') {
       setDescription('');
-      setEmail('');
-      setCategory('data');
     }
     onClose();
   };
@@ -82,17 +69,12 @@ export function BugReportModal({ open, onClose }: BugReportModalProps) {
 
     const gameName = getGameName(location.pathname);
     const payload: Record<string, string> = {
-      category,
       game: gameName,
       description: trimmedDescription,
       botcheck: '',
     };
 
-    if (email.trim()) {
-      payload.email = email.trim();
-    }
-
-    if (includeDiagnostics && typeof window !== 'undefined') {
+    if (typeof window !== 'undefined') {
       payload.locale = locale;
       payload.pageUrl = window.location.href;
       payload.viewport = `${window.innerWidth}x${window.innerHeight}`;
@@ -185,31 +167,6 @@ export function BugReportModal({ open, onClose }: BugReportModalProps) {
             </p>
 
             <div className="space-y-1.5">
-              <label className="block text-xs font-bold uppercase tracking-wider text-[#6b6359]">
-                {t('bugReport.categoryLabel')}
-              </label>
-              <div className="grid grid-cols-2 gap-2">
-                {categories.map((item) => {
-                  const selected = category === item.id;
-                  return (
-                    <button
-                      key={item.id}
-                      type="button"
-                      onClick={() => setCategory(item.id)}
-                      className={`px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold border text-left transition-colors cursor-pointer ${
-                        selected
-                          ? 'bg-[#22201d] text-[#fffdf9] border-[#22201d]'
-                          : 'bg-[#f6f1e7] text-[#4f4940] border-[#dfd5c2] hover:bg-[#ede5d5]'
-                      }`}
-                    >
-                      {item.label}
-                    </button>
-                  );
-                })}
-              </div>
-            </div>
-
-            <div className="space-y-1.5">
               <label
                 htmlFor="bug-description"
                 className="block text-xs font-bold uppercase tracking-wider text-[#6b6359]"
@@ -226,37 +183,11 @@ export function BugReportModal({ open, onClose }: BugReportModalProps) {
                 rows={4}
                 maxLength={1500}
                 required
+                autoFocus
                 placeholder={t('bugReport.descriptionPlaceholder')}
                 className="w-full rounded-xl bg-[#f6f1e7] border border-[#dfd5c2] focus:border-[#22201d] focus:bg-[#fffdf9] focus:outline-none px-3.5 py-2.5 text-sm text-[#22201d] placeholder:text-[#8a8073] resize-y"
               />
             </div>
-
-            <div className="space-y-1.5">
-              <label
-                htmlFor="bug-email"
-                className="block text-xs font-bold uppercase tracking-wider text-[#6b6359]"
-              >
-                {t('bugReport.emailLabel')}
-              </label>
-              <input
-                id="bug-email"
-                type="email"
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
-                placeholder={t('bugReport.emailPlaceholder')}
-                className="w-full rounded-xl bg-[#f6f1e7] border border-[#dfd5c2] focus:border-[#22201d] focus:bg-[#fffdf9] focus:outline-none px-3.5 py-2 text-sm text-[#22201d] placeholder:text-[#8a8073]"
-              />
-            </div>
-
-            <label className="flex items-start gap-2.5 text-xs text-[#4f4940] bg-[#f6f1e7] border border-[#dfd5c2] rounded-xl p-3 cursor-pointer select-none">
-              <input
-                type="checkbox"
-                checked={includeDiagnostics}
-                onChange={(e) => setIncludeDiagnostics(e.target.checked)}
-                className="mt-0.5 accent-[#22201d] cursor-pointer"
-              />
-              <span>{t('bugReport.includeDiagnostics')}</span>
-            </label>
 
             {errorMessage && (
               <div className="flex items-start gap-2 rounded-xl bg-[#fbeae5] border border-[#e3b5a8] px-3.5 py-2.5 text-xs sm:text-sm text-[#9e3521]">

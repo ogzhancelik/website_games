@@ -12,6 +12,22 @@ export interface DailyPuzzlePayload {
   countryWordleCode: string;
 }
 
+export interface DailyOverride {
+  wordleCode?: string;
+  chainStartCode?: string;
+  chainTargetCode?: string;
+  countryWordleCode?: string;
+}
+
+/**
+ * Manual per-date overrides (YYYY-MM-DD). Takes precedence over the seeded generator.
+ */
+export const MANUAL_DAILY_OVERRIDES: Record<string, DailyOverride> = {
+  '2026-12-16': {
+    wordleCode: 'za', // South Africa
+  },
+};
+
 const DATE_KEY_RE = /^\d{4}-\d{2}-\d{2}$/;
 const MIN_TZ_OFFSET_MS = -12 * 60 * 60 * 1000; // UTC-12 (Baker Island)
 const MAX_TZ_OFFSET_MS = 14 * 60 * 60 * 1000; // UTC+14 (Line Islands / Kiritimati)
@@ -162,13 +178,14 @@ export function computeDailyPuzzles(
   }
 
   const chainPair = pickDeterministicChainPair(ALL_FLAGS, chainRng);
+  const manual = MANUAL_DAILY_OVERRIDES[dateKey];
 
   return {
     date: dateKey,
     nextResetAt: getNextLocalMidnightIso(now),
-    wordleCode: wordleFlag.code,
-    chainStartCode: chainPair.startCode,
-    chainTargetCode: chainPair.targetCode,
-    countryWordleCode: country.code,
+    wordleCode: manual?.wordleCode ?? wordleFlag.code,
+    chainStartCode: manual?.chainStartCode ?? chainPair.startCode,
+    chainTargetCode: manual?.chainTargetCode ?? chainPair.targetCode,
+    countryWordleCode: manual?.countryWordleCode ?? country.code,
   };
 }

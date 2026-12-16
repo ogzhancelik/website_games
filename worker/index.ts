@@ -27,7 +27,7 @@ interface DailyOverrideRow {
   country_wordle_code: string | null;
 }
 
-const VALID_CATEGORIES = new Set(['data', 'gameplay', 'ui', 'other']);
+const VALID_CATEGORIES = new Set(['general', 'data', 'gameplay', 'ui', 'other']);
 
 function jsonResponse(body: unknown, status = 200, extraHeaders?: Record<string, string>): Response {
   return new Response(JSON.stringify(body), {
@@ -93,7 +93,8 @@ async function handleBugReport(request: Request, env: Env): Promise<Response> {
     return jsonResponse({ ok: true, id: 'ignored' }, 200);
   }
 
-  const category = typeof payload.category === 'string' ? payload.category.trim() : '';
+  const rawCategory = typeof payload.category === 'string' ? payload.category.trim() : '';
+  const category = rawCategory && VALID_CATEGORIES.has(rawCategory) ? rawCategory : 'general';
   const description = typeof payload.description === 'string' ? payload.description.trim() : '';
   const email = typeof payload.email === 'string' ? payload.email.trim().slice(0, 200) : '';
   const game = typeof payload.game === 'string' ? payload.game.trim().slice(0, 100) : '';
@@ -102,10 +103,6 @@ async function handleBugReport(request: Request, env: Env): Promise<Response> {
   const viewport = typeof payload.viewport === 'string' ? payload.viewport.trim().slice(0, 40) : '';
   const userAgent =
     typeof payload.userAgent === 'string' ? payload.userAgent.trim().slice(0, 300) : '';
-
-  if (!VALID_CATEGORIES.has(category)) {
-    return jsonResponse({ ok: false, error: 'Invalid category' }, 400);
-  }
 
   if (description.length < 5 || description.length > 1500) {
     return jsonResponse({ ok: false, error: 'Description must be between 5 and 1500 characters' }, 400);
