@@ -99,7 +99,6 @@ export function Navbar({ onOpenHelp }: NavbarProps) {
 
   const activeGame: {
     status: string;
-    stats: { played: number; won: number; streak: number };
     onNewGame: () => void;
     onGiveUp?: () => void;
     giveUpLabel?: string;
@@ -107,22 +106,16 @@ export function Navbar({ onOpenHelp }: NavbarProps) {
   } | null = isWordle
     ? {
         status: wordle.status,
-        stats: wordle.stats,
         onNewGame: () => wordle.startNewGame(),
       }
     : isGame2
       ? {
           status: chain.status,
-          stats: chain.stats,
           onNewGame: () => chain.startNewGame(),
-          onGiveUp: chain.giveUp,
-          giveUpLabel: t('nav.showSolution'),
-          giveUpTitle: t('nav.showSolutionTitle'),
         }
       : isGame3
         ? {
             status: countryWordle.status,
-            stats: countryWordle.stats,
             onNewGame: () => countryWordle.startNewGame(),
             onGiveUp: countryWordle.giveUp,
             giveUpLabel: t('nav.showAnswer'),
@@ -198,20 +191,6 @@ export function Navbar({ onOpenHelp }: NavbarProps) {
         <div className="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
           {activeGame && (
             <>
-              <div className="hidden lg:flex items-center gap-3 px-3.5 py-1.5 rounded-xl bg-[#fffdf9] border border-[#dfd5c2] text-xs font-medium text-[#6b6359]">
-                <span>
-                  {t('nav.score')}{' '}
-                  <strong className="text-[#22201d]">
-                    {activeGame.stats.won}/{activeGame.stats.played}
-                  </strong>
-                </span>
-                <span className="text-[#dfd5c2]">|</span>
-                <span>
-                  {t('nav.streak')}{' '}
-                  <strong className="text-[#2d7a4d]">{activeGame.stats.streak}</strong>
-                </span>
-              </div>
-
               <button
                 type="button"
                 onClick={onOpenHelp}
