@@ -17,6 +17,7 @@ export function ChainInput() {
   const [activeIndex, setActiveIndex] = useState(0);
   const containerRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
+  const skipNextFocusOpenRef = useRef(false);
 
   const currentFlag = steps.length > 0 ? steps[steps.length - 1].flag : start;
 
@@ -29,11 +30,9 @@ export function ChainInput() {
     return set;
   }, [start, target, steps]);
 
-  const hasQuery = query.trim().length > 0;
-
   const results = useMemo(
-    () => (hasQuery ? searchFlags(ALL_FLAGS, query, excluded, ALL_FLAGS.length, locale) : []),
-    [hasQuery, query, excluded, locale],
+    () => searchFlags(ALL_FLAGS, query, excluded, ALL_FLAGS.length, locale),
+    [query, excluded, locale],
   );
 
   useEffect(() => {
@@ -85,7 +84,10 @@ export function ChainInput() {
     } else {
       setOpen(false);
     }
-    inputRef.current?.focus();
+    if (document.activeElement !== inputRef.current) {
+      skipNextFocusOpenRef.current = true;
+      inputRef.current?.focus();
+    }
   };
 
   return (
@@ -104,7 +106,14 @@ export function ChainInput() {
             type="text"
             value={query}
             onFocus={() => {
-              if (query.trim().length > 0) setOpen(true);
+              if (skipNextFocusOpenRef.current) {
+                skipNextFocusOpenRef.current = false;
+                return;
+              }
+              setOpen(true);
+            }}
+            onClick={() => {
+              setOpen(true);
             }}
             onChange={(e) => {
               const val = e.target.value;
@@ -116,7 +125,7 @@ export function ChainInput() {
                 return;
               }
               setQuery(val);
-              setOpen(val.trim().length > 0);
+              setOpen(true);
               clearError();
             }}
             onKeyDown={(e) => {
@@ -132,7 +141,7 @@ export function ChainInput() {
                 );
               } else if (e.key === 'Enter') {
                 e.preventDefault();
-                if (results[activeIndex]) {
+                if (open && results[activeIndex]) {
                   choose(results[activeIndex].code);
                 }
               } else if (e.key === 'Escape') {
@@ -172,7 +181,7 @@ export function ChainInput() {
         </div>
       )}
 
-      {open && hasQuery && results.length > 0 && (
+      {open && results.length > 0 && (
         <ul className="absolute left-0 right-0 mt-1 bg-[#fffdf9] border border-[#cfc3ac] rounded-2xl shadow-xl overflow-hidden z-40 max-h-80 overflow-y-auto">
           {results.map((flag, idx) => {
             const active = idx === activeIndex;
@@ -193,6 +202,7 @@ export function ChainInput() {
                     <img
                       src={flag.image}
                       alt={localName}
+                      loading="lazy"
                       className="w-8 h-6 object-cover rounded-sm border border-[#dfd5c2] shadow-2xs bg-[#f6f1e7]"
                     />
                     <div>
@@ -219,7 +229,7 @@ export function ChainInput() {
         </ul>
       )}
 
-      {open && hasQuery && results.length === 0 && (
+      {open && results.length === 0 && (
         <div className="absolute left-0 right-0 mt-1 bg-[#fffdf9] border border-[#cfc3ac] rounded-2xl p-4 text-center text-sm text-[#6b6359] shadow-lg z-40">
           {t('chain.input.noResults')}
         </div>
