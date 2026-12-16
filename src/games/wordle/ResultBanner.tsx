@@ -1,11 +1,14 @@
-import { SlidersHorizontal, Trophy, XCircle } from 'lucide-react';
+import { RotateCcw, SlidersHorizontal, Trophy, XCircle } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { DailyCountdown } from '../../components/DailyCountdown';
+import { useGameModeStore } from '../../core/gameMode';
 import { useI18n } from '../../i18n';
 import { useWordleStore } from './store';
 
 export function ResultBanner() {
   const { t, getCountryName } = useI18n();
-  const { status, target, guesses } = useWordleStore();
+  const { status, target, guesses, startNewGame } = useWordleStore();
+  const mode = useGameModeStore((s) => s.mode);
 
   if (status === 'playing') return null;
 
@@ -39,15 +42,30 @@ export function ResultBanner() {
         </div>
       </div>
 
-      {import.meta.env.DEV && (
-        <Link
-          to={`/review?q=${target.code}`}
-          className="px-3.5 py-2.5 rounded-xl bg-[#fffdf9] hover:bg-[#ede5d5] border border-[#cfc3ac] text-xs font-bold text-[#4f4940] flex items-center justify-center gap-1.5 transition-colors shrink-0"
-        >
-          <SlidersHorizontal className="w-3.5 h-3.5" />
-          {t('wordle.result.editTags')}
-        </Link>
-      )}
+      <div className="flex flex-wrap items-center gap-2 shrink-0">
+        {mode === 'daily' ? (
+          <DailyCountdown />
+        ) : (
+          <button
+            type="button"
+            onClick={() => startNewGame()}
+            className="px-4 py-2.5 rounded-xl bg-[#22201d] hover:bg-[#383530] text-[#fffdf9] text-sm font-semibold flex items-center justify-center gap-2 shadow-xs transition-all cursor-pointer active:scale-[0.98]"
+          >
+            <RotateCcw className="w-4 h-4" />
+            {t('wordle.result.startNewGame')}
+          </button>
+        )}
+
+        {import.meta.env.DEV && (
+          <Link
+            to={`/review?q=${target.code}`}
+            className="px-3.5 py-2.5 rounded-xl bg-[#fffdf9] hover:bg-[#ede5d5] border border-[#cfc3ac] text-xs font-bold text-[#4f4940] flex items-center justify-center gap-1.5 transition-colors shrink-0"
+          >
+            <SlidersHorizontal className="w-3.5 h-3.5" />
+            {t('wordle.result.editTags')}
+          </Link>
+        )}
+      </div>
     </div>
   );
 }

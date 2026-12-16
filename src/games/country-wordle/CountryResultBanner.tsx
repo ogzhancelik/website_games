@@ -1,16 +1,19 @@
 import { RotateCcw, Trophy, XCircle } from 'lucide-react';
+import { DailyCountdown } from '../../components/DailyCountdown';
 import {
   formatArea,
   formatGdpPerCapita,
   formatPopulation,
   getCountryFlagUrl,
 } from '../../core/countries';
+import { useGameModeStore } from '../../core/gameMode';
 import { useI18n } from '../../i18n';
 import { useCountryWordleStore } from './store';
 
 export function CountryResultBanner() {
   const { locale, t, getCountryName, getContinentLabel, getSubregionLabel } = useI18n();
   const { status, target, guesses, startNewGame } = useCountryWordleStore();
+  const mode = useGameModeStore((s) => s.mode);
 
   if (status === 'playing') return null;
 
@@ -78,14 +81,18 @@ export function CountryResultBanner() {
         </div>
       </div>
 
-      <button
-        type="button"
-        onClick={() => startNewGame()}
-        className="px-5 py-2.5 rounded-xl bg-[#22201d] hover:bg-[#383530] text-[#fffdf9] text-sm font-bold flex items-center justify-center gap-2 shadow-xs transition-all cursor-pointer active:scale-[0.98] shrink-0"
-      >
-        <RotateCcw className="w-4 h-4" />
-        {t('countryWordle.result.startNewGame')}
-      </button>
+      {mode === 'daily' ? (
+        <DailyCountdown />
+      ) : (
+        <button
+          type="button"
+          onClick={() => startNewGame()}
+          className="px-5 py-2.5 rounded-xl bg-[#22201d] hover:bg-[#383530] text-[#fffdf9] text-sm font-bold flex items-center justify-center gap-2 shadow-xs transition-all cursor-pointer active:scale-[0.98] shrink-0"
+        >
+          <RotateCcw className="w-4 h-4" />
+          {t('countryWordle.result.startNewGame')}
+        </button>
+      )}
     </div>
   );
 }

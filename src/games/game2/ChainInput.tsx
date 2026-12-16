@@ -2,6 +2,7 @@ import { AlertCircle, Search, Undo2 } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { canLinkFlags } from '../../core/flagChain';
 import { ALL_FLAGS } from '../../core/flags';
+import { isSecretUnlockQuery, useGameModeStore } from '../../core/gameMode';
 import { searchFlags } from '../../core/search';
 import { getCountryName as getCountryNameForLocale, useI18n } from '../../i18n';
 import { useChainStore, type ChainError } from './store';
@@ -10,6 +11,7 @@ export function ChainInput() {
   const { locale, t, getCountryName, getContinentLabel } = useI18n();
   const { start, target, steps, status, error, submitStep, undoLastStep, clearError } =
     useChainStore();
+  const unlockEndless = useGameModeStore((s) => s.unlockEndless);
   const [query, setQuery] = useState('');
   const [open, setOpen] = useState(false);
   const [activeIndex, setActiveIndex] = useState(0);
@@ -106,6 +108,13 @@ export function ChainInput() {
             }}
             onChange={(e) => {
               const val = e.target.value;
+              if (isSecretUnlockQuery(val)) {
+                unlockEndless();
+                setQuery('');
+                setOpen(false);
+                clearError();
+                return;
+              }
               setQuery(val);
               setOpen(val.trim().length > 0);
               clearError();

@@ -29,6 +29,7 @@
     "streak": "Seri:",
     "rules": "Kurallar",
     "rulesAria": "Kurallar ve Kategoriler",
+    "reportBug": "Hata Bildir",
     "showAnswer": "Cevabı Gör",
     "showAnswerTitle": "Hedef bayrağı göster",
     "showSolution": "Çözümü Gör",
@@ -591,5 +592,37 @@
       "searchPlaceholder": "Listede ara...",
       "allContinents": "Tümü"
     }
+  },
+  "bugReport": {
+    "title": "Hata Bildir",
+    "subtitle": "Hatalı bir bayrak/ülke bilgisi veya teknik bir sorun mu fark ettiniz? Kısa bir açıklama yazıp bize iletebilirsiniz.",
+    "closeAria": "Kapat",
+    "categoryLabel": "Kategori",
+    "categories": {
+      "data": "Bayrak / Ülke Verisi",
+      "gameplay": "Oyun Mantığı",
+      "ui": "Görünüm / Mobil",
+      "other": "Diğer"
+    },
+    "descriptionLabel": "Açıklama",
+    "descriptionPlaceholder": "Ne olduğunu kısaca anlatın (örn. hangi ülke, hangi ekranda)...",
+    "emailLabel": "E-posta (isteğe bağlı)",
+    "emailPlaceholder": "Geri dönüş isterseniz e-posta adresiniz",
+    "includeDiagnostics": "Teknik bilgileri ekle (aktif oyun, dil, ekran boyutu ve tarayıcı bilgisi).",
+    "cancel": "Vazgeç",
+    "submit": "Gönder",
+    "submitting": "Gönderiliyor...",
+    "successTitle": "Bildiriminiz iletildi!",
+    "successDesc": "Katkınız için teşekkürler, en kısa sürede inceleyeceğiz.",
+    "validationMinLength": "Lütfen en az 5 karakterlik bir açıklama yazın.",
+    "errorGeneric": "Rapor gönderilirken bir sorun oluştu. Lütfen tekrar deneyin."
+  },
+  "mode": {
+    "label": "Oyun Modu",
+    "daily": "Günlük",
+    "endless": "Sonsuz",
+    "nextDailyIn": "Yeni oyun:",
+    "playEndless": "Sonsuz Mod",
+    "endlessUnlockedToast": "Sonsuz mod aktif edildi!"
   }
 }

@@ -1,5 +1,7 @@
 import { ArrowRight, RotateCcw, Trophy } from 'lucide-react';
+import { DailyCountdown } from '../../components/DailyCountdown';
 import { getSharedFeatures } from '../../core/flagChain';
+import { useGameModeStore } from '../../core/gameMode';
 import { useI18n } from '../../i18n';
 import { FeatureBadges } from './FeatureBadges';
 import { useChainStore } from './store';
@@ -7,6 +9,7 @@ import { useChainStore } from './store';
 export function ChainResultBanner() {
   const { t, getCountryName } = useI18n();
   const { start, target, steps, optimalPath, status, startNewGame } = useChainStore();
+  const mode = useGameModeStore((s) => s.mode);
 
   if (status === 'playing') return null;
 
@@ -49,14 +52,18 @@ export function ChainResultBanner() {
           </div>
         </div>
 
-        <button
-          type="button"
-          onClick={() => startNewGame()}
-          className="px-4 py-2.5 rounded-xl bg-[#22201d] hover:bg-[#383530] text-[#fffdf9] text-sm font-semibold flex items-center justify-center gap-2 shrink-0 cursor-pointer transition-colors"
-        >
-          <RotateCcw className="w-4 h-4" />
-          {t('nav.newGame')}
-        </button>
+        {mode === 'daily' ? (
+          <DailyCountdown />
+        ) : (
+          <button
+            type="button"
+            onClick={() => startNewGame()}
+            className="px-4 py-2.5 rounded-xl bg-[#22201d] hover:bg-[#383530] text-[#fffdf9] text-sm font-semibold flex items-center justify-center gap-2 shrink-0 cursor-pointer transition-colors"
+          >
+            <RotateCcw className="w-4 h-4" />
+            {t('nav.newGame')}
+          </button>
+        )}
       </div>
 
       {/* Show an example optimal path when the user gave up or took more than optimal steps */}

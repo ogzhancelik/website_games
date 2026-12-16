@@ -29,6 +29,7 @@
     "streak": "Streak:",
     "rules": "Rules",
     "rulesAria": "Rules and Categories",
+    "reportBug": "Report a Bug",
     "showAnswer": "Show Answer",
     "showAnswerTitle": "Reveal the target flag",
     "showSolution": "Show Solution",
@@ -591,5 +592,37 @@
       "searchPlaceholder": "Search list...",
       "allContinents": "All"
     }
+  },
+  "bugReport": {
+    "title": "Report a Bug",
+    "subtitle": "Spotted incorrect flag/country data or a technical issue? Let us know with a short description.",
+    "closeAria": "Close",
+    "categoryLabel": "Category",
+    "categories": {
+      "data": "Flag / Country Data",
+      "gameplay": "Gameplay Logic",
+      "ui": "Visual / Mobile",
+      "other": "Other"
+    },
+    "descriptionLabel": "Description",
+    "descriptionPlaceholder": "Briefly describe what happened (e.g. which country or screen)...",
+    "emailLabel": "Email (optional)",
+    "emailPlaceholder": "Your email if you'd like a reply",
+    "includeDiagnostics": "Include technical info (active game, language, screen size, and browser).",
+    "cancel": "Cancel",
+    "submit": "Send Report",
+    "submitting": "Sending...",
+    "successTitle": "Report sent!",
+    "successDesc": "Thanks for helping improve Flagsle — we'll look into it soon.",
+    "validationMinLength": "Please enter at least 5 characters.",
+    "errorGeneric": "Something went wrong while sending your report. Please try again."
+  },
+  "mode": {
+    "label": "Game Mode",
+    "daily": "Daily",
+    "endless": "Endless",
+    "nextDailyIn": "Next puzzle:",
+    "playEndless": "Endless Mode",
+    "endlessUnlockedToast": "Endless mode unlocked!"
   }
 }

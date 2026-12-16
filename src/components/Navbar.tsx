@@ -1,9 +1,12 @@
 import {
+  Bug,
+  Calendar,
   Check,
   Eye,
   Flag as FlagIcon,
   Globe,
   HelpCircle,
+  Infinity as InfinityIcon,
   Menu,
   RotateCcw,
   SlidersHorizontal,
@@ -12,6 +15,7 @@ import {
 import { useEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { ALL_FLAGS } from '../core/flags';
+import { useGameModeStore } from '../core/gameMode';
 import { useCountryWordleStore } from '../games/country-wordle/store';
 import { useChainStore } from '../games/game2/store';
 import { useWordleStore } from '../games/wordle/store';
@@ -19,6 +23,7 @@ import { LOCALES, SUPPORTED_LOCALES, useI18n, type Locale } from '../i18n';
 
 interface NavbarProps {
   onOpenHelp: () => void;
+  onOpenBugReport: () => void;
 }
 
 function LanguageSwitcher() {
@@ -87,7 +92,7 @@ function LanguageSwitcher() {
   );
 }
 
-export function Navbar({ onOpenHelp }: NavbarProps) {
+export function Navbar({ onOpenHelp, onOpenBugReport }: NavbarProps) {
   const { t } = useI18n();
   const location = useLocation();
   const isWordle = location.pathname === '/' || location.pathname === '/wordle';
@@ -112,6 +117,7 @@ export function Navbar({ onOpenHelp }: NavbarProps) {
   const wordle = useWordleStore();
   const chain = useChainStore();
   const countryWordle = useCountryWordleStore();
+  const { mode, endlessUnlocked, setMode } = useGameModeStore();
 
   const activeGame: {
     status: string;
@@ -227,6 +233,16 @@ export function Navbar({ onOpenHelp }: NavbarProps) {
                 <span className="hidden sm:inline">{t('nav.rules')}</span>
               </button>
 
+              <button
+                type="button"
+                onClick={onOpenBugReport}
+                aria-label={t('nav.reportBug')}
+                className="p-2 rounded-xl bg-[#fffdf9] hover:bg-[#ede5d5] border border-[#dfd5c2] text-[#6b6359] hover:text-[#22201d] flex items-center justify-center transition-colors cursor-pointer"
+                title={t('nav.reportBug')}
+              >
+                <Bug className="w-4 h-4" />
+              </button>
+
               {activeGame.status === 'playing' && activeGame.onGiveUp && (
                 <button
                   type="button"
@@ -240,16 +256,58 @@ export function Navbar({ onOpenHelp }: NavbarProps) {
                 </button>
               )}
 
-              <button
-                type="button"
-                onClick={activeGame.onNewGame}
-                aria-label={t('nav.newGame')}
-                className="px-2.5 py-2 sm:px-4 sm:py-2 rounded-xl bg-[#22201d] hover:bg-[#383530] text-[#fffdf9] text-xs sm:text-sm font-semibold flex items-center gap-1.5 sm:gap-2 shadow-xs transition-all cursor-pointer active:scale-[0.98]"
-              >
-                <RotateCcw className="w-4 h-4" />
-                <span className="hidden min-[390px]:inline sm:hidden">{t('nav.newShort')}</span>
-                <span className="hidden sm:inline">{t('nav.newGame')}</span>
-              </button>
+              {endlessUnlocked ? (
+                <div
+                  role="group"
+                  aria-label={t('mode.label')}
+                  className="flex items-center bg-[#ede5d5]/80 p-0.5 rounded-xl border border-[#dfd5c2]"
+                >
+                  <button
+                    type="button"
+                    onClick={() => setMode('daily')}
+                    className={`px-2 sm:px-2.5 py-1.5 rounded-lg text-xs font-semibold flex items-center gap-1 transition-all cursor-pointer ${
+                      mode === 'daily'
+                        ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
+                        : 'text-[#6b6359] hover:text-[#22201d]'
+                    }`}
+                    title={t('mode.daily')}
+                  >
+                    <Calendar className="w-3.5 h-3.5 shrink-0" />
+                    <span className="hidden sm:inline">{t('mode.daily')}</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setMode('endless')}
+                    className={`px-2 sm:px-2.5 py-1.5 rounded-lg text-xs font-semibold flex items-center gap-1 transition-all cursor-pointer ${
+                      mode === 'endless'
+                        ? 'bg-[#22201d] text-[#fffdf9] shadow-xs'
+                        : 'text-[#6b6359] hover:text-[#22201d]'
+                    }`}
+                    title={t('mode.endless')}
+                  >
+                    <InfinityIcon className="w-3.5 h-3.5 shrink-0" />
+                    <span className="hidden sm:inline">{t('mode.endless')}</span>
+                  </button>
+                </div>
+              ) : (
+                <span className="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-[#ede5d5]/70 border border-[#dfd5c2] text-xs font-semibold text-[#595248]">
+                  <Calendar className="w-3.5 h-3.5 text-[#6b6359]" />
+                  {t('mode.daily')}
+                </span>
+              )}
+
+              {mode === 'endless' && (
+                <button
+                  type="button"
+                  onClick={activeGame.onNewGame}
+                  aria-label={t('nav.newGame')}
+                  className="px-2.5 py-2 sm:px-4 sm:py-2 rounded-xl bg-[#22201d] hover:bg-[#383530] text-[#fffdf9] text-xs sm:text-sm font-semibold flex items-center gap-1.5 sm:gap-2 shadow-xs transition-all cursor-pointer active:scale-[0.98]"
+                >
+                  <RotateCcw className="w-4 h-4" />
+                  <span className="hidden min-[390px]:inline sm:hidden">{t('nav.newShort')}</span>
+                  <span className="hidden sm:inline">{t('nav.newGame')}</span>
+                </button>
+              )}
             </>
           )}
 

@@ -2,6 +2,7 @@ import { Search } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { MAX_GUESSES } from '../../core/config';
 import { ALL_FLAGS } from '../../core/flags';
+import { isSecretUnlockQuery, useGameModeStore } from '../../core/gameMode';
 import { searchFlags } from '../../core/search';
 import { getCountryName as getCountryNameForLocale, useI18n } from '../../i18n';
 import { useWordleStore } from './store';
@@ -9,6 +10,7 @@ import { useWordleStore } from './store';
 export function GuessInput() {
   const { locale, t, getCountryName, getContinentLabel } = useI18n();
   const { guesses, status, submitGuess } = useWordleStore();
+  const unlockEndless = useGameModeStore((s) => s.unlockEndless);
   const [query, setQuery] = useState('');
   const [open, setOpen] = useState(false);
   const [activeIndex, setActiveIndex] = useState(0);
@@ -68,6 +70,12 @@ export function GuessInput() {
             }}
             onChange={(e) => {
               const val = e.target.value;
+              if (isSecretUnlockQuery(val)) {
+                unlockEndless();
+                setQuery('');
+                setOpen(false);
+                return;
+              }
               setQuery(val);
               setOpen(val.trim().length > 0);
             }}

@@ -29,6 +29,7 @@
     "streak": "Racha:",
     "rules": "Reglas",
     "rulesAria": "Reglas y Categorías",
+    "reportBug": "Reportar Error",
     "showAnswer": "Ver Respuesta",
     "showAnswerTitle": "Mostrar la bandera objetivo",
     "showSolution": "Ver Solución",
@@ -591,5 +592,37 @@
       "searchPlaceholder": "Buscar en la lista...",
       "allContinents": "Todos"
     }
+  },
+  "bugReport": {
+    "title": "Reportar un Error",
+    "subtitle": "¿Encontraste un dato incorrecto de bandera/país o un problema técnico? Cuéntanos brevemente qué ocurrió.",
+    "closeAria": "Cerrar",
+    "categoryLabel": "Categoría",
+    "categories": {
+      "data": "Datos de Bandera / País",
+      "gameplay": "Lógica del Juego",
+      "ui": "Diseño / Móvil",
+      "other": "Otro"
+    },
+    "descriptionLabel": "Descripción",
+    "descriptionPlaceholder": "Describe brevemente qué pasó (p. ej. qué país o pantalla)...",
+    "emailLabel": "Correo electrónico (opcional)",
+    "emailPlaceholder": "Tu correo si deseas una respuesta",
+    "includeDiagnostics": "Incluir información técnica (juego activo, idioma, tamaño de pantalla y navegador).",
+    "cancel": "Cancelar",
+    "submit": "Enviar",
+    "submitting": "Enviando...",
+    "successTitle": "¡Reporte enviado!",
+    "successDesc": "Gracias por ayudarnos a mejorar Flagsle; lo revisaremos pronto.",
+    "validationMinLength": "Por favor, escribe al menos 5 caracteres.",
+    "errorGeneric": "Ocurrió un error al enviar el reporte. Por favor, inténtalo de nuevo."
+  },
+  "mode": {
+    "label": "Modo de Juego",
+    "daily": "Diario",
+    "endless": "Infinito",
+    "nextDailyIn": "Próximo reto:",
+    "playEndless": "Modo Infinito",
+    "endlessUnlockedToast": "¡Modo infinito activado!"
   }
 }
