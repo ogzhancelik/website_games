@@ -7,7 +7,7 @@ const SUBREGION_TR: Record<string, string> = {
   'Northern Europe': 'Kuzey Avrupa',
   'Western Europe': 'Batı Avrupa',
   'Southern Europe': 'Güney Avrupa',
-  'Southeast Europe': 'Güneydoğu Avrupa',
+  'Southeast Europe': 'Doğu Avrupa',
   'Eastern Europe': 'Doğu Avrupa',
   'Central Europe': 'Orta Avrupa',
   'Western Asia': 'Batı Asya ve Orta Doğu',

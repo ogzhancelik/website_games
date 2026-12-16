@@ -71,7 +71,7 @@
       "Republic of Albania"
     ],
     "continent": "europe",
-    "subregion": "Güneydoğu Avrupa",
+    "subregion": "Doğu Avrupa",
     "population": 2349580,
     "area": 28748,
     "gdpPerCapita": 12998
@@ -183,7 +183,7 @@
       "Bosna"
     ],
     "continent": "europe",
-    "subregion": "Güneydoğu Avrupa",
+    "subregion": "Doğu Avrupa",
     "population": 3140095,
     "area": 51209,
     "gdpPerCapita": 10382
@@ -257,7 +257,7 @@
       "Republic of Bulgaria"
     ],
     "continent": "europe",
-    "subregion": "Güneydoğu Avrupa",
+    "subregion": "Doğu Avrupa",
     "population": 6433302,
     "area": 110879,
     "gdpPerCapita": 20328
@@ -1145,7 +1145,7 @@
       "Republic of Croatia"
     ],
     "continent": "europe",
-    "subregion": "Güneydoğu Avrupa",
+    "subregion": "Doğu Avrupa",
     "population": 3876200,
     "area": 56594,
     "gdpPerCapita": 27104
@@ -1738,7 +1738,7 @@
     },
     "aliases": [],
     "continent": "europe",
-    "subregion": "Güneydoğu Avrupa",
+    "subregion": "Doğu Avrupa",
     "population": 623129,
     "area": 13812,
     "gdpPerCapita": 14817
@@ -1787,7 +1787,7 @@
       "Makedonya"
     ],
     "continent": "europe",
-    "subregion": "Güneydoğu Avrupa",
+    "subregion": "Doğu Avrupa",
     "population": 1820909,
     "area": 25713,
     "gdpPerCapita": 10490
@@ -2306,7 +2306,7 @@
     },
     "aliases": [],
     "continent": "europe",
-    "subregion": "Güneydoğu Avrupa",
+    "subregion": "Doğu Avrupa",
     "population": 19020271,
     "area": 238391,
     "gdpPerCapita": 22538
@@ -2322,7 +2322,7 @@
       "Republic of Serbia"
     ],
     "continent": "europe",
-    "subregion": "Güneydoğu Avrupa",
+    "subregion": "Doğu Avrupa",
     "population": 6549143,
     "area": 88361,
     "gdpPerCapita": 15262
