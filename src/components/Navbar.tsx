@@ -10,6 +10,7 @@ import {
 import { useEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { ALL_FLAGS } from '../core/flags';
+import { useCountryWordleStore } from '../games/country-wordle/store';
 import { useChainStore } from '../games/game2/store';
 import { useWordleStore } from '../games/wordle/store';
 import { LOCALES, SUPPORTED_LOCALES, useI18n, type Locale } from '../i18n';
@@ -89,10 +90,12 @@ export function Navbar({ onOpenHelp }: NavbarProps) {
   const location = useLocation();
   const isWordle = location.pathname === '/' || location.pathname === '/wordle';
   const isGame2 = location.pathname === '/oyun2';
+  const isGame3 = location.pathname === '/oyun3';
   const isReview = location.pathname === '/review';
 
   const wordle = useWordleStore();
   const chain = useChainStore();
+  const countryWordle = useCountryWordleStore();
 
   const activeGame: {
     status: string;
@@ -116,7 +119,16 @@ export function Navbar({ onOpenHelp }: NavbarProps) {
           giveUpLabel: t('nav.showSolution'),
           giveUpTitle: t('nav.showSolutionTitle'),
         }
-      : null;
+      : isGame3
+        ? {
+            status: countryWordle.status,
+            stats: countryWordle.stats,
+            onNewGame: () => countryWordle.startNewGame(),
+            onGiveUp: countryWordle.giveUp,
+            giveUpLabel: t('nav.showAnswer'),
+            giveUpTitle: t('nav.showCountryAnswerTitle'),
+          }
+        : null;
 
   return (
     <header className="border-b border-[#dfd5c2] bg-[#fbf7ef]/90 backdrop-blur-sm sticky top-0 z-30">
@@ -156,6 +168,16 @@ export function Navbar({ onOpenHelp }: NavbarProps) {
               }`}
             >
               {t('nav.game2')}
+            </Link>
+            <Link
+              to="/oyun3"
+              className={`px-3.5 py-1.5 rounded-lg text-sm font-semibold transition-all ${
+                isGame3
+                  ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
+                  : 'text-[#6b6359] hover:text-[#22201d]'
+              }`}
+            >
+              {t('nav.game3')}
             </Link>
             {import.meta.env.DEV && (
               <Link
@@ -229,6 +251,42 @@ export function Navbar({ onOpenHelp }: NavbarProps) {
 
           <LanguageSwitcher />
         </div>
+      </div>
+
+      {/* Mobile Game Switcher */}
+      <div className="md:hidden border-t border-[#e8dfd0] px-3 py-1.5 bg-[#f6f1e7]/80">
+        <nav className="grid grid-cols-3 gap-1 bg-[#ede5d5]/80 p-1 rounded-xl border border-[#dfd5c2]">
+          <Link
+            to="/"
+            className={`py-1.5 rounded-lg text-xs font-bold text-center transition-all ${
+              isWordle
+                ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
+                : 'text-[#6b6359] hover:text-[#22201d]'
+            }`}
+          >
+            1. {t('nav.game1Short')}
+          </Link>
+          <Link
+            to="/oyun2"
+            className={`py-1.5 rounded-lg text-xs font-bold text-center transition-all ${
+              isGame2
+                ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
+                : 'text-[#6b6359] hover:text-[#22201d]'
+            }`}
+          >
+            2. {t('nav.game2Short')}
+          </Link>
+          <Link
+            to="/oyun3"
+            className={`py-1.5 rounded-lg text-xs font-bold text-center transition-all ${
+              isGame3
+                ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
+                : 'text-[#6b6359] hover:text-[#22201d]'
+            }`}
+          >
+            3. {t('nav.game3Short')}
+          </Link>
+        </nav>
       </div>
     </header>
   );

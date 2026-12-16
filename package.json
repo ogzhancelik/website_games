@@ -12,6 +12,7 @@
     "data:init": "tsx scripts/build-country-list.ts && tsx scripts/copy-flags.ts",
     "data:colors": "tsx scripts/extract-colors.ts",
     "data:curate": "tsx scripts/curate-flags.ts",
+    "data:countries": "tsx scripts/build-country-stats.ts",
     "validate": "tsx scripts/validate.ts"
   },
   "dependencies": {

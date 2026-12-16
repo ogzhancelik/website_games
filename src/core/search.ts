@@ -24,17 +24,22 @@ export function normalizeQuery(input: string): string {
     .trim();
 }
 
-export function searchFlags(
-  flags: Flag[],
+export interface SearchableCountry {
+  code: string;
+  aliases: string[];
+}
+
+export function searchCountries<T extends SearchableCountry>(
+  items: T[],
   query: string,
   excludedCodes: Set<string>,
   limit = 10,
   locale: Locale = 'tr',
-): Flag[] {
+): T[] {
   const q = normalizeQuery(query);
-  const available = flags.filter((f) => !excludedCodes.has(f.code));
+  const available = items.filter((item) => !excludedCodes.has(item.code));
 
-  const sortByLocale = (a: Flag, b: Flag) =>
+  const sortByLocale = (a: T, b: T) =>
     getCountryName(a.code, locale).localeCompare(getCountryName(b.code, locale), locale);
 
   if (!q) {
@@ -42,12 +47,12 @@ export function searchFlags(
   }
 
   const otherLocales = SUPPORTED_LOCALES.filter((l) => l !== locale);
-  const scored: Array<{ flag: Flag; score: number }> = [];
+  const scored: Array<{ item: T; score: number }> = [];
 
-  for (const flag of available) {
-    const primaryNorm = normalizeQuery(getCountryName(flag.code, locale));
-    const otherNorms = otherLocales.map((l) => normalizeQuery(getCountryName(flag.code, l)));
-    const aliasNorms = flag.aliases.map(normalizeQuery);
+  for (const item of available) {
+    const primaryNorm = normalizeQuery(getCountryName(item.code, locale));
+    const otherNorms = otherLocales.map((l) => normalizeQuery(getCountryName(item.code, l)));
+    const aliasNorms = item.aliases.map(normalizeQuery);
 
     let best = 0;
 
@@ -74,12 +79,22 @@ export function searchFlags(
     }
 
     if (best > 0) {
-      scored.push({ flag, score: best });
+      scored.push({ item, score: best });
     }
   }
 
   return scored
-    .sort((a, b) => b.score - a.score || sortByLocale(a.flag, b.flag))
+    .sort((a, b) => b.score - a.score || sortByLocale(a.item, b.item))
     .slice(0, limit)
-    .map((item) => item.flag);
+    .map((entry) => entry.item);
+}
+
+export function searchFlags(
+  flags: Flag[],
+  query: string,
+  excludedCodes: Set<string>,
+  limit = 10,
+  locale: Locale = 'tr',
+): Flag[] {
+  return searchCountries(flags, query, excludedCodes, limit, locale);
 }

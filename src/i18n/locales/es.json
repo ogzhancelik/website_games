@@ -19,6 +19,11 @@
   "nav": {
     "game1": "Juego 1: Wordle de Banderas",
     "game2": "Juego 2: Cadena de Banderas",
+    "game3": "Juego 3: Wordle de Países",
+    "game1Short": "Banderas",
+    "game2Short": "Cadena",
+    "game3Short": "Países",
+    "showCountryAnswerTitle": "Mostrar el país objetivo",
     "review": "Revisar Datos ({{count}})",
     "score": "Puntos:",
     "streak": "Racha:",
@@ -508,5 +513,80 @@
     "za": "Sudáfrica",
     "zm": "Zambia",
     "zw": "Zimbabue"
+  },
+  "countryWordle": {
+    "categories": {
+      "region": {
+        "label": "Continente / Región",
+        "description": "Verde si es la misma subregión, amarillo si solo es el mismo continente, rojo si es otro continente."
+      },
+      "gdpPerCapita": {
+        "label": "PIB per cápita",
+        "description": "Verde dentro de ±15% del objetivo, amarillo dentro de ±35% (+flecha), gris si está más lejos (+flecha)."
+      },
+      "population": {
+        "label": "Población",
+        "description": "Verde dentro de ±15% del objetivo, amarillo dentro de ±35% (+flecha), gris si está más lejos (+flecha)."
+      },
+      "area": {
+        "label": "Superficie",
+        "description": "Verde dentro de ±15% del objetivo, amarillo dentro de ±35% (+flecha), gris si está más lejos (+flecha)."
+      }
+    },
+    "comparison": {
+      "withinRange": "Dentro de ±15%",
+      "closeHigher": "Cerca · Mayor",
+      "closeLower": "Cerca · Menor"
+    },
+    "input": {
+      "placeholder": "Escribe un país (ej. España, Japón, Noruega)...",
+      "guessCounter": "Intento {{current}} / {{max}}",
+      "noResults": "No se encontró ningún país."
+    },
+    "board": {
+      "countryHeader": "País",
+      "guessNumber": "Intento #{{index}}",
+      "guessSlot": "Intento {{index}}",
+      "mobileEmptyTitle": "Haz tu primer intento de país",
+      "mobileEmptySubtitle": "Descubre el país secreto en {{max}} intentos usando pistas de región, PIB per cápita, población y superficie.",
+      "remainingLabel": "Intentos restantes"
+    },
+    "result": {
+      "wonTitle": "¡Acertado en {{count}} intentos! — {{country}}",
+      "lostTitle": "Respuesta: {{country}}",
+      "regionLabel": "Región:",
+      "gdpLabel": "PIB per cápita:",
+      "populationLabel": "Población:",
+      "areaLabel": "Superficie:",
+      "startNewGame": "Nuevo Juego"
+    },
+    "help": {
+      "title": "Wordle de Países — Cómo jugar",
+      "closeAria": "Cerrar",
+      "introPrefix": "Adivina el país secreto en ",
+      "introStrong": "{{max}} intentos",
+      "introSuffix": ". Totalmente independiente de las banderas: cada intento se compara en 4 atributos geográficos y económicos:",
+      "greenTitle": "Verde",
+      "greenDesc": "Misma subregión, o dentro de ±15% del valor objetivo (igual / muy cercano).",
+      "yellowTitle": "Amarillo",
+      "yellowDesc": "Mismo continente (otra subregión), o dentro de ±35% del objetivo (cerca + flecha).",
+      "redTitle": "Rojo",
+      "redDesc": "Continente diferente.",
+      "grayTitle": "Gris",
+      "grayDesc": "Más de 35% de diferencia. La flecha indica la dirección del objetivo.",
+      "ruleRegionTitle": "Continente / Región:",
+      "ruleRegionDesc": "Verde si coincide la subregión, amarillo si solo coincide el continente, rojo si es otro continente.",
+      "ruleNumericTitle": "Cercanía numérica (±15% / ±35%):",
+      "ruleNumericDesc": "En PIB per cápita, población y superficie: verde dentro del 15% del objetivo, amarillo dentro del 35%.",
+      "ruleArrowsTitle": "Flechas de dirección (↑ / ↓):",
+      "ruleArrowsDesc": "↑ indica que el país objetivo tiene un valor mayor; ↓ indica que es menor."
+    },
+    "drawer": {
+      "title": "Lista de Países ({{count}})",
+      "hideHint": "Haz clic para ocultar",
+      "browseHint": "Abrir para ver todos los países",
+      "searchPlaceholder": "Buscar en la lista...",
+      "allContinents": "Todos"
+    }
   }
 }

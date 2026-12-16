@@ -1,0 +1,3078 @@
+[
+  {
+    "code": "ad",
+    "names": {
+      "tr": "Andorra",
+      "en": "Andorra"
+    },
+    "aliases": [
+      "Andorra Prensliği",
+      "Principality of Andorra"
+    ],
+    "continent": "europe",
+    "subregion": "Güney Avrupa",
+    "population": 82904,
+    "area": 468,
+    "gdpPerCapita": 54292
+  },
+  {
+    "code": "ae",
+    "names": {
+      "tr": "Birleşik Arap Emirlikleri",
+      "en": "United Arab Emirates"
+    },
+    "aliases": [
+      "BAE",
+      "Dubai"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "population": 11513149,
+    "area": 83600,
+    "gdpPerCapita": 50274
+  },
+  {
+    "code": "af",
+    "names": {
+      "tr": "Afganistan",
+      "en": "Afghanistan"
+    },
+    "aliases": [
+      "Afganistan İslam Cumhuriyeti",
+      "Islamic Republic of Afghanistan"
+    ],
+    "continent": "asia",
+    "subregion": "Güney Asya",
+    "population": 43844111,
+    "area": 652230,
+    "gdpPerCapita": 417
+  },
+  {
+    "code": "ag",
+    "names": {
+      "tr": "Antigua ve Barbuda",
+      "en": "Antigua and Barbuda"
+    },
+    "aliases": [],
+    "continent": "north_america",
+    "subregion": "Karayipler",
+    "population": 94209,
+    "area": 442,
+    "gdpPerCapita": 24819
+  },
+  {
+    "code": "al",
+    "names": {
+      "tr": "Arnavutluk",
+      "en": "Albania"
+    },
+    "aliases": [
+      "Arnavutluk Cumhuriyeti",
+      "Republic of Albania"
+    ],
+    "continent": "europe",
+    "subregion": "Güneydoğu Avrupa",
+    "population": 2349580,
+    "area": 28748,
+    "gdpPerCapita": 12998
+  },
+  {
+    "code": "am",
+    "names": {
+      "tr": "Ermenistan",
+      "en": "Armenia"
+    },
+    "aliases": [
+      "Ermenistan Cumhuriyeti",
+      "Republic of Armenia"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "population": 3086700,
+    "area": 29743,
+    "gdpPerCapita": 9474
+  },
+  {
+    "code": "ao",
+    "names": {
+      "tr": "Angola",
+      "en": "Angola"
+    },
+    "aliases": [
+      "Angola Cumhuriyeti",
+      "Republic of Angola"
+    ],
+    "continent": "africa",
+    "subregion": "Orta Afrika",
+    "population": 39040039,
+    "area": 1246700,
+    "gdpPerCapita": 3129
+  },
+  {
+    "code": "ar",
+    "names": {
+      "tr": "Arjantin",
+      "en": "Argentina"
+    },
+    "aliases": [
+      "Arjantin Cumhuriyeti",
+      "Argentine Republic"
+    ],
+    "continent": "south_america",
+    "subregion": "Güney Amerika",
+    "population": 45851378,
+    "area": 2780400,
+    "gdpPerCapita": 14898
+  },
+  {
+    "code": "at",
+    "names": {
+      "tr": "Avusturya",
+      "en": "Austria"
+    },
+    "aliases": [
+      "Avusturya Cumhuriyeti",
+      "Republic of Austria"
+    ],
+    "continent": "europe",
+    "subregion": "Orta Avrupa",
+    "population": 9208163,
+    "area": 83871,
+    "gdpPerCapita": 62930
+  },
+  {
+    "code": "au",
+    "names": {
+      "tr": "Avustralya",
+      "en": "Australia"
+    },
+    "aliases": [
+      "Avustralya Federal Devleti",
+      "Commonwealth of Australia"
+    ],
+    "continent": "oceania",
+    "subregion": "Avustralya ve Yeni Zelanda",
+    "population": 27614411,
+    "area": 7692024,
+    "gdpPerCapita": 65130
+  },
+  {
+    "code": "az",
+    "names": {
+      "tr": "Azerbaycan",
+      "en": "Azerbaijan"
+    },
+    "aliases": [
+      "Azerbaycan Cumhuriyeti",
+      "Republic of Azerbaijan"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "population": 10246996,
+    "area": 86600,
+    "gdpPerCapita": 7411
+  },
+  {
+    "code": "ba",
+    "names": {
+      "tr": "Bosna-Hersek",
+      "en": "Bosnia and Herzegovina"
+    },
+    "aliases": [
+      "Bosna ve Hersek",
+      "Bosna"
+    ],
+    "continent": "europe",
+    "subregion": "Güneydoğu Avrupa",
+    "population": 3140095,
+    "area": 51209,
+    "gdpPerCapita": 10382
+  },
+  {
+    "code": "bb",
+    "names": {
+      "tr": "Barbados",
+      "en": "Barbados"
+    },
+    "aliases": [],
+    "continent": "north_america",
+    "subregion": "Karayipler",
+    "population": 282623,
+    "area": 430,
+    "gdpPerCapita": 28365
+  },
+  {
+    "code": "bd",
+    "names": {
+      "tr": "Bangladeş",
+      "en": "Bangladesh"
+    },
+    "aliases": [
+      "Bangladeş Halk Cumhuriyeti",
+      "People's Republic of Bangladesh"
+    ],
+    "continent": "asia",
+    "subregion": "Güney Asya",
+    "population": 175686899,
+    "area": 147570,
+    "gdpPerCapita": 2597
+  },
+  {
+    "code": "be",
+    "names": {
+      "tr": "Belçika",
+      "en": "Belgium"
+    },
+    "aliases": [
+      "Belçika Krallığı",
+      "Kingdom of Belgium"
+    ],
+    "continent": "europe",
+    "subregion": "Batı Avrupa",
+    "population": 11941781,
+    "area": 30528,
+    "gdpPerCapita": 60750
+  },
+  {
+    "code": "bf",
+    "names": {
+      "tr": "Burkina Faso",
+      "en": "Burkina Faso"
+    },
+    "aliases": [],
+    "continent": "africa",
+    "subregion": "Batı Afrika",
+    "population": 24074580,
+    "area": 272967,
+    "gdpPerCapita": 1148
+  },
+  {
+    "code": "bg",
+    "names": {
+      "tr": "Bulgaristan",
+      "en": "Bulgaria"
+    },
+    "aliases": [
+      "Bulgaristan Cumhuriyeti",
+      "Republic of Bulgaria"
+    ],
+    "continent": "europe",
+    "subregion": "Güneydoğu Avrupa",
+    "population": 6433302,
+    "area": 110879,
+    "gdpPerCapita": 20328
+  },
+  {
+    "code": "bh",
+    "names": {
+      "tr": "Bahreyn",
+      "en": "Bahrain"
+    },
+    "aliases": [
+      "Bahreyn Krallığı",
+      "Kingdom of Bahrain"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "population": 1600366,
+    "area": 786,
+    "gdpPerCapita": 30597
+  },
+  {
+    "code": "bi",
+    "names": {
+      "tr": "Burundi",
+      "en": "Burundi"
+    },
+    "aliases": [
+      "Burundi Cumhuriyeti",
+      "Republic of Burundi"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "population": 14390003,
+    "area": 27834,
+    "gdpPerCapita": 234
+  },
+  {
+    "code": "bj",
+    "names": {
+      "tr": "Benin",
+      "en": "Benin"
+    },
+    "aliases": [
+      "Benin Cumhuriyeti",
+      "Republic of Benin"
+    ],
+    "continent": "africa",
+    "subregion": "Batı Afrika",
+    "population": 14814460,
+    "area": 112622,
+    "gdpPerCapita": 1658
+  },
+  {
+    "code": "bn",
+    "names": {
+      "tr": "Brunei",
+      "en": "Brunei"
+    },
+    "aliases": [
+      "Brunei Barış ülkesi Devleti (Darü's-Selam)",
+      "Nation of Brunei, Abode of Peace"
+    ],
+    "continent": "asia",
+    "subregion": "Güneydoğu Asya",
+    "population": 466330,
+    "area": 5765,
+    "gdpPerCapita": 32235
+  },
+  {
+    "code": "bo",
+    "names": {
+      "tr": "Bolivya",
+      "en": "Bolivia"
+    },
+    "aliases": [
+      "Bolivya çokuluslu Devleti",
+      "Plurinational State of Bolivia"
+    ],
+    "continent": "south_america",
+    "subregion": "Güney Amerika",
+    "population": 12581843,
+    "area": 1098581,
+    "gdpPerCapita": 5148
+  },
+  {
+    "code": "br",
+    "names": {
+      "tr": "Brezilya",
+      "en": "Brazil"
+    },
+    "aliases": [
+      "Brezilya Federal Cumhuriyeti",
+      "Federative Republic of Brazil"
+    ],
+    "continent": "south_america",
+    "subregion": "Güney Amerika",
+    "population": 212812405,
+    "area": 8515767,
+    "gdpPerCapita": 10713
+  },
+  {
+    "code": "bs",
+    "names": {
+      "tr": "Bahamalar",
+      "en": "Bahamas"
+    },
+    "aliases": [
+      "Bahama Milletler Topluluğu",
+      "Commonwealth of the Bahamas"
+    ],
+    "continent": "north_america",
+    "subregion": "Karayipler",
+    "population": 403033,
+    "area": 13943,
+    "gdpPerCapita": 39455
+  },
+  {
+    "code": "bt",
+    "names": {
+      "tr": "Butan",
+      "en": "Bhutan"
+    },
+    "aliases": [
+      "Butan Krallığı",
+      "Kingdom of Bhutan"
+    ],
+    "continent": "asia",
+    "subregion": "Güney Asya",
+    "population": 796682,
+    "area": 38394,
+    "gdpPerCapita": 4493
+  },
+  {
+    "code": "bw",
+    "names": {
+      "tr": "Botsvana",
+      "en": "Botswana"
+    },
+    "aliases": [
+      "Botsvana Cumhuriyeti",
+      "Republic of Botswana"
+    ],
+    "continent": "africa",
+    "subregion": "Güney Afrika",
+    "population": 2562122,
+    "area": 582000,
+    "gdpPerCapita": 7778
+  },
+  {
+    "code": "by",
+    "names": {
+      "tr": "Belarus",
+      "en": "Belarus"
+    },
+    "aliases": [
+      "Belarus Cumhuriyeti",
+      "Republic of Belarus",
+      "Beyaz Rusya"
+    ],
+    "continent": "europe",
+    "subregion": "Doğu Avrupa",
+    "population": 9085991,
+    "area": 207600,
+    "gdpPerCapita": 10279
+  },
+  {
+    "code": "bz",
+    "names": {
+      "tr": "Belize",
+      "en": "Belize"
+    },
+    "aliases": [],
+    "continent": "north_america",
+    "subregion": "Orta Amerika",
+    "population": 422924,
+    "area": 22966,
+    "gdpPerCapita": 7865
+  },
+  {
+    "code": "ca",
+    "names": {
+      "tr": "Kanada",
+      "en": "Canada"
+    },
+    "aliases": [],
+    "continent": "north_america",
+    "subregion": "Kuzey Amerika",
+    "population": 41651653,
+    "area": 9984670,
+    "gdpPerCapita": 55698
+  },
+  {
+    "code": "cd",
+    "names": {
+      "tr": "Kongo Demokratik Cumhuriyeti",
+      "en": "DR Congo"
+    },
+    "aliases": [
+      "Democratic Republic of the Congo",
+      "Kongo DC",
+      "Demokratik Kongo"
+    ],
+    "continent": "africa",
+    "subregion": "Orta Afrika",
+    "population": 112832473,
+    "area": 2344858,
+    "gdpPerCapita": 807
+  },
+  {
+    "code": "cf",
+    "names": {
+      "tr": "Orta Afrika Cumhuriyeti",
+      "en": "Central African Republic"
+    },
+    "aliases": [
+      "OAC"
+    ],
+    "continent": "africa",
+    "subregion": "Orta Afrika",
+    "population": 5513282,
+    "area": 622984,
+    "gdpPerCapita": 556
+  },
+  {
+    "code": "cg",
+    "names": {
+      "tr": "Kongo Cumhuriyeti",
+      "en": "Republic of the Congo"
+    },
+    "aliases": [
+      "Kongo"
+    ],
+    "continent": "africa",
+    "subregion": "Orta Afrika",
+    "population": 6484437,
+    "area": 342000,
+    "gdpPerCapita": 2515
+  },
+  {
+    "code": "ch",
+    "names": {
+      "tr": "İsviçre",
+      "en": "Switzerland"
+    },
+    "aliases": [
+      "İsviçre Konfederasyonu",
+      "Swiss Confederation"
+    ],
+    "continent": "europe",
+    "subregion": "Batı Avrupa",
+    "population": 9092436,
+    "area": 41284,
+    "gdpPerCapita": 114769
+  },
+  {
+    "code": "ci",
+    "names": {
+      "tr": "Fildişi Sahili",
+      "en": "Ivory Coast"
+    },
+    "aliases": [
+      "Republic of Côte d'Ivoire",
+      "Cote d'Ivoire"
+    ],
+    "continent": "africa",
+    "subregion": "Batı Afrika",
+    "population": 32711547,
+    "area": 322463,
+    "gdpPerCapita": 3050
+  },
+  {
+    "code": "cl",
+    "names": {
+      "tr": "Şili",
+      "en": "Chile"
+    },
+    "aliases": [
+      "şili Cumhuriyeti",
+      "Republic of Chile"
+    ],
+    "continent": "south_america",
+    "subregion": "Güney Amerika",
+    "population": 19859921,
+    "area": 756102,
+    "gdpPerCapita": 17995
+  },
+  {
+    "code": "cm",
+    "names": {
+      "tr": "Kamerun",
+      "en": "Cameroon"
+    },
+    "aliases": [
+      "Kamerun Cumhuriyeti",
+      "Republic of Cameroon"
+    ],
+    "continent": "africa",
+    "subregion": "Orta Afrika",
+    "population": 29879337,
+    "area": 475442,
+    "gdpPerCapita": 1972
+  },
+  {
+    "code": "cn",
+    "names": {
+      "tr": "Çin",
+      "en": "China"
+    },
+    "aliases": [
+      "çin Halk Cumhuriyeti",
+      "People's Republic of China"
+    ],
+    "continent": "asia",
+    "subregion": "Doğu Asya",
+    "population": 1406585000,
+    "area": 9706961,
+    "gdpPerCapita": 13862
+  },
+  {
+    "code": "co",
+    "names": {
+      "tr": "Kolombiya",
+      "en": "Colombia"
+    },
+    "aliases": [
+      "Kolombiya Cumhuriyeti",
+      "Republic of Colombia"
+    ],
+    "continent": "south_america",
+    "subregion": "Güney Amerika",
+    "population": 53425635,
+    "area": 1141748,
+    "gdpPerCapita": 8562
+  },
+  {
+    "code": "cr",
+    "names": {
+      "tr": "Kosta Rika",
+      "en": "Costa Rica"
+    },
+    "aliases": [
+      "Kosta Rika Cumhuriyeti",
+      "Republic of Costa Rica"
+    ],
+    "continent": "north_america",
+    "subregion": "Orta Amerika",
+    "population": 5152950,
+    "area": 51100,
+    "gdpPerCapita": 19970
+  },
+  {
+    "code": "cu",
+    "names": {
+      "tr": "Küba",
+      "en": "Cuba"
+    },
+    "aliases": [
+      "Küba Cumhuriyeti",
+      "Republic of Cuba"
+    ],
+    "continent": "north_america",
+    "subregion": "Karayipler",
+    "population": 10937203,
+    "area": 109884,
+    "gdpPerCapita": 9605
+  },
+  {
+    "code": "cv",
+    "names": {
+      "tr": "Yeşil Burun Adaları",
+      "en": "Cape Verde"
+    },
+    "aliases": [
+      "Yeşil Burun",
+      "Yeşil Burun Cumhuriyeti",
+      "Republic of Cabo Verde",
+      "Cabo Verde",
+      "Cape Verde"
+    ],
+    "continent": "africa",
+    "subregion": "Batı Afrika",
+    "population": 527326,
+    "area": 4033,
+    "gdpPerCapita": 5796
+  },
+  {
+    "code": "cy",
+    "names": {
+      "tr": "Kıbrıs",
+      "en": "Cyprus"
+    },
+    "aliases": [
+      "Kıbrıs Cumhuriyeti",
+      "Republic of Cyprus"
+    ],
+    "continent": "europe",
+    "subregion": "Güney Avrupa",
+    "population": 1370754,
+    "area": 9251,
+    "gdpPerCapita": 41783
+  },
+  {
+    "code": "cz",
+    "names": {
+      "tr": "Çekya",
+      "en": "Czechia"
+    },
+    "aliases": [
+      "çek Cumhuriyeti",
+      "Czech Republic",
+      "Çek Cumhuriyeti"
+    ],
+    "continent": "europe",
+    "subregion": "Orta Avrupa",
+    "population": 10886878,
+    "area": 78865,
+    "gdpPerCapita": 35917
+  },
+  {
+    "code": "de",
+    "names": {
+      "tr": "Almanya",
+      "en": "Germany"
+    },
+    "aliases": [
+      "Almanya Federal Cumhuriyeti",
+      "Federal Republic of Germany"
+    ],
+    "continent": "europe",
+    "subregion": "Batı Avrupa",
+    "population": 83491249,
+    "area": 357114,
+    "gdpPerCapita": 60496
+  },
+  {
+    "code": "dj",
+    "names": {
+      "tr": "Cibuti",
+      "en": "Djibouti"
+    },
+    "aliases": [
+      "Cibuti Cumhuriyeti",
+      "Republic of Djibouti"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "population": 1184076,
+    "area": 23200,
+    "gdpPerCapita": 3906
+  },
+  {
+    "code": "dk",
+    "names": {
+      "tr": "Danimarka",
+      "en": "Denmark"
+    },
+    "aliases": [
+      "Danimarka Krallığı",
+      "Kingdom of Denmark"
+    ],
+    "continent": "europe",
+    "subregion": "Kuzey Avrupa",
+    "population": 6009169,
+    "area": 43094,
+    "gdpPerCapita": 76970
+  },
+  {
+    "code": "dm",
+    "names": {
+      "tr": "Dominika",
+      "en": "Dominica"
+    },
+    "aliases": [
+      "Dominika Topluluğu",
+      "Commonwealth of Dominica"
+    ],
+    "continent": "north_america",
+    "subregion": "Karayipler",
+    "population": 65871,
+    "area": 751,
+    "gdpPerCapita": 10989
+  },
+  {
+    "code": "do",
+    "names": {
+      "tr": "Dominik Cumhuriyeti",
+      "en": "Dominican Republic"
+    },
+    "aliases": [],
+    "continent": "north_america",
+    "subregion": "Karayipler",
+    "population": 11520487,
+    "area": 48671,
+    "gdpPerCapita": 11059
+  },
+  {
+    "code": "dz",
+    "names": {
+      "tr": "Cezayir",
+      "en": "Algeria"
+    },
+    "aliases": [
+      "Cezayir Demokratik Halk Cumhuriyeti",
+      "People's Democratic Republic of Algeria"
+    ],
+    "continent": "africa",
+    "subregion": "Kuzey Afrika",
+    "population": 47435312,
+    "area": 2381741,
+    "gdpPerCapita": 6051
+  },
+  {
+    "code": "ec",
+    "names": {
+      "tr": "Ekvador",
+      "en": "Ecuador"
+    },
+    "aliases": [
+      "Ekvador Cumhuriyeti",
+      "Republic of Ecuador"
+    ],
+    "continent": "south_america",
+    "subregion": "Güney Amerika",
+    "population": 18289896,
+    "area": 276841,
+    "gdpPerCapita": 7125
+  },
+  {
+    "code": "ee",
+    "names": {
+      "tr": "Estonya",
+      "en": "Estonia"
+    },
+    "aliases": [
+      "Estonya Cumhuriyeti",
+      "Republic of Estonia"
+    ],
+    "continent": "europe",
+    "subregion": "Kuzey Avrupa",
+    "population": 1366475,
+    "area": 45227,
+    "gdpPerCapita": 34418
+  },
+  {
+    "code": "eg",
+    "names": {
+      "tr": "Mısır",
+      "en": "Egypt"
+    },
+    "aliases": [
+      "Mısır Arap Cumhuriyeti",
+      "Arab Republic of Egypt"
+    ],
+    "continent": "africa",
+    "subregion": "Kuzey Afrika",
+    "population": 118365995,
+    "area": 1002450,
+    "gdpPerCapita": 3086
+  },
+  {
+    "code": "er",
+    "names": {
+      "tr": "Eritre",
+      "en": "Eritrea"
+    },
+    "aliases": [
+      "Eritre Devleti",
+      "State of Eritrea"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "population": 3607003,
+    "area": 117600,
+    "gdpPerCapita": 689
+  },
+  {
+    "code": "es",
+    "names": {
+      "tr": "İspanya",
+      "en": "Spain"
+    },
+    "aliases": [
+      "İspanya Krallığı",
+      "Kingdom of Spain"
+    ],
+    "continent": "europe",
+    "subregion": "Güney Avrupa",
+    "population": 49355143,
+    "area": 505992,
+    "gdpPerCapita": 38627
+  },
+  {
+    "code": "et",
+    "names": {
+      "tr": "Etiyopya",
+      "en": "Ethiopia"
+    },
+    "aliases": [
+      "Etiyopya Federal Demokratik Cumhuriyeti",
+      "Federal Democratic Republic of Ethiopia"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "population": 135472051,
+    "area": 1104300,
+    "gdpPerCapita": 933
+  },
+  {
+    "code": "fi",
+    "names": {
+      "tr": "Finlandiya",
+      "en": "Finland"
+    },
+    "aliases": [
+      "Finlandiya Cumhuriyeti",
+      "Republic of Finland"
+    ],
+    "continent": "europe",
+    "subregion": "Kuzey Avrupa",
+    "population": 5646436,
+    "area": 338424,
+    "gdpPerCapita": 56149
+  },
+  {
+    "code": "fj",
+    "names": {
+      "tr": "Fiji",
+      "en": "Fiji"
+    },
+    "aliases": [
+      "Fiji Cumhuriyeti",
+      "Republic of Fiji"
+    ],
+    "continent": "oceania",
+    "subregion": "Melanezya",
+    "population": 933154,
+    "area": 18272,
+    "gdpPerCapita": 6642
+  },
+  {
+    "code": "fm",
+    "names": {
+      "tr": "Mikronezya",
+      "en": "Micronesia"
+    },
+    "aliases": [
+      "Mikronezya Federal Devletleri",
+      "Federated States of Micronesia"
+    ],
+    "continent": "oceania",
+    "subregion": "Mikronezya",
+    "population": 113683,
+    "area": 702,
+    "gdpPerCapita": 4414
+  },
+  {
+    "code": "fr",
+    "names": {
+      "tr": "Fransa",
+      "en": "France"
+    },
+    "aliases": [
+      "Fransa Cumhuriyeti",
+      "French Republic"
+    ],
+    "continent": "europe",
+    "subregion": "Batı Avrupa",
+    "population": 68720337,
+    "area": 551695,
+    "gdpPerCapita": 48986
+  },
+  {
+    "code": "ga",
+    "names": {
+      "tr": "Gabon",
+      "en": "Gabon"
+    },
+    "aliases": [
+      "Gabon Cumhuriyeti",
+      "Gabonese Republic"
+    ],
+    "continent": "africa",
+    "subregion": "Orta Afrika",
+    "population": 2593130,
+    "area": 267668,
+    "gdpPerCapita": 8263
+  },
+  {
+    "code": "gb",
+    "names": {
+      "tr": "Birleşik Krallık",
+      "en": "United Kingdom"
+    },
+    "aliases": [
+      "Büyük Britanya ve Kuzey İrlanda Birleşik Krallığı",
+      "United Kingdom of Great Britain and Northern Ireland",
+      "İngiltere",
+      "Britanya",
+      "UK"
+    ],
+    "continent": "europe",
+    "subregion": "Kuzey Avrupa",
+    "population": 69487000,
+    "area": 242900,
+    "gdpPerCapita": 57602
+  },
+  {
+    "code": "gd",
+    "names": {
+      "tr": "Grenada",
+      "en": "Grenada"
+    },
+    "aliases": [],
+    "continent": "north_america",
+    "subregion": "Karayipler",
+    "population": 117303,
+    "area": 344,
+    "gdpPerCapita": 12107
+  },
+  {
+    "code": "ge",
+    "names": {
+      "tr": "Gürcistan",
+      "en": "Georgia"
+    },
+    "aliases": [],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "population": 3935766,
+    "area": 69700,
+    "gdpPerCapita": 9692
+  },
+  {
+    "code": "gh",
+    "names": {
+      "tr": "Gana",
+      "en": "Ghana"
+    },
+    "aliases": [
+      "Gana Cumhuriyeti",
+      "Republic of Ghana"
+    ],
+    "continent": "africa",
+    "subregion": "Batı Afrika",
+    "population": 35064272,
+    "area": 238533,
+    "gdpPerCapita": 3257
+  },
+  {
+    "code": "gm",
+    "names": {
+      "tr": "Gambiya",
+      "en": "Gambia"
+    },
+    "aliases": [
+      "Gambiya Cumhuriyeti",
+      "Republic of the Gambia"
+    ],
+    "continent": "africa",
+    "subregion": "Batı Afrika",
+    "population": 2822093,
+    "area": 10689,
+    "gdpPerCapita": 919
+  },
+  {
+    "code": "gn",
+    "names": {
+      "tr": "Gine",
+      "en": "Guinea"
+    },
+    "aliases": [
+      "Gine Cumhuriyeti",
+      "Republic of Guinea"
+    ],
+    "continent": "africa",
+    "subregion": "Batı Afrika",
+    "population": 15099727,
+    "area": 245857,
+    "gdpPerCapita": 1877
+  },
+  {
+    "code": "gq",
+    "names": {
+      "tr": "Ekvator Ginesi",
+      "en": "Equatorial Guinea"
+    },
+    "aliases": [
+      "Ekvator Ginesi Cumhuriyeti",
+      "Republic of Equatorial Guinea"
+    ],
+    "continent": "africa",
+    "subregion": "Orta Afrika",
+    "population": 1938431,
+    "area": 28051,
+    "gdpPerCapita": 6615
+  },
+  {
+    "code": "gr",
+    "names": {
+      "tr": "Yunanistan",
+      "en": "Greece"
+    },
+    "aliases": [
+      "Helen Cumhuriyeti",
+      "Hellenic Republic"
+    ],
+    "continent": "europe",
+    "subregion": "Güney Avrupa",
+    "population": 10413962,
+    "area": 131990,
+    "gdpPerCapita": 26948
+  },
+  {
+    "code": "gt",
+    "names": {
+      "tr": "Guatemala",
+      "en": "Guatemala"
+    },
+    "aliases": [
+      "Guatemala Cumhuriyeti",
+      "Republic of Guatemala"
+    ],
+    "continent": "north_america",
+    "subregion": "Orta Amerika",
+    "population": 18687881,
+    "area": 108889,
+    "gdpPerCapita": 6598
+  },
+  {
+    "code": "gw",
+    "names": {
+      "tr": "Gine-Bissau",
+      "en": "Guinea-Bissau"
+    },
+    "aliases": [
+      "Gine-Bissau Cumhuriyeti",
+      "Republic of Guinea-Bissau"
+    ],
+    "continent": "africa",
+    "subregion": "Batı Afrika",
+    "population": 2249515,
+    "area": 36125,
+    "gdpPerCapita": 1124
+  },
+  {
+    "code": "gy",
+    "names": {
+      "tr": "Guyana",
+      "en": "Guyana"
+    },
+    "aliases": [
+      "Guyana Kooperatif Cumhuriyeti",
+      "Co-operative Republic of Guyana"
+    ],
+    "continent": "south_america",
+    "subregion": "Güney Amerika",
+    "population": 835986,
+    "area": 214969,
+    "gdpPerCapita": 32414
+  },
+  {
+    "code": "hn",
+    "names": {
+      "tr": "Honduras",
+      "en": "Honduras"
+    },
+    "aliases": [
+      "Honduras Cumhuriyeti",
+      "Republic of Honduras"
+    ],
+    "continent": "north_america",
+    "subregion": "Orta Amerika",
+    "population": 11005850,
+    "area": 112492,
+    "gdpPerCapita": 3598
+  },
+  {
+    "code": "hr",
+    "names": {
+      "tr": "Hırvatistan",
+      "en": "Croatia"
+    },
+    "aliases": [
+      "Hırvatistan Cumhuriyeti",
+      "Republic of Croatia"
+    ],
+    "continent": "europe",
+    "subregion": "Güneydoğu Avrupa",
+    "population": 3876200,
+    "area": 56594,
+    "gdpPerCapita": 27104
+  },
+  {
+    "code": "ht",
+    "names": {
+      "tr": "Haiti",
+      "en": "Haiti"
+    },
+    "aliases": [
+      "Haiti Cumhuriyeti",
+      "Republic of Haiti"
+    ],
+    "continent": "north_america",
+    "subregion": "Karayipler",
+    "population": 11906095,
+    "area": 27750,
+    "gdpPerCapita": 2694
+  },
+  {
+    "code": "hu",
+    "names": {
+      "tr": "Macaristan",
+      "en": "Hungary"
+    },
+    "aliases": [],
+    "continent": "europe",
+    "subregion": "Orta Avrupa",
+    "population": 9514251,
+    "area": 93028,
+    "gdpPerCapita": 25907
+  },
+  {
+    "code": "id",
+    "names": {
+      "tr": "Endonezya",
+      "en": "Indonesia"
+    },
+    "aliases": [
+      "Endonezya Cumhuriyeti",
+      "Republic of Indonesia"
+    ],
+    "continent": "asia",
+    "subregion": "Güneydoğu Asya",
+    "population": 285721236,
+    "area": 1904569,
+    "gdpPerCapita": 5060
+  },
+  {
+    "code": "ie",
+    "names": {
+      "tr": "İrlanda",
+      "en": "Ireland"
+    },
+    "aliases": [
+      "İrlanda Cumhuriyeti",
+      "Republic of Ireland"
+    ],
+    "continent": "europe",
+    "subregion": "Kuzey Avrupa",
+    "population": 5484367,
+    "area": 70273,
+    "gdpPerCapita": 131592
+  },
+  {
+    "code": "il",
+    "names": {
+      "tr": "İsrail",
+      "en": "Israel"
+    },
+    "aliases": [
+      "İsrail Devleti",
+      "State of Israel"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "population": 10122800,
+    "area": 20770,
+    "gdpPerCapita": 60337
+  },
+  {
+    "code": "in",
+    "names": {
+      "tr": "Hindistan",
+      "en": "India"
+    },
+    "aliases": [
+      "Hindistan Cumhuriyeti",
+      "Republic of India"
+    ],
+    "continent": "asia",
+    "subregion": "Güney Asya",
+    "population": 1463865525,
+    "area": 3287590,
+    "gdpPerCapita": 2702
+  },
+  {
+    "code": "iq",
+    "names": {
+      "tr": "Irak",
+      "en": "Iraq"
+    },
+    "aliases": [
+      "Irak Cumhuriyeti",
+      "Republic of Iraq"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "population": 47020774,
+    "area": 438317,
+    "gdpPerCapita": 5410
+  },
+  {
+    "code": "ir",
+    "names": {
+      "tr": "İran",
+      "en": "Iran"
+    },
+    "aliases": [
+      "İran İslam Cumhuriyeti",
+      "Islamic Republic of Iran"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "population": 92417681,
+    "area": 1648195,
+    "gdpPerCapita": 3924
+  },
+  {
+    "code": "is",
+    "names": {
+      "tr": "İzlanda",
+      "en": "Iceland"
+    },
+    "aliases": [],
+    "continent": "europe",
+    "subregion": "Kuzey Avrupa",
+    "population": 392404,
+    "area": 103000,
+    "gdpPerCapita": 98323
+  },
+  {
+    "code": "it",
+    "names": {
+      "tr": "İtalya",
+      "en": "Italy"
+    },
+    "aliases": [
+      "İtalya Cumhuriyeti",
+      "Italian Republic"
+    ],
+    "continent": "europe",
+    "subregion": "Güney Avrupa",
+    "population": 58915656,
+    "area": 301336,
+    "gdpPerCapita": 43309
+  },
+  {
+    "code": "jm",
+    "names": {
+      "tr": "Jamaika",
+      "en": "Jamaica"
+    },
+    "aliases": [],
+    "continent": "north_america",
+    "subregion": "Karayipler",
+    "population": 2837077,
+    "area": 10991,
+    "gdpPerCapita": 8003
+  },
+  {
+    "code": "jo",
+    "names": {
+      "tr": "Ürdün",
+      "en": "Jordan"
+    },
+    "aliases": [
+      "ürdün Hâşimi Krallığı",
+      "Hashemite Kingdom of Jordan"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "population": 11520684,
+    "area": 89342,
+    "gdpPerCapita": 5348
+  },
+  {
+    "code": "jp",
+    "names": {
+      "tr": "Japonya",
+      "en": "Japan"
+    },
+    "aliases": [],
+    "continent": "asia",
+    "subregion": "Doğu Asya",
+    "population": 123366734,
+    "area": 377930,
+    "gdpPerCapita": 35951
+  },
+  {
+    "code": "ke",
+    "names": {
+      "tr": "Kenya",
+      "en": "Kenya"
+    },
+    "aliases": [
+      "Kenya Cumhuriyeti",
+      "Republic of Kenya"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "population": 57532493,
+    "area": 580367,
+    "gdpPerCapita": 2363
+  },
+  {
+    "code": "kg",
+    "names": {
+      "tr": "Kırgızistan",
+      "en": "Kyrgyzstan"
+    },
+    "aliases": [
+      "Kırgız Cumhuriyeti",
+      "Kyrgyz Republic"
+    ],
+    "continent": "asia",
+    "subregion": "Orta Asya",
+    "population": 7343064,
+    "area": 199951,
+    "gdpPerCapita": 3081
+  },
+  {
+    "code": "kh",
+    "names": {
+      "tr": "Kamboçya",
+      "en": "Cambodia"
+    },
+    "aliases": [
+      "Kamboçya Krallığı",
+      "Kingdom of Cambodia"
+    ],
+    "continent": "asia",
+    "subregion": "Güneydoğu Asya",
+    "population": 17847982,
+    "area": 181035,
+    "gdpPerCapita": 2872
+  },
+  {
+    "code": "ki",
+    "names": {
+      "tr": "Kiribati",
+      "en": "Kiribati"
+    },
+    "aliases": [
+      "Kiribati Cumhuriyeti",
+      "Independent and Sovereign Republic of Kiribati"
+    ],
+    "continent": "oceania",
+    "subregion": "Mikronezya",
+    "population": 136488,
+    "area": 811,
+    "gdpPerCapita": 2559
+  },
+  {
+    "code": "km",
+    "names": {
+      "tr": "Komorlar",
+      "en": "Comoros"
+    },
+    "aliases": [
+      "Komorlar Birliği",
+      "Union of the Comoros"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "population": 882847,
+    "area": 1862,
+    "gdpPerCapita": 2056
+  },
+  {
+    "code": "kn",
+    "names": {
+      "tr": "Saint Kitts ve Nevis",
+      "en": "Saint Kitts and Nevis"
+    },
+    "aliases": [
+      "Saint Kitts ve Nevis Federasyonu",
+      "Federation of Saint Christopher and Nevis",
+      "St. Kitts ve Nevis"
+    ],
+    "continent": "north_america",
+    "subregion": "Karayipler",
+    "population": 46922,
+    "area": 261,
+    "gdpPerCapita": 25223
+  },
+  {
+    "code": "kp",
+    "names": {
+      "tr": "Kuzey Kore",
+      "en": "North Korea"
+    },
+    "aliases": [
+      "Kore Demokratik Halk Cumhuriyeti",
+      "Democratic People's Republic of Korea"
+    ],
+    "continent": "asia",
+    "subregion": "Doğu Asya",
+    "population": 26571036,
+    "area": 120538,
+    "gdpPerCapita": 650
+  },
+  {
+    "code": "kr",
+    "names": {
+      "tr": "Güney Kore",
+      "en": "South Korea"
+    },
+    "aliases": [
+      "Kore Cumhuriyeti",
+      "Republic of Korea"
+    ],
+    "continent": "asia",
+    "subregion": "Doğu Asya",
+    "population": 51684564,
+    "area": 100210,
+    "gdpPerCapita": 36227
+  },
+  {
+    "code": "kw",
+    "names": {
+      "tr": "Kuveyt",
+      "en": "Kuwait"
+    },
+    "aliases": [
+      "Kuveyt Devleti",
+      "State of Kuwait"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "population": 4865298,
+    "area": 17818,
+    "gdpPerCapita": 32312
+  },
+  {
+    "code": "kz",
+    "names": {
+      "tr": "Kazakistan",
+      "en": "Kazakhstan"
+    },
+    "aliases": [
+      "Kazakistan Cumhuriyeti",
+      "Republic of Kazakhstan"
+    ],
+    "continent": "asia",
+    "subregion": "Orta Asya",
+    "population": 20843754,
+    "area": 2724900,
+    "gdpPerCapita": 14692
+  },
+  {
+    "code": "la",
+    "names": {
+      "tr": "Laos",
+      "en": "Laos"
+    },
+    "aliases": [
+      "Laos Demokratik Halk Cumhuriyeti",
+      "Lao People's Democratic Republic"
+    ],
+    "continent": "asia",
+    "subregion": "Güneydoğu Asya",
+    "population": 7873046,
+    "area": 236800,
+    "gdpPerCapita": 2325
+  },
+  {
+    "code": "lb",
+    "names": {
+      "tr": "Lübnan",
+      "en": "Lebanon"
+    },
+    "aliases": [
+      "Lübnan Cumhuriyeti",
+      "Lebanese Republic"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "population": 5849421,
+    "area": 10452,
+    "gdpPerCapita": 4473
+  },
+  {
+    "code": "lc",
+    "names": {
+      "tr": "Saint Lucia",
+      "en": "Saint Lucia"
+    },
+    "aliases": [
+      "St. Lucia"
+    ],
+    "continent": "north_america",
+    "subregion": "Karayipler",
+    "population": 180149,
+    "area": 616,
+    "gdpPerCapita": 14746
+  },
+  {
+    "code": "li",
+    "names": {
+      "tr": "Lihtenştayn",
+      "en": "Liechtenstein"
+    },
+    "aliases": [
+      "Lihtenştayn Prensliği",
+      "Principality of Liechtenstein"
+    ],
+    "continent": "europe",
+    "subregion": "Batı Avrupa",
+    "population": 41024,
+    "area": 160,
+    "gdpPerCapita": 220167
+  },
+  {
+    "code": "lk",
+    "names": {
+      "tr": "Sri Lanka",
+      "en": "Sri Lanka"
+    },
+    "aliases": [
+      "Sri Lanka Demokratik Sosyalist Cumhuriyeti",
+      "Democratic Socialist Republic of Sri Lanka"
+    ],
+    "continent": "asia",
+    "subregion": "Güney Asya",
+    "population": 21756000,
+    "area": 65610,
+    "gdpPerCapita": 5002
+  },
+  {
+    "code": "lr",
+    "names": {
+      "tr": "Liberya",
+      "en": "Liberia"
+    },
+    "aliases": [
+      "Liberya Cumhuriyeti",
+      "Republic of Liberia"
+    ],
+    "continent": "africa",
+    "subregion": "Batı Afrika",
+    "population": 5731206,
+    "area": 111369,
+    "gdpPerCapita": 915
+  },
+  {
+    "code": "ls",
+    "names": {
+      "tr": "Lesotho",
+      "en": "Lesotho"
+    },
+    "aliases": [
+      "Lesotho Krallığı",
+      "Kingdom of Lesotho"
+    ],
+    "continent": "africa",
+    "subregion": "Güney Afrika",
+    "population": 2363325,
+    "area": 30355,
+    "gdpPerCapita": 1089
+  },
+  {
+    "code": "lt",
+    "names": {
+      "tr": "Litvanya",
+      "en": "Lithuania"
+    },
+    "aliases": [
+      "Litvanya Cumhuriyeti",
+      "Republic of Lithuania"
+    ],
+    "continent": "europe",
+    "subregion": "Kuzey Avrupa",
+    "population": 2888774,
+    "area": 65300,
+    "gdpPerCapita": 32959
+  },
+  {
+    "code": "lu",
+    "names": {
+      "tr": "Lüksemburg",
+      "en": "Luxembourg"
+    },
+    "aliases": [
+      "Lüksemburg Büyük Dükalığı",
+      "Grand Duchy of Luxembourg"
+    ],
+    "continent": "europe",
+    "subregion": "Batı Avrupa",
+    "population": 686970,
+    "area": 2586,
+    "gdpPerCapita": 147252
+  },
+  {
+    "code": "lv",
+    "names": {
+      "tr": "Letonya",
+      "en": "Latvia"
+    },
+    "aliases": [
+      "Letonya Cumhuriyeti",
+      "Republic of Latvia"
+    ],
+    "continent": "europe",
+    "subregion": "Kuzey Avrupa",
+    "population": 1847785,
+    "area": 64559,
+    "gdpPerCapita": 26312
+  },
+  {
+    "code": "ly",
+    "names": {
+      "tr": "Libya",
+      "en": "Libya"
+    },
+    "aliases": [
+      "Libya Devleti",
+      "State of Libya"
+    ],
+    "continent": "africa",
+    "subregion": "Kuzey Afrika",
+    "population": 7458555,
+    "area": 1759540,
+    "gdpPerCapita": 6449
+  },
+  {
+    "code": "ma",
+    "names": {
+      "tr": "Fas",
+      "en": "Morocco"
+    },
+    "aliases": [
+      "Fas Krallığı",
+      "Kingdom of Morocco"
+    ],
+    "continent": "africa",
+    "subregion": "Kuzey Afrika",
+    "population": 38430770,
+    "area": 446550,
+    "gdpPerCapita": 4672
+  },
+  {
+    "code": "mc",
+    "names": {
+      "tr": "Monako",
+      "en": "Monaco"
+    },
+    "aliases": [
+      "Monako Prensliği",
+      "Principality of Monaco"
+    ],
+    "continent": "europe",
+    "subregion": "Batı Avrupa",
+    "population": 38341,
+    "area": 2.02,
+    "gdpPerCapita": 288002
+  },
+  {
+    "code": "md",
+    "names": {
+      "tr": "Moldova",
+      "en": "Moldova"
+    },
+    "aliases": [
+      "Moldova Cumhuriyeti",
+      "Republic of Moldova"
+    ],
+    "continent": "europe",
+    "subregion": "Doğu Avrupa",
+    "population": 2360527,
+    "area": 33846,
+    "gdpPerCapita": 8622
+  },
+  {
+    "code": "me",
+    "names": {
+      "tr": "Karadağ",
+      "en": "Montenegro"
+    },
+    "aliases": [],
+    "continent": "europe",
+    "subregion": "Güneydoğu Avrupa",
+    "population": 623129,
+    "area": 13812,
+    "gdpPerCapita": 14817
+  },
+  {
+    "code": "mg",
+    "names": {
+      "tr": "Madagaskar",
+      "en": "Madagascar"
+    },
+    "aliases": [
+      "Madagaskar Cumhuriyeti",
+      "Republic of Madagascar"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "population": 32740678,
+    "area": 587041,
+    "gdpPerCapita": 599
+  },
+  {
+    "code": "mh",
+    "names": {
+      "tr": "Marshall Adaları",
+      "en": "Marshall Islands"
+    },
+    "aliases": [
+      "Marshall Adaları Cumhuriyeti",
+      "Republic of the Marshall Islands"
+    ],
+    "continent": "oceania",
+    "subregion": "Mikronezya",
+    "population": 36282,
+    "area": 181,
+    "gdpPerCapita": 8489
+  },
+  {
+    "code": "mk",
+    "names": {
+      "tr": "Kuzey Makedonya",
+      "en": "North Macedonia"
+    },
+    "aliases": [
+      "Kuzey Makedonya Cumhuriyeti",
+      "Republic of North Macedonia",
+      "Makedonya"
+    ],
+    "continent": "europe",
+    "subregion": "Güneydoğu Avrupa",
+    "population": 1820909,
+    "area": 25713,
+    "gdpPerCapita": 10490
+  },
+  {
+    "code": "ml",
+    "names": {
+      "tr": "Mali",
+      "en": "Mali"
+    },
+    "aliases": [
+      "Mali Cumhuriyeti",
+      "Republic of Mali"
+    ],
+    "continent": "africa",
+    "subregion": "Batı Afrika",
+    "population": 25198821,
+    "area": 1240192,
+    "gdpPerCapita": 1193
+  },
+  {
+    "code": "mm",
+    "names": {
+      "tr": "Myanmar",
+      "en": "Myanmar"
+    },
+    "aliases": [
+      "Myanmar Birliği Cumhuriyeti",
+      "Republic of the Union of Myanmar",
+      "Burma",
+      "Birmanya"
+    ],
+    "continent": "asia",
+    "subregion": "Güneydoğu Asya",
+    "population": 54850648,
+    "area": 676578,
+    "gdpPerCapita": 1489
+  },
+  {
+    "code": "mn",
+    "names": {
+      "tr": "Moğolistan",
+      "en": "Mongolia"
+    },
+    "aliases": [],
+    "continent": "asia",
+    "subregion": "Doğu Asya",
+    "population": 3568978,
+    "area": 1564110,
+    "gdpPerCapita": 7108
+  },
+  {
+    "code": "mr",
+    "names": {
+      "tr": "Moritanya",
+      "en": "Mauritania"
+    },
+    "aliases": [
+      "Moritanya İslam Cumhuriyeti",
+      "Islamic Republic of Mauritania"
+    ],
+    "continent": "africa",
+    "subregion": "Batı Afrika",
+    "population": 5315065,
+    "area": 1030700,
+    "gdpPerCapita": 2198
+  },
+  {
+    "code": "mt",
+    "names": {
+      "tr": "Malta",
+      "en": "Malta"
+    },
+    "aliases": [
+      "Malta Cumhuriyeti",
+      "Republic of Malta"
+    ],
+    "continent": "europe",
+    "subregion": "Güney Avrupa",
+    "population": 579704,
+    "area": 316,
+    "gdpPerCapita": 47907
+  },
+  {
+    "code": "mu",
+    "names": {
+      "tr": "Mauritius",
+      "en": "Mauritius"
+    },
+    "aliases": [
+      "Mauritius Cumhuriyeti",
+      "Republic of Mauritius"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "population": 1243741,
+    "area": 2040,
+    "gdpPerCapita": 12991
+  },
+  {
+    "code": "mv",
+    "names": {
+      "tr": "Maldivler",
+      "en": "Maldives"
+    },
+    "aliases": [
+      "Maldivler Cumhuriyeti",
+      "Republic of the Maldives"
+    ],
+    "continent": "asia",
+    "subregion": "Güney Asya",
+    "population": 529676,
+    "area": 300,
+    "gdpPerCapita": 14615
+  },
+  {
+    "code": "mw",
+    "names": {
+      "tr": "Malavi",
+      "en": "Malawi"
+    },
+    "aliases": [
+      "Malavi Cumhuriyeti",
+      "Republic of Malawi"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "population": 22216120,
+    "area": 118484,
+    "gdpPerCapita": 672
+  },
+  {
+    "code": "mx",
+    "names": {
+      "tr": "Meksika",
+      "en": "Mexico"
+    },
+    "aliases": [
+      "Birleşik Meksika Devletleri",
+      "United Mexican States"
+    ],
+    "continent": "north_america",
+    "subregion": "Kuzey Amerika",
+    "population": 131946900,
+    "area": 1964375,
+    "gdpPerCapita": 13889
+  },
+  {
+    "code": "my",
+    "names": {
+      "tr": "Malezya",
+      "en": "Malaysia"
+    },
+    "aliases": [],
+    "continent": "asia",
+    "subregion": "Güneydoğu Asya",
+    "population": 35977838,
+    "area": 330803,
+    "gdpPerCapita": 13125
+  },
+  {
+    "code": "mz",
+    "names": {
+      "tr": "Mozambik",
+      "en": "Mozambique"
+    },
+    "aliases": [
+      "Mozambik Cumhuriyeti",
+      "Republic of Mozambique"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "population": 35631653,
+    "area": 801590,
+    "gdpPerCapita": 627
+  },
+  {
+    "code": "na",
+    "names": {
+      "tr": "Namibya",
+      "en": "Namibia"
+    },
+    "aliases": [
+      "Namibya Cumhuriyeti",
+      "Republic of Namibia"
+    ],
+    "continent": "africa",
+    "subregion": "Güney Afrika",
+    "population": 3092816,
+    "area": 825615,
+    "gdpPerCapita": 4876
+  },
+  {
+    "code": "ne",
+    "names": {
+      "tr": "Nijer",
+      "en": "Niger"
+    },
+    "aliases": [
+      "Nijer Cumhuriyeti",
+      "Republic of Niger"
+    ],
+    "continent": "africa",
+    "subregion": "Batı Afrika",
+    "population": 27917831,
+    "area": 1267000,
+    "gdpPerCapita": 775
+  },
+  {
+    "code": "ng",
+    "names": {
+      "tr": "Nijerya",
+      "en": "Nigeria"
+    },
+    "aliases": [
+      "Nijerya Federal Cumhuriyeti",
+      "Federal Republic of Nigeria"
+    ],
+    "continent": "africa",
+    "subregion": "Batı Afrika",
+    "population": 237527782,
+    "area": 923768,
+    "gdpPerCapita": 1224
+  },
+  {
+    "code": "ni",
+    "names": {
+      "tr": "Nikaragua",
+      "en": "Nicaragua"
+    },
+    "aliases": [
+      "Nikaragua Cumhuriyeti",
+      "Republic of Nicaragua"
+    ],
+    "continent": "north_america",
+    "subregion": "Orta Amerika",
+    "population": 7007502,
+    "area": 130373,
+    "gdpPerCapita": 3173
+  },
+  {
+    "code": "nl",
+    "names": {
+      "tr": "Hollanda",
+      "en": "Netherlands"
+    },
+    "aliases": [
+      "Hollanda Krallığı",
+      "Kingdom of the Netherlands",
+      "Felemenk"
+    ],
+    "continent": "europe",
+    "subregion": "Batı Avrupa",
+    "population": 18087633,
+    "area": 41850,
+    "gdpPerCapita": 73684
+  },
+  {
+    "code": "no",
+    "names": {
+      "tr": "Norveç",
+      "en": "Norway"
+    },
+    "aliases": [
+      "Norveç Krallığı",
+      "Kingdom of Norway"
+    ],
+    "continent": "europe",
+    "subregion": "Kuzey Avrupa",
+    "population": 5610870,
+    "area": 323802,
+    "gdpPerCapita": 94594
+  },
+  {
+    "code": "np",
+    "names": {
+      "tr": "Nepal",
+      "en": "Nepal"
+    },
+    "aliases": [
+      "Nepal Federal Demokratik Cumhuriyeti",
+      "Federal Democratic Republic of Nepal"
+    ],
+    "continent": "asia",
+    "subregion": "Güney Asya",
+    "population": 29618118,
+    "area": 147181,
+    "gdpPerCapita": 1536
+  },
+  {
+    "code": "nr",
+    "names": {
+      "tr": "Nauru",
+      "en": "Nauru"
+    },
+    "aliases": [
+      "Nauru Cumhuriyeti",
+      "Republic of Nauru"
+    ],
+    "continent": "oceania",
+    "subregion": "Mikronezya",
+    "population": 12025,
+    "area": 21,
+    "gdpPerCapita": 14640
+  },
+  {
+    "code": "nz",
+    "names": {
+      "tr": "Yeni Zelanda",
+      "en": "New Zealand"
+    },
+    "aliases": [],
+    "continent": "oceania",
+    "subregion": "Avustralya ve Yeni Zelanda",
+    "population": 5324700,
+    "area": 270467,
+    "gdpPerCapita": 49591
+  },
+  {
+    "code": "om",
+    "names": {
+      "tr": "Umman",
+      "en": "Oman"
+    },
+    "aliases": [
+      "Umman Sultanlığı",
+      "Sultanate of Oman"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "population": 5494691,
+    "area": 309500,
+    "gdpPerCapita": 19947
+  },
+  {
+    "code": "pa",
+    "names": {
+      "tr": "Panama",
+      "en": "Panama"
+    },
+    "aliases": [
+      "Panama Cumhuriyeti",
+      "Republic of Panama"
+    ],
+    "continent": "north_america",
+    "subregion": "Orta Amerika",
+    "population": 4571189,
+    "area": 75417,
+    "gdpPerCapita": 19790
+  },
+  {
+    "code": "pe",
+    "names": {
+      "tr": "Peru",
+      "en": "Peru"
+    },
+    "aliases": [
+      "Peru Cumhuriyeti",
+      "Republic of Peru"
+    ],
+    "continent": "south_america",
+    "subregion": "Güney Amerika",
+    "population": 34576665,
+    "area": 1285216,
+    "gdpPerCapita": 9684
+  },
+  {
+    "code": "pg",
+    "names": {
+      "tr": "Papua Yeni Gine",
+      "en": "Papua New Guinea"
+    },
+    "aliases": [
+      "Papua Yeni Gine Bağımsız Devleti",
+      "Independent State of Papua New Guinea"
+    ],
+    "continent": "oceania",
+    "subregion": "Melanezya",
+    "population": 10762817,
+    "area": 462840,
+    "gdpPerCapita": 3020
+  },
+  {
+    "code": "ph",
+    "names": {
+      "tr": "Filipinler",
+      "en": "Philippines"
+    },
+    "aliases": [
+      "Filipinler Cumhuriyeti",
+      "Republic of the Philippines"
+    ],
+    "continent": "asia",
+    "subregion": "Güneydoğu Asya",
+    "population": 116786962,
+    "area": 342353,
+    "gdpPerCapita": 4171
+  },
+  {
+    "code": "pk",
+    "names": {
+      "tr": "Pakistan",
+      "en": "Pakistan"
+    },
+    "aliases": [
+      "Pakistan İslam Cumhuriyeti",
+      "Islamic Republic of Pakistan"
+    ],
+    "continent": "asia",
+    "subregion": "Güney Asya",
+    "population": 255219554,
+    "area": 881912,
+    "gdpPerCapita": 1596
+  },
+  {
+    "code": "pl",
+    "names": {
+      "tr": "Polonya",
+      "en": "Poland"
+    },
+    "aliases": [
+      "Polonya Cumhuriyeti",
+      "Republic of Poland"
+    ],
+    "continent": "europe",
+    "subregion": "Orta Avrupa",
+    "population": 36435861,
+    "area": 312679,
+    "gdpPerCapita": 28420
+  },
+  {
+    "code": "ps",
+    "names": {
+      "tr": "Filistin",
+      "en": "Palestine"
+    },
+    "aliases": [
+      "Filistin Devleti",
+      "State of Palestine"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "population": 5413596,
+    "area": 6220,
+    "gdpPerCapita": 3171
+  },
+  {
+    "code": "pt",
+    "names": {
+      "tr": "Portekiz",
+      "en": "Portugal"
+    },
+    "aliases": [
+      "Portekiz Cumhuriyeti",
+      "Portuguese Republic"
+    ],
+    "continent": "europe",
+    "subregion": "Güney Avrupa",
+    "population": 10804871,
+    "area": 92090,
+    "gdpPerCapita": 32082
+  },
+  {
+    "code": "pw",
+    "names": {
+      "tr": "Palau",
+      "en": "Palau"
+    },
+    "aliases": [
+      "Palau Cumhuriyeti",
+      "Republic of Palau"
+    ],
+    "continent": "oceania",
+    "subregion": "Mikronezya",
+    "population": 17663,
+    "area": 459,
+    "gdpPerCapita": 19532
+  },
+  {
+    "code": "py",
+    "names": {
+      "tr": "Paraguay",
+      "en": "Paraguay"
+    },
+    "aliases": [
+      "Paraguay Cumhuriyeti",
+      "Republic of Paraguay"
+    ],
+    "continent": "south_america",
+    "subregion": "Güney Amerika",
+    "population": 7013078,
+    "area": 406752,
+    "gdpPerCapita": 7027
+  },
+  {
+    "code": "qa",
+    "names": {
+      "tr": "Katar",
+      "en": "Qatar"
+    },
+    "aliases": [
+      "Katar Devleti",
+      "State of Qatar"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "population": 2972215,
+    "area": 11586,
+    "gdpPerCapita": 72525
+  },
+  {
+    "code": "ro",
+    "names": {
+      "tr": "Romanya",
+      "en": "Romania"
+    },
+    "aliases": [],
+    "continent": "europe",
+    "subregion": "Güneydoğu Avrupa",
+    "population": 19020271,
+    "area": 238391,
+    "gdpPerCapita": 22538
+  },
+  {
+    "code": "rs",
+    "names": {
+      "tr": "Sırbistan",
+      "en": "Serbia"
+    },
+    "aliases": [
+      "Sırbistan Cumhuriyeti",
+      "Republic of Serbia"
+    ],
+    "continent": "europe",
+    "subregion": "Güneydoğu Avrupa",
+    "population": 6549143,
+    "area": 88361,
+    "gdpPerCapita": 15262
+  },
+  {
+    "code": "ru",
+    "names": {
+      "tr": "Rusya",
+      "en": "Russia"
+    },
+    "aliases": [
+      "Rusya Federasyonu",
+      "Russian Federation"
+    ],
+    "continent": "europe",
+    "subregion": "Doğu Avrupa",
+    "population": 143513328,
+    "area": 17098242,
+    "gdpPerCapita": 17547
+  },
+  {
+    "code": "rw",
+    "names": {
+      "tr": "Ruanda",
+      "en": "Rwanda"
+    },
+    "aliases": [
+      "Ruanda Cumhuriyeti",
+      "Republic of Rwanda"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "population": 14569341,
+    "area": 26338,
+    "gdpPerCapita": 1124
+  },
+  {
+    "code": "sa",
+    "names": {
+      "tr": "Suudi Arabistan",
+      "en": "Saudi Arabia"
+    },
+    "aliases": [
+      "Suudi Arabistan Krallığı",
+      "Kingdom of Saudi Arabia"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "population": 36973555,
+    "area": 2149690,
+    "gdpPerCapita": 34537
+  },
+  {
+    "code": "sb",
+    "names": {
+      "tr": "Solomon Adaları",
+      "en": "Solomon Islands"
+    },
+    "aliases": [],
+    "continent": "oceania",
+    "subregion": "Melanezya",
+    "population": 838645,
+    "area": 28896,
+    "gdpPerCapita": 2086
+  },
+  {
+    "code": "sc",
+    "names": {
+      "tr": "Seyşeller",
+      "en": "Seychelles"
+    },
+    "aliases": [
+      "Seyşeller Cumhuriyeti",
+      "Republic of Seychelles"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "population": 122730,
+    "area": 452,
+    "gdpPerCapita": 19449
+  },
+  {
+    "code": "sd",
+    "names": {
+      "tr": "Sudan",
+      "en": "Sudan"
+    },
+    "aliases": [
+      "Sudan Cumhuriyeti",
+      "Republic of the Sudan"
+    ],
+    "continent": "africa",
+    "subregion": "Kuzey Afrika",
+    "population": 51662147,
+    "area": 1886068,
+    "gdpPerCapita": 1165
+  },
+  {
+    "code": "se",
+    "names": {
+      "tr": "İsveç",
+      "en": "Sweden"
+    },
+    "aliases": [
+      "İsveç Krallığı",
+      "Kingdom of Sweden"
+    ],
+    "continent": "europe",
+    "subregion": "Kuzey Avrupa",
+    "population": 10596620,
+    "area": 450295,
+    "gdpPerCapita": 63133
+  },
+  {
+    "code": "sg",
+    "names": {
+      "tr": "Singapur",
+      "en": "Singapore"
+    },
+    "aliases": [
+      "Singapur Cumhuriyeti",
+      "Republic of Singapore"
+    ],
+    "continent": "asia",
+    "subregion": "Güneydoğu Asya",
+    "population": 6111175,
+    "area": 734,
+    "gdpPerCapita": 98814
+  },
+  {
+    "code": "si",
+    "names": {
+      "tr": "Slovenya",
+      "en": "Slovenia"
+    },
+    "aliases": [
+      "Slovenya Cumhuriyeti",
+      "Republic of Slovenia"
+    ],
+    "continent": "europe",
+    "subregion": "Orta Avrupa",
+    "population": 2130986,
+    "area": 20273,
+    "gdpPerCapita": 37376
+  },
+  {
+    "code": "sk",
+    "names": {
+      "tr": "Slovakya",
+      "en": "Slovakia"
+    },
+    "aliases": [
+      "Slovak Cumhuriyeti",
+      "Slovak Republic"
+    ],
+    "continent": "europe",
+    "subregion": "Orta Avrupa",
+    "population": 5413813,
+    "area": 49037,
+    "gdpPerCapita": 28544
+  },
+  {
+    "code": "sl",
+    "names": {
+      "tr": "Sierra Leone",
+      "en": "Sierra Leone"
+    },
+    "aliases": [
+      "Sierra Leone Cumhuriyeti",
+      "Republic of Sierra Leone"
+    ],
+    "continent": "africa",
+    "subregion": "Batı Afrika",
+    "population": 8819794,
+    "area": 71740,
+    "gdpPerCapita": 846
+  },
+  {
+    "code": "sm",
+    "names": {
+      "tr": "San Marino",
+      "en": "San Marino"
+    },
+    "aliases": [
+      "San Marino Cumhuriyeti",
+      "Most Serene Republic of San Marino"
+    ],
+    "continent": "europe",
+    "subregion": "Güney Avrupa",
+    "population": 34109,
+    "area": 61,
+    "gdpPerCapita": 59871
+  },
+  {
+    "code": "sn",
+    "names": {
+      "tr": "Senegal",
+      "en": "Senegal"
+    },
+    "aliases": [
+      "Senegal Cumhuriyeti",
+      "Republic of Senegal"
+    ],
+    "continent": "africa",
+    "subregion": "Batı Afrika",
+    "population": 18931966,
+    "area": 196722,
+    "gdpPerCapita": 1955
+  },
+  {
+    "code": "so",
+    "names": {
+      "tr": "Somali",
+      "en": "Somalia"
+    },
+    "aliases": [
+      "Somali Federal Cumhuriyeti",
+      "Federal Republic of Somalia"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "population": 19654739,
+    "area": 637657,
+    "gdpPerCapita": 661
+  },
+  {
+    "code": "sr",
+    "names": {
+      "tr": "Surinam",
+      "en": "Suriname"
+    },
+    "aliases": [
+      "Surinam Cumhuriyeti",
+      "Republic of Suriname"
+    ],
+    "continent": "south_america",
+    "subregion": "Güney Amerika",
+    "population": 639850,
+    "area": 163820,
+    "gdpPerCapita": 7070
+  },
+  {
+    "code": "ss",
+    "names": {
+      "tr": "Güney Sudan",
+      "en": "South Sudan"
+    },
+    "aliases": [
+      "Güney Sudan Cumhuriyeti",
+      "Republic of South Sudan"
+    ],
+    "continent": "africa",
+    "subregion": "Orta Afrika",
+    "population": 12188788,
+    "area": 619745,
+    "gdpPerCapita": 1080
+  },
+  {
+    "code": "st",
+    "names": {
+      "tr": "São Tomé ve Príncipe",
+      "en": "São Tomé and Príncipe"
+    },
+    "aliases": [
+      "São Tomé ve Príncipe Demokratik Cumhuriyeti",
+      "Democratic Republic of São Tomé and Príncipe",
+      "Sao Tome ve Principe"
+    ],
+    "continent": "africa",
+    "subregion": "Orta Afrika",
+    "population": 240254,
+    "area": 964,
+    "gdpPerCapita": 4084
+  },
+  {
+    "code": "sv",
+    "names": {
+      "tr": "El Salvador",
+      "en": "El Salvador"
+    },
+    "aliases": [
+      "El Salvador Cumhuriyeti",
+      "Republic of El Salvador"
+    ],
+    "continent": "north_america",
+    "subregion": "Orta Amerika",
+    "population": 6365503,
+    "area": 21041,
+    "gdpPerCapita": 5767
+  },
+  {
+    "code": "sy",
+    "names": {
+      "tr": "Suriye",
+      "en": "Syria"
+    },
+    "aliases": [
+      "Suriye Arap Cumhuriyeti",
+      "Syrian Arab Republic"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "population": 25620427,
+    "area": 185180,
+    "gdpPerCapita": 1057
+  },
+  {
+    "code": "sz",
+    "names": {
+      "tr": "Esvatini",
+      "en": "Eswatini"
+    },
+    "aliases": [
+      "Esvatini Krallığı",
+      "Kingdom of Eswatini",
+      "Svaziland"
+    ],
+    "continent": "africa",
+    "subregion": "Güney Afrika",
+    "population": 1256174,
+    "area": 17364,
+    "gdpPerCapita": 4108
+  },
+  {
+    "code": "td",
+    "names": {
+      "tr": "Çad",
+      "en": "Chad"
+    },
+    "aliases": [
+      "çad Cumhuriyeti",
+      "Republic of Chad"
+    ],
+    "continent": "africa",
+    "subregion": "Orta Afrika",
+    "population": 21003705,
+    "area": 1284000,
+    "gdpPerCapita": 1022
+  },
+  {
+    "code": "tg",
+    "names": {
+      "tr": "Togo",
+      "en": "Togo"
+    },
+    "aliases": [
+      "Togo Cumhuriyeti",
+      "Togolese Republic"
+    ],
+    "continent": "africa",
+    "subregion": "Batı Afrika",
+    "population": 8591626,
+    "area": 56785,
+    "gdpPerCapita": 1384
+  },
+  {
+    "code": "th",
+    "names": {
+      "tr": "Tayland",
+      "en": "Thailand"
+    },
+    "aliases": [
+      "Tayland Krallığı",
+      "Kingdom of Thailand"
+    ],
+    "continent": "asia",
+    "subregion": "Güneydoğu Asya",
+    "population": 71619863,
+    "area": 513120,
+    "gdpPerCapita": 8057
+  },
+  {
+    "code": "tj",
+    "names": {
+      "tr": "Tacikistan",
+      "en": "Tajikistan"
+    },
+    "aliases": [
+      "Tacikistan Cumhuriyeti",
+      "Republic of Tajikistan"
+    ],
+    "continent": "asia",
+    "subregion": "Orta Asya",
+    "population": 10786734,
+    "area": 143100,
+    "gdpPerCapita": 1637
+  },
+  {
+    "code": "tl",
+    "names": {
+      "tr": "Doğu Timor",
+      "en": "Timor-Leste"
+    },
+    "aliases": [
+      "Doğu Timor Demokratik Cumhuriyeti",
+      "Democratic Republic of Timor-Leste",
+      "Timor-Leste"
+    ],
+    "continent": "asia",
+    "subregion": "Güneydoğu Asya",
+    "population": 1418517,
+    "area": 14874,
+    "gdpPerCapita": 1341
+  },
+  {
+    "code": "tm",
+    "names": {
+      "tr": "Türkmenistan",
+      "en": "Turkmenistan"
+    },
+    "aliases": [],
+    "continent": "asia",
+    "subregion": "Orta Asya",
+    "population": 7618847,
+    "area": 488100,
+    "gdpPerCapita": 6540
+  },
+  {
+    "code": "tn",
+    "names": {
+      "tr": "Tunus",
+      "en": "Tunisia"
+    },
+    "aliases": [
+      "Tunus Cumhuriyeti",
+      "Tunisian Republic"
+    ],
+    "continent": "africa",
+    "subregion": "Kuzey Afrika",
+    "population": 12348573,
+    "area": 163610,
+    "gdpPerCapita": 4657
+  },
+  {
+    "code": "to",
+    "names": {
+      "tr": "Tonga",
+      "en": "Tonga"
+    },
+    "aliases": [
+      "Tonga Krallığı",
+      "Kingdom of Tonga"
+    ],
+    "continent": "oceania",
+    "subregion": "Polinezya",
+    "population": 103742,
+    "area": 747,
+    "gdpPerCapita": 6547
+  },
+  {
+    "code": "tr",
+    "names": {
+      "tr": "Türkiye",
+      "en": "Türkiye"
+    },
+    "aliases": [
+      "Türkiye Cumhuriyeti",
+      "Republic of Türkiye",
+      "Turkiye",
+      "Turkey"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "population": 85878556,
+    "area": 783562,
+    "gdpPerCapita": 18599
+  },
+  {
+    "code": "tt",
+    "names": {
+      "tr": "Trinidad ve Tobago",
+      "en": "Trinidad and Tobago"
+    },
+    "aliases": [
+      "Trinidad ve Tobago Cumhuriyeti",
+      "Republic of Trinidad and Tobago"
+    ],
+    "continent": "north_america",
+    "subregion": "Karayipler",
+    "population": 1367764,
+    "area": 5130,
+    "gdpPerCapita": 18967
+  },
+  {
+    "code": "tv",
+    "names": {
+      "tr": "Tuvalu",
+      "en": "Tuvalu"
+    },
+    "aliases": [],
+    "continent": "oceania",
+    "subregion": "Polinezya",
+    "population": 9492,
+    "area": 26,
+    "gdpPerCapita": 6041
+  },
+  {
+    "code": "tz",
+    "names": {
+      "tr": "Tanzanya",
+      "en": "Tanzania"
+    },
+    "aliases": [
+      "Tanzanya Birleşik Cumhuriyeti",
+      "United Republic of Tanzania"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "population": 70545865,
+    "area": 945087,
+    "gdpPerCapita": 1319
+  },
+  {
+    "code": "ua",
+    "names": {
+      "tr": "Ukrayna",
+      "en": "Ukraine"
+    },
+    "aliases": [],
+    "continent": "europe",
+    "subregion": "Doğu Avrupa",
+    "population": 38980376,
+    "area": 603500,
+    "gdpPerCapita": 5866
+  },
+  {
+    "code": "ug",
+    "names": {
+      "tr": "Uganda",
+      "en": "Uganda"
+    },
+    "aliases": [
+      "Uganda Cumhuriyeti",
+      "Republic of Uganda"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "population": 51384894,
+    "area": 241550,
+    "gdpPerCapita": 1206
+  },
+  {
+    "code": "us",
+    "names": {
+      "tr": "Amerika Birleşik Devletleri",
+      "en": "United States"
+    },
+    "aliases": [
+      "United States of America",
+      "ABD",
+      "Amerika",
+      "USA"
+    ],
+    "continent": "north_america",
+    "subregion": "Kuzey Amerika",
+    "population": 341784857,
+    "area": 9372610,
+    "gdpPerCapita": 90027
+  },
+  {
+    "code": "uy",
+    "names": {
+      "tr": "Uruguay",
+      "en": "Uruguay"
+    },
+    "aliases": [
+      "Uruguay Doğu Cumhuriyeti",
+      "Oriental Republic of Uruguay"
+    ],
+    "continent": "south_america",
+    "subregion": "Güney Amerika",
+    "population": 3384688,
+    "area": 181034,
+    "gdpPerCapita": 25216
+  },
+  {
+    "code": "uz",
+    "names": {
+      "tr": "Özbekistan",
+      "en": "Uzbekistan"
+    },
+    "aliases": [
+      "özbekistan Cumhuriyeti",
+      "Republic of Uzbekistan"
+    ],
+    "continent": "asia",
+    "subregion": "Orta Asya",
+    "population": 37053428,
+    "area": 447400,
+    "gdpPerCapita": 3968
+  },
+  {
+    "code": "va",
+    "names": {
+      "tr": "Vatikan",
+      "en": "Vatican City"
+    },
+    "aliases": [
+      "Vatikan şehir Devleti",
+      "Vatican City State",
+      "Vatikan Şehri"
+    ],
+    "continent": "europe",
+    "subregion": "Güney Avrupa",
+    "population": 800,
+    "area": 0.49,
+    "gdpPerCapita": 21000
+  },
+  {
+    "code": "vc",
+    "names": {
+      "tr": "Saint Vincent ve Grenadinler",
+      "en": "Saint Vincent and the Grenadines"
+    },
+    "aliases": [
+      "St. Vincent"
+    ],
+    "continent": "north_america",
+    "subregion": "Karayipler",
+    "population": 99924,
+    "area": 389,
+    "gdpPerCapita": 12562
+  },
+  {
+    "code": "ve",
+    "names": {
+      "tr": "Venezuela",
+      "en": "Venezuela"
+    },
+    "aliases": [
+      "Bolivarcı Venezuela Cumhuriyeti",
+      "Bolivarian Republic of Venezuela"
+    ],
+    "continent": "south_america",
+    "subregion": "Güney Amerika",
+    "population": 28516896,
+    "area": 916445,
+    "gdpPerCapita": 3495
+  },
+  {
+    "code": "vn",
+    "names": {
+      "tr": "Vietnam",
+      "en": "Vietnam"
+    },
+    "aliases": [
+      "Vietnam Sosyalist Cumhuriyeti",
+      "Socialist Republic of Vietnam"
+    ],
+    "continent": "asia",
+    "subregion": "Güneydoğu Asya",
+    "population": 101598527,
+    "area": 331212,
+    "gdpPerCapita": 5066
+  },
+  {
+    "code": "vu",
+    "names": {
+      "tr": "Vanuatu",
+      "en": "Vanuatu"
+    },
+    "aliases": [
+      "Vanuatu Cumhuriyeti",
+      "Republic of Vanuatu"
+    ],
+    "continent": "oceania",
+    "subregion": "Melanezya",
+    "population": 335169,
+    "area": 12189,
+    "gdpPerCapita": 4039
+  },
+  {
+    "code": "ws",
+    "names": {
+      "tr": "Samoa",
+      "en": "Samoa"
+    },
+    "aliases": [
+      "Bağımsız Samoa Devleti",
+      "Independent State of Samoa",
+      "Batı Samoa"
+    ],
+    "continent": "oceania",
+    "subregion": "Polinezya",
+    "population": 219306,
+    "area": 2842,
+    "gdpPerCapita": 5873
+  },
+  {
+    "code": "ye",
+    "names": {
+      "tr": "Yemen",
+      "en": "Yemen"
+    },
+    "aliases": [
+      "Yemen Cumhuriyeti",
+      "Republic of Yemen"
+    ],
+    "continent": "asia",
+    "subregion": "Batı Asya ve Orta Doğu",
+    "population": 41773878,
+    "area": 527968,
+    "gdpPerCapita": 634
+  },
+  {
+    "code": "za",
+    "names": {
+      "tr": "Güney Afrika",
+      "en": "South Africa"
+    },
+    "aliases": [
+      "Güney Afrika Cumhuriyeti",
+      "Republic of South Africa"
+    ],
+    "continent": "africa",
+    "subregion": "Güney Afrika",
+    "population": 64747319,
+    "area": 1221037,
+    "gdpPerCapita": 6598
+  },
+  {
+    "code": "zm",
+    "names": {
+      "tr": "Zambiya",
+      "en": "Zambia"
+    },
+    "aliases": [
+      "Zambiya Cumhuriyeti",
+      "Republic of Zambia"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "population": 21913874,
+    "area": 752612,
+    "gdpPerCapita": 1318
+  },
+  {
+    "code": "zw",
+    "names": {
+      "tr": "Zimbabve",
+      "en": "Zimbabwe"
+    },
+    "aliases": [
+      "Zimbabve Cumhuriyeti",
+      "Republic of Zimbabwe"
+    ],
+    "continent": "africa",
+    "subregion": "Doğu Afrika",
+    "population": 16950795,
+    "area": 390757,
+    "gdpPerCapita": 3021
+  }
+]

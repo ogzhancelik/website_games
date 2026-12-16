@@ -1,36 +1,40 @@
 import type { Flag } from './types';
 
-export interface TargetProvider {
+export interface CodedEntity {
+  code: string;
+}
+
+export interface TargetProvider<T extends CodedEntity = Flag> {
   /**
-   * Selects a target flag for a new round.
+   * Selects a target entity for a new round.
    * Currently implemented locally via random selection for testing;
    * can be swapped with an async backend endpoint (`ApiTargetProvider`) later without touching UI code.
    */
-  getNextTarget(flags: Flag[], options?: { excludeCode?: string; forcedCode?: string }): Promise<Flag>;
+  getNextTarget(items: T[], options?: { excludeCode?: string; forcedCode?: string }): Promise<T>;
 }
 
-export class RandomLocalTargetProvider implements TargetProvider {
+export class RandomLocalTargetProvider<T extends CodedEntity = Flag> implements TargetProvider<T> {
   async getNextTarget(
-    flags: Flag[],
+    items: T[],
     options?: { excludeCode?: string; forcedCode?: string },
-  ): Promise<Flag> {
-    if (flags.length === 0) {
-      throw new Error('Flag list is empty');
+  ): Promise<T> {
+    if (items.length === 0) {
+      throw new Error('Target list is empty');
     }
 
     if (options?.forcedCode) {
-      const found = flags.find((f) => f.code === options.forcedCode?.toLowerCase());
+      const found = items.find((item) => item.code === options.forcedCode?.toLowerCase());
       if (found) return found;
     }
 
     const pool =
-      options?.excludeCode && flags.length > 1
-        ? flags.filter((f) => f.code !== options.excludeCode)
-        : flags;
+      options?.excludeCode && items.length > 1
+        ? items.filter((item) => item.code !== options.excludeCode)
+        : items;
 
     const index = Math.floor(Math.random() * pool.length);
     return pool[index];
   }
 }
 
-export const defaultTargetProvider: TargetProvider = new RandomLocalTargetProvider();
+export const defaultTargetProvider: TargetProvider<Flag> = new RandomLocalTargetProvider<Flag>();
