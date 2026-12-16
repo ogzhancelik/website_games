@@ -17,7 +17,9 @@ export function ChainInput() {
   const [activeIndex, setActiveIndex] = useState(0);
   const containerRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
+  const listRef = useRef<HTMLUListElement>(null);
   const skipNextFocusOpenRef = useRef(false);
+  const keyboardNavRef = useRef(false);
 
   const currentFlag = steps.length > 0 ? steps[steps.length - 1].flag : start;
 
@@ -38,6 +40,22 @@ export function ChainInput() {
   useEffect(() => {
     setActiveIndex(0);
   }, [query]);
+
+  useEffect(() => {
+    if (!open || !keyboardNavRef.current) return;
+    keyboardNavRef.current = false;
+    const list = listRef.current;
+    const item = list?.children[activeIndex] as HTMLElement | undefined;
+    if (!list || !item) return;
+
+    const itemTop = item.offsetTop;
+    const itemBottom = itemTop + item.offsetHeight;
+    if (itemTop < list.scrollTop) {
+      list.scrollTop = itemTop;
+    } else if (itemBottom > list.scrollTop + list.clientHeight) {
+      list.scrollTop = itemBottom - list.clientHeight;
+    }
+  }, [activeIndex, open]);
 
   useEffect(() => {
     function handleOutside(e: MouseEvent) {
@@ -131,10 +149,12 @@ export function ChainInput() {
             onKeyDown={(e) => {
               if (e.key === 'ArrowDown') {
                 e.preventDefault();
+                keyboardNavRef.current = true;
                 setOpen(true);
                 setActiveIndex((prev) => (results.length ? (prev + 1) % results.length : 0));
               } else if (e.key === 'ArrowUp') {
                 e.preventDefault();
+                keyboardNavRef.current = true;
                 setOpen(true);
                 setActiveIndex((prev) =>
                   results.length ? (prev - 1 + results.length) % results.length : 0,
@@ -182,7 +202,10 @@ export function ChainInput() {
       )}
 
       {open && results.length > 0 && (
-        <ul className="absolute left-0 right-0 mt-1 bg-[#fffdf9] border border-[#cfc3ac] rounded-2xl shadow-xl overflow-hidden z-40 max-h-80 overflow-y-auto">
+        <ul
+          ref={listRef}
+          className="absolute left-0 right-0 mt-1 bg-[#fffdf9] border border-[#cfc3ac] rounded-2xl shadow-xl overflow-hidden z-40 max-h-80 overflow-y-auto"
+        >
           {results.map((flag, idx) => {
             const active = idx === activeIndex;
             const isTarget = flag.code === target.code;
