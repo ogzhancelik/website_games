@@ -13,13 +13,12 @@
     "binding": "ASSETS",
     "not_found_handling": "single-page-application",
     "run_worker_first": ["/api/*"]
-  }
-  // Optional D1 database binding (uncomment after running: npx wrangler d1 create flagsle-db)
-  // "d1_databases": [
-  //   {
-  //     "binding": "DB",
-  //     "database_name": "flagsle-db",
-  //     "database_id": "<YOUR_D1_DATABASE_ID>"
-  //   }
-  // ]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "flagsle-db",
+      "database_id": "6c1b6d1b-056d-4180-9904-49f38c22e6b8"
+    }
+  ]
 }
