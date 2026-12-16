@@ -135,9 +135,6 @@ export function Navbar({ onOpenHelp }: NavbarProps) {
               <span className="font-display text-lg sm:text-xl font-bold tracking-tight text-[#22201d] truncate">
                 {t('app.brand')}
               </span>
-              <span className="hidden sm:inline-block ml-2 text-[11px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-full bg-[#ede5d5] text-[#6b6359] shrink-0">
-                {t('app.betaBadge')}
-              </span>
             </div>
           </Link>
 

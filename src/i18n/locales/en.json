@@ -539,7 +539,7 @@
       "closeLower": "Close · Lower"
     },
     "input": {
-      "placeholder": "Type a country name (e.g. Turkey, Japan, Norway)...",
+      "placeholder": "Type a country name...",
       "guessCounter": "Guess {{current}} / {{max}}",
       "noResults": "No matching country found."
     },

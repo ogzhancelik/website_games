@@ -539,7 +539,7 @@
       "closeLower": "Cerca · Menor"
     },
     "input": {
-      "placeholder": "Escribe un país (ej. España, Japón, Noruega)...",
+      "placeholder": "Escribe un país...",
       "guessCounter": "Intento {{current}} / {{max}}",
       "noResults": "No se encontró ningún país."
     },
