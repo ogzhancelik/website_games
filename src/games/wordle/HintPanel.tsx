@@ -51,7 +51,7 @@ export function HintPanel() {
   }, [hints, showAllLayouts]);
 
   return (
-    <section className="grid grid-cols-1 lg:grid-cols-3 gap-3 sm:gap-4 items-start">
+    <section className="grid grid-cols-1 gap-3 sm:gap-4 items-start">
       {/* 1. Colors */}
       <div className="bg-[#fffdf9] border border-[#dfd5c2] rounded-2xl p-3.5 sm:p-4 shadow-2xs">
         <button

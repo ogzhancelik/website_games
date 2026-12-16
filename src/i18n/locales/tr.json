@@ -17,9 +17,9 @@
     "betaBadge": "Test Sürümü"
   },
   "nav": {
-    "game1": "1. Oyun: Bayrak Wordle",
-    "game2": "2. Oyun: Bayrak Zinciri",
-    "game3": "3. Oyun: Ülke Wordle",
+    "game1": "Flagsle",
+    "game2": "Bayrak Zinciri",
+    "game3": "Ülke Wordle",
     "game1Short": "Bayrak",
     "game2Short": "Zincir",
     "game3Short": "Ülke",
@@ -34,7 +34,10 @@
     "showSolution": "Çözümü Gör",
     "showSolutionTitle": "Örnek en kısa yolu göster",
     "newGame": "Yeni Oyun",
-    "newShort": "Yeni"
+    "newShort": "Yeni",
+    "games": "Oyunlar",
+    "menuOpen": "Oyun menüsünü aç",
+    "menuClose": "Oyun menüsünü kapat"
   },
   "categories": {
     "region": {

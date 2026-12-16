@@ -4,8 +4,10 @@ import {
   Flag as FlagIcon,
   Globe,
   HelpCircle,
+  Menu,
   RotateCcw,
   SlidersHorizontal,
+  X,
 } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
@@ -92,6 +94,20 @@ export function Navbar({ onOpenHelp }: NavbarProps) {
   const isGame2 = location.pathname === '/oyun2';
   const isGame3 = location.pathname === '/oyun3';
   const isReview = location.pathname === '/review';
+  const [mobileDrawerOpen, setMobileDrawerOpen] = useState(false);
+
+  useEffect(() => {
+    setMobileDrawerOpen(false);
+  }, [location.pathname]);
+
+  useEffect(() => {
+    if (!mobileDrawerOpen) return;
+    function handleKeyDown(e: KeyboardEvent) {
+      if (e.key === 'Escape') setMobileDrawerOpen(false);
+    }
+    document.addEventListener('keydown', handleKeyDown);
+    return () => document.removeEventListener('keydown', handleKeyDown);
+  }, [mobileDrawerOpen]);
 
   const wordle = useWordleStore();
   const chain = useChainStore();
@@ -124,10 +140,22 @@ export function Navbar({ onOpenHelp }: NavbarProps) {
         : null;
 
   return (
-    <header className="border-b border-[#dfd5c2] bg-[#fbf7ef]/90 backdrop-blur-sm sticky top-0 z-30">
-      <div className="max-w-[1360px] mx-auto px-3 sm:px-6 h-14 sm:h-16 flex items-center justify-between gap-2 sm:gap-4">
-        <div className="flex items-center gap-3 sm:gap-6 min-w-0">
-          <Link to="/" className="flex items-center gap-2 sm:gap-2.5 group min-w-0">
+    <>
+      <header className="border-b border-[#dfd5c2] bg-[#fbf7ef]/90 backdrop-blur-sm sticky top-0 z-30">
+        <div className="max-w-[1360px] mx-auto px-3 sm:px-6 h-14 sm:h-16 flex items-center justify-between gap-2 sm:gap-4">
+          <div className="flex items-center gap-2 sm:gap-6 min-w-0">
+            <button
+              type="button"
+              onClick={() => setMobileDrawerOpen((prev) => !prev)}
+              aria-label={mobileDrawerOpen ? t('nav.menuClose') : t('nav.menuOpen')}
+              aria-expanded={mobileDrawerOpen}
+              aria-controls="mobile-game-drawer"
+              className="md:hidden p-2 rounded-xl bg-[#fffdf9] hover:bg-[#ede5d5] border border-[#dfd5c2] text-[#22201d] flex items-center justify-center transition-colors cursor-pointer shrink-0"
+            >
+              {mobileDrawerOpen ? <X className="w-4 h-4" /> : <Menu className="w-4 h-4" />}
+            </button>
+
+            <Link to="/" className="flex items-center gap-2 sm:gap-2.5 group min-w-0">
             <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-[#22201d] text-[#fffdf9] flex items-center justify-center shadow-sm group-hover:bg-[#2d7a4d] transition-colors shrink-0">
               <FlagIcon className="w-4 h-4" />
             </div>
@@ -229,41 +257,81 @@ export function Navbar({ onOpenHelp }: NavbarProps) {
         </div>
       </div>
 
-      {/* Mobile Game Switcher */}
-      <div className="md:hidden border-t border-[#e8dfd0] px-3 py-1.5 bg-[#f6f1e7]/80">
-        <nav className="grid grid-cols-3 gap-1 bg-[#ede5d5]/80 p-1 rounded-xl border border-[#dfd5c2]">
-          <Link
-            to="/"
-            className={`py-1.5 rounded-lg text-xs font-bold text-center transition-all ${
-              isWordle
-                ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
-                : 'text-[#6b6359] hover:text-[#22201d]'
-            }`}
+        {/* Mobile Game Drawer */}
+        {mobileDrawerOpen && (
+          <div
+            id="mobile-game-drawer"
+            className="md:hidden absolute left-0 right-0 top-full border-b border-[#dfd5c2] bg-[#fbf7ef] shadow-lg px-3 py-3"
           >
-            1. {t('nav.game1Short')}
-          </Link>
-          <Link
-            to="/oyun2"
-            className={`py-1.5 rounded-lg text-xs font-bold text-center transition-all ${
-              isGame2
-                ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
-                : 'text-[#6b6359] hover:text-[#22201d]'
-            }`}
-          >
-            2. {t('nav.game2Short')}
-          </Link>
-          <Link
-            to="/oyun3"
-            className={`py-1.5 rounded-lg text-xs font-bold text-center transition-all ${
-              isGame3
-                ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
-                : 'text-[#6b6359] hover:text-[#22201d]'
-            }`}
-          >
-            3. {t('nav.game3Short')}
-          </Link>
-        </nav>
-      </div>
-    </header>
+            <div className="text-[11px] font-bold uppercase tracking-wider text-[#8a8073] px-2 pb-1.5">
+              {t('nav.games')}
+            </div>
+            <nav className="flex flex-col gap-1 bg-[#ede5d5]/70 p-1.5 rounded-xl border border-[#dfd5c2]">
+              <Link
+                to="/"
+                onClick={() => setMobileDrawerOpen(false)}
+                className={`px-3 py-2.5 rounded-lg text-sm font-semibold transition-all flex items-center justify-between ${
+                  isWordle
+                    ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
+                    : 'text-[#6b6359] hover:text-[#22201d]'
+                }`}
+              >
+                <span>{t('nav.game1')}</span>
+                {isWordle && <Check className="w-4 h-4 text-[#2d7a4d] shrink-0" />}
+              </Link>
+              <Link
+                to="/oyun2"
+                onClick={() => setMobileDrawerOpen(false)}
+                className={`px-3 py-2.5 rounded-lg text-sm font-semibold transition-all flex items-center justify-between ${
+                  isGame2
+                    ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
+                    : 'text-[#6b6359] hover:text-[#22201d]'
+                }`}
+              >
+                <span>{t('nav.game2')}</span>
+                {isGame2 && <Check className="w-4 h-4 text-[#2d7a4d] shrink-0" />}
+              </Link>
+              <Link
+                to="/oyun3"
+                onClick={() => setMobileDrawerOpen(false)}
+                className={`px-3 py-2.5 rounded-lg text-sm font-semibold transition-all flex items-center justify-between ${
+                  isGame3
+                    ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
+                    : 'text-[#6b6359] hover:text-[#22201d]'
+                }`}
+              >
+                <span>{t('nav.game3')}</span>
+                {isGame3 && <Check className="w-4 h-4 text-[#2d7a4d] shrink-0" />}
+              </Link>
+              {import.meta.env.DEV && (
+                <Link
+                  to="/review"
+                  onClick={() => setMobileDrawerOpen(false)}
+                  className={`px-3 py-2.5 rounded-lg text-sm font-semibold transition-all flex items-center justify-between ${
+                    isReview
+                      ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
+                      : 'text-[#6b6359] hover:text-[#22201d]'
+                  }`}
+                >
+                  <span className="flex items-center gap-1.5">
+                    <SlidersHorizontal className="w-3.5 h-3.5" />
+                    {t('nav.review', { count: ALL_FLAGS.length })}
+                  </span>
+                  {isReview && <Check className="w-4 h-4 text-[#2d7a4d] shrink-0" />}
+                </Link>
+              )}
+            </nav>
+          </div>
+        )}
+      </header>
+
+      {mobileDrawerOpen && (
+        <div
+          className="md:hidden fixed inset-0 bg-[#22201d]/25 backdrop-blur-[1px] z-20"
+          onClick={() => setMobileDrawerOpen(false)}
+          aria-hidden="true"
+        />
+      )}
+    </>
   );
 }

@@ -116,7 +116,7 @@ export function FlagReferenceDrawer() {
             </div>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-2 sm:gap-2.5 max-h-[420px] sm:max-h-[520px] overflow-y-auto pr-0.5 sm:pr-1">
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-3 xl:grid-cols-4 gap-2 sm:gap-2.5 max-h-[420px] sm:max-h-[520px] lg:max-h-[620px] overflow-y-auto pr-0.5 sm:pr-1">
             {filtered.map((flag) => {
               const tried = guessedCodes.has(flag.code);
               const name = getCountryName(flag.code);

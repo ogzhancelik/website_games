@@ -17,9 +17,9 @@
     "betaBadge": "Versión Beta"
   },
   "nav": {
-    "game1": "Juego 1: Wordle de Banderas",
-    "game2": "Juego 2: Cadena de Banderas",
-    "game3": "Juego 3: Wordle de Países",
+    "game1": "Flagsle",
+    "game2": "Cadena de Banderas",
+    "game3": "Wordle de Países",
     "game1Short": "Banderas",
     "game2Short": "Cadena",
     "game3Short": "Países",
@@ -34,7 +34,10 @@
     "showSolution": "Ver Solución",
     "showSolutionTitle": "Mostrar un ejemplo del camino más corto",
     "newGame": "Nuevo Juego",
-    "newShort": "Nuevo"
+    "newShort": "Nuevo",
+    "games": "Juegos",
+    "menuOpen": "Abrir menú de juegos",
+    "menuClose": "Cerrar menú de juegos"
   },
   "categories": {
     "region": {

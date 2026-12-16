@@ -17,9 +17,9 @@
     "betaBadge": "Beta"
   },
   "nav": {
-    "game1": "Game 1: Flag Wordle",
-    "game2": "Game 2: Flag Chain",
-    "game3": "Game 3: Country Wordle",
+    "game1": "Flagsle",
+    "game2": "Flag Chain",
+    "game3": "Country Wordle",
     "game1Short": "Flag",
     "game2Short": "Chain",
     "game3Short": "Country",
@@ -34,7 +34,10 @@
     "showSolution": "Show Solution",
     "showSolutionTitle": "Show an example shortest path",
     "newGame": "New Game",
-    "newShort": "New"
+    "newShort": "New",
+    "games": "Games",
+    "menuOpen": "Open games menu",
+    "menuClose": "Close games menu"
   },
   "categories": {
     "region": {

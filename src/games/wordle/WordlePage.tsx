@@ -10,8 +10,10 @@ export function WordlePage() {
       <ResultBanner />
       <GuessInput />
       <ComparisonBoard />
-      <HintPanel />
-      <FlagReferenceDrawer />
+      <div className="grid grid-cols-1 lg:grid-cols-[380px_minmax(0,1fr)] xl:grid-cols-[420px_minmax(0,1fr)] gap-3.5 sm:gap-5 items-start">
+        <HintPanel />
+        <FlagReferenceDrawer />
+      </div>
     </main>
   );
 }
