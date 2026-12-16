@@ -5148,8 +5148,9 @@
     "image": "/flags/za.svg",
     "reviewed": false,
     "layouts": [
-      "other",
-      "hoist_triangle"
+      "horizontal_bands",
+      "hoist_triangle",
+      "other"
     ]
   },
   {
