@@ -1,10 +1,12 @@
-import { CATEGORY_REGISTRY, type CategoryDefinition } from './categories';
+import type { Locale } from '../i18n';
+import { getCategoryRegistry, type CategoryDefinition } from './categories';
 import { ACTIVE_CATEGORY_IDS } from './config';
 import type { Flag, GuessRecord } from './types';
 
-export function getActiveCategories(): CategoryDefinition[] {
+export function getActiveCategories(locale: Locale = 'tr'): CategoryDefinition[] {
+  const registry = getCategoryRegistry(locale);
   return ACTIVE_CATEGORY_IDS.map((id) => {
-    const cat = CATEGORY_REGISTRY[id];
+    const cat = registry[id];
     if (!cat) {
       throw new Error(`Unknown category id: ${id}`);
     }
@@ -15,9 +17,11 @@ export function getActiveCategories(): CategoryDefinition[] {
 export function evaluateGuess(
   guess: Flag,
   target: Flag,
-  categories: CategoryDefinition[] = getActiveCategories(),
+  categories?: CategoryDefinition[],
+  locale: Locale = 'tr',
 ): GuessRecord {
-  const cells = categories.map((cat) => cat.compare(guess, target));
+  const activeCategories = categories ?? getActiveCategories(locale);
+  const cells = activeCategories.map((cat) => cat.compare(guess, target, locale));
   const allAttributesMatch = cells.every((c) => c.verdict === 'match');
   return {
     flag: guess,

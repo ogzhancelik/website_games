@@ -1,4 +1,6 @@
 import { X } from 'lucide-react';
+import { MAX_GUESSES } from '../../core/config';
+import { useI18n } from '../../i18n';
 
 interface HelpModalProps {
   open: boolean;
@@ -6,6 +8,8 @@ interface HelpModalProps {
 }
 
 export function HelpModal({ open, onClose }: HelpModalProps) {
+  const { t } = useI18n();
+
   if (!open) return null;
 
   return (
@@ -19,12 +23,12 @@ export function HelpModal({ open, onClose }: HelpModalProps) {
       >
         <div className="flex items-center justify-between border-b border-[#ece4d4] pb-3">
           <h2 className="font-display text-lg sm:text-xl font-bold text-[#22201d]">
-            Nasıl Oynanır? (Kurallar)
+            {t('wordle.help.title')}
           </h2>
           <button
             type="button"
             onClick={onClose}
-            aria-label="Kapat"
+            aria-label={t('wordle.help.closeAria')}
             className="p-1.5 rounded-lg hover:bg-[#ede5d5] text-[#6b6359] cursor-pointer"
           >
             <X className="w-5 h-5" />
@@ -32,43 +36,52 @@ export function HelpModal({ open, onClose }: HelpModalProps) {
         </div>
 
         <p className="text-sm text-[#4f4940] leading-relaxed">
-          Gizli ülke bayrağını <strong>8 tahminde</strong> bulmaya çalışın. Her tahmininizden sonra
-          6 sütunun rengi hedefe ne kadar yaklaştığınızı gösterir:
+          {t('wordle.help.introPrefix')}
+          <strong>{t('wordle.help.introStrong', { max: MAX_GUESSES })}</strong>
+          {t('wordle.help.introSuffix')}
         </p>
 
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-2.5 text-xs">
           <div className="rounded-xl bg-[#2d7a4d] text-white p-2.5 sm:p-3">
-            <div className="font-bold text-sm mb-0.5">Yeşil</div>
-            Özellik hedef bayrakla birebir aynı.
+            <div className="font-bold text-sm mb-0.5">{t('wordle.help.greenTitle')}</div>
+            {t('wordle.help.greenDesc')}
           </div>
           <div className="rounded-xl bg-[#de9e24] text-[#1f180c] p-2.5 sm:p-3">
-            <div className="font-bold text-sm mb-0.5">Sarı</div>
-            Ortak eleman var (örn. <strong>"2 ortak"</strong>) veya yakın kategori.
+            <div className="font-bold text-sm mb-0.5">{t('wordle.help.yellowTitle')}</div>
+            {t('wordle.help.yellowDescPrefix')}
+            <strong>{t('wordle.help.yellowDescStrong')}</strong>
+            {t('wordle.help.yellowDescSuffix')}
           </div>
           <div className="rounded-xl bg-[#c44932] text-white p-2.5 sm:p-3">
-            <div className="font-bold text-sm mb-0.5">Kırmızı</div>
-            Ortak özellik yok.
+            <div className="font-bold text-sm mb-0.5">{t('wordle.help.redTitle')}</div>
+            {t('wordle.help.redDesc')}
           </div>
           <div className="rounded-xl bg-[#7c766e] text-white p-2.5 sm:p-3">
-            <div className="font-bold text-sm mb-0.5">Gri (Sayılar)</div>
-            Sayı farklı; ok hedef yönünü gösterir.
+            <div className="font-bold text-sm mb-0.5">{t('wordle.help.grayTitle')}</div>
+            {t('wordle.help.grayDesc')}
           </div>
         </div>
 
         <ul className="text-xs text-[#4f4940] space-y-2 bg-[#f6f1e7] border border-[#dfd5c2] rounded-xl p-3.5 sm:p-4">
           <li>
-            <strong>• Arma Tek Parça Kuralı:</strong> Bayrakta devlet arması varsa yalnızca{' '}
-            <em>Arma</em> (1 sembol) olarak kabul edilir; armanın içindeki küçük renkler ve
-            figürler ayrıca sayılmaz.
+            <strong>{t('wordle.help.ruleCoatTitle')}</strong>
+            {t('wordle.help.ruleCoatPrefix')}
+            <em>{t('wordle.help.ruleCoatEm')}</em>
+            {t('wordle.help.ruleCoatSuffix')}
           </li>
           <li>
-            <strong>• Yön Okları (↑ / ↓):</strong> Renk Sayısı ve Sembol Sayısı kutuları doğruysa{' '}
-            <strong>Yeşil</strong>, yanlışsa <strong>Gri</strong> yanar ve ok hedef yönünü gösterir.
+            <strong>{t('wordle.help.ruleArrowsTitle')}</strong>
+            {t('wordle.help.ruleArrowsPrefix')}
+            <strong>{t('wordle.help.ruleArrowsGreen')}</strong>
+            {t('wordle.help.ruleArrowsMid')}
+            <strong>{t('wordle.help.ruleArrowsGray')}</strong>
+            {t('wordle.help.ruleArrowsSuffix')}
           </li>
           <li>
-            <strong>• Biçim Aileleri:</strong> Yatay/dikey şeritlerde şerit sayısı önemsenmez.
-            Yatay, dikey ve çapraz şeritler aynı ailededir (birbirine <strong>Sarı</strong> verir);
-            haç türleri de kendi aralarında sarı verir.
+            <strong>{t('wordle.help.ruleLayoutTitle')}</strong>
+            {t('wordle.help.ruleLayoutPrefix')}
+            <strong>{t('wordle.help.ruleLayoutYellow')}</strong>
+            {t('wordle.help.ruleLayoutSuffix')}
           </li>
         </ul>
       </div>

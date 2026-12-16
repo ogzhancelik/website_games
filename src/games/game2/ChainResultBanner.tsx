@@ -1,9 +1,11 @@
 import { ArrowRight, RotateCcw, Trophy } from 'lucide-react';
 import { getSharedFeatures } from '../../core/flagChain';
+import { useI18n } from '../../i18n';
 import { FeatureBadges } from './FeatureBadges';
 import { useChainStore } from './store';
 
 export function ChainResultBanner() {
+  const { t, getCountryName } = useI18n();
   const { start, target, steps, optimalPath, status, startNewGame } = useChainStore();
 
   if (status === 'playing') return null;
@@ -16,9 +18,7 @@ export function ChainResultBanner() {
   return (
     <section
       className={`max-w-2xl mx-auto w-full rounded-2xl border p-5 shadow-sm animate-tile space-y-4 ${
-        isWon
-          ? 'bg-[#eef7f1] border-[#b7dec5]'
-          : 'bg-[#fbf4eb] border-[#e2c9a6]'
+        isWon ? 'bg-[#eef7f1] border-[#b7dec5]' : 'bg-[#fbf4eb] border-[#e2c9a6]'
       }`}
     >
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
@@ -34,13 +34,17 @@ export function ChainResultBanner() {
             <h2 className="font-display text-xl font-bold text-[#22201d]">
               {isWon
                 ? isOptimal
-                  ? `Mükemmel! ${movesCount} hamlede hedefe ulaştın!`
-                  : `Tebrikler! ${movesCount} hamlede hedefe ulaştın!`
-                : 'Örnek En Kısa Yol'}
+                  ? t('chain.result.perfectTitle', { count: movesCount })
+                  : t('chain.result.wonTitle', { count: movesCount })
+                : t('chain.result.gaveUpTitle')}
             </h2>
             <p className="text-sm text-[#595248] mt-0.5">
-              <strong>{start.names.tr}</strong> → <strong>{target.names.tr}</strong> için en kısa
-              çözüm <strong>{optimalMoves} ara bayrak</strong>.
+              {t('chain.result.shortestSummaryPrefix')}
+              <strong>{getCountryName(start.code)}</strong> →{' '}
+              <strong>{getCountryName(target.code)}</strong>
+              {t('chain.result.shortestSummaryMid')}
+              <strong>{t('chain.result.shortestSummaryStrong', { count: optimalMoves })}</strong>
+              {t('chain.result.shortestSummarySuffix')}
             </p>
           </div>
         </div>
@@ -51,7 +55,7 @@ export function ChainResultBanner() {
           className="px-4 py-2.5 rounded-xl bg-[#22201d] hover:bg-[#383530] text-[#fffdf9] text-sm font-semibold flex items-center justify-center gap-2 shrink-0 cursor-pointer transition-colors"
         >
           <RotateCcw className="w-4 h-4" />
-          Yeni Oyun
+          {t('nav.newGame')}
         </button>
       </div>
 
@@ -59,12 +63,13 @@ export function ChainResultBanner() {
       {(!isWon || !isOptimal) && optimalPath.length >= 2 && (
         <div className="bg-[#fffdf9] border border-[#dfd5c2] rounded-xl p-3.5 space-y-2.5">
           <div className="text-xs font-bold uppercase tracking-wider text-[#6b6359]">
-            Örnek En Kısa Zincir ({optimalMoves} ara bayrak)
+            {t('chain.result.exampleChainHeader', { count: optimalMoves })}
           </div>
           <div className="flex flex-wrap items-center gap-2">
             {optimalPath.map((flag, i) => {
               const prev = i > 0 ? optimalPath[i - 1] : null;
               const shared = prev ? getSharedFeatures(prev, flag) : null;
+              const flagName = getCountryName(flag.code);
               return (
                 <div key={flag.code} className="flex items-center gap-2">
                   {shared && (
@@ -81,10 +86,10 @@ export function ChainResultBanner() {
                   <div className="flex items-center gap-2 px-2.5 py-1.5 rounded-xl bg-[#fbf7ef] border border-[#dfd5c2]">
                     <img
                       src={flag.image}
-                      alt={flag.names.tr}
+                      alt={flagName}
                       className="w-7 aspect-[4/3] object-cover rounded-xs border border-[#dfd5c2]"
                     />
-                    <span className="text-xs font-bold text-[#22201d]">{flag.names.tr}</span>
+                    <span className="text-xs font-bold text-[#22201d]">{flagName}</span>
                   </div>
                 </div>
               );

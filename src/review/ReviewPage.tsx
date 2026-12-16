@@ -2,20 +2,28 @@ import { Check, Download, Play, Save, Search } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import { ALL_FLAGS } from '../core/flags';
-import {
-  ALL_COLORS,
-  ALL_LAYOUTS,
-  ALL_SYMBOLS,
-  COLOR_META,
-  CONTINENT_LABELS,
-  LAYOUT_LABELS,
-  SYMBOL_LABELS,
-} from '../core/labels';
+import { ALL_COLORS, ALL_LAYOUTS, ALL_SYMBOLS, COLOR_META } from '../core/labels';
 import { normalizeQuery } from '../core/search';
 import type { Flag, FlagColor, FlagSymbol, Layout } from '../core/types';
 import { useWordleStore } from '../games/wordle/store';
+import { getCountryName as getCountryNameForLocale, SUPPORTED_LOCALES, useI18n } from '../i18n';
+
+type SaveStatus =
+  | { type: 'saved' }
+  | { type: 'error'; error: string }
+  | { type: 'save_error'; error: string }
+  | null;
 
 export function ReviewPage() {
+  const {
+    t,
+    getCountryName,
+    getColorLabel,
+    getLayoutLabel,
+    getSymbolLabel,
+    getContinentLabel,
+    getSubregionLabel,
+  } = useI18n();
   const [searchParams] = useSearchParams();
   const navigate = useNavigate();
   const startNewGame = useWordleStore((s) => s.startNewGame);
@@ -25,7 +33,7 @@ export function ReviewPage() {
   const [layoutFilter, setLayoutFilter] = useState<string>('all');
   const [symbolFilter, setSymbolFilter] = useState<string>('all');
   const [selectedCode, setSelectedCode] = useState<string | null>(() => searchParams.get('q'));
-  const [saveMessage, setSaveMessage] = useState<string | null>(null);
+  const [saveStatus, setSaveStatus] = useState<SaveStatus>(null);
 
   const filtered = useMemo(() => {
     const q = normalizeQuery(query);
@@ -42,8 +50,9 @@ export function ReviewPage() {
       if (!q) return true;
       return (
         f.code.includes(q) ||
-        normalizeQuery(f.names.tr).includes(q) ||
-        normalizeQuery(f.names.en).includes(q)
+        SUPPORTED_LOCALES.some((loc) =>
+          normalizeQuery(getCountryNameForLocale(f.code, loc)).includes(q),
+        )
       );
     });
   }, [flags, query, layoutFilter, symbolFilter]);
@@ -55,7 +64,7 @@ export function ReviewPage() {
 
   const updateFlag = (code: string, updater: (prev: Flag) => Flag) => {
     setFlags((prev) => prev.map((f) => (f.code === code ? updater(f) : f)));
-    setSaveMessage(null);
+    setSaveStatus(null);
   };
 
   const handleSaveToDisk = async () => {
@@ -67,12 +76,12 @@ export function ReviewPage() {
       });
       const json = await res.json();
       if (json.ok) {
-        setSaveMessage('data/flags.json diske kaydedildi!');
+        setSaveStatus({ type: 'saved' });
       } else {
-        setSaveMessage(`Hata: ${json.error}`);
+        setSaveStatus({ type: 'error', error: String(json.error) });
       }
     } catch (err) {
-      setSaveMessage(`Kaydetme hatası: ${String(err)}`);
+      setSaveStatus({ type: 'save_error', error: String(err) });
     }
   };
 
@@ -88,6 +97,15 @@ export function ReviewPage() {
     URL.revokeObjectURL(url);
   };
 
+  const saveMessage =
+    saveStatus?.type === 'saved'
+      ? t('review.savedMessage')
+      : saveStatus?.type === 'error'
+        ? t('review.errorMessage', { error: saveStatus.error })
+        : saveStatus?.type === 'save_error'
+          ? t('review.saveErrorMessage', { error: saveStatus.error })
+          : null;
+
   return (
     <main className="max-w-[1360px] mx-auto px-6 py-6 space-y-5">
       {/* Top Toolbar */}
@@ -99,7 +117,7 @@ export function ReviewPage() {
               type="text"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Ülke veya ISO kodu ara..."
+              placeholder={t('review.searchPlaceholder')}
               className="pl-9 pr-3 py-1.5 rounded-xl bg-[#f6f1e7] border border-[#dfd5c2] text-sm font-medium focus:outline-none focus:border-[#22201d]"
             />
           </div>
@@ -109,10 +127,10 @@ export function ReviewPage() {
             onChange={(e) => setLayoutFilter(e.target.value)}
             className="px-3 py-1.5 rounded-xl bg-[#f6f1e7] border border-[#dfd5c2] text-sm font-medium"
           >
-            <option value="all">Tüm Biçimler</option>
+            <option value="all">{t('review.allLayouts')}</option>
             {ALL_LAYOUTS.map((l) => (
               <option key={l} value={l}>
-                {LAYOUT_LABELS[l]}
+                {getLayoutLabel(l)}
               </option>
             ))}
           </select>
@@ -122,17 +140,17 @@ export function ReviewPage() {
             onChange={(e) => setSymbolFilter(e.target.value)}
             className="px-3 py-1.5 rounded-xl bg-[#f6f1e7] border border-[#dfd5c2] text-sm font-medium"
           >
-            <option value="all">Tüm Semboller</option>
-            <option value="none">Sembolsüz (Yok)</option>
+            <option value="all">{t('review.allSymbols')}</option>
+            <option value="none">{t('review.noSymbols')}</option>
             {ALL_SYMBOLS.map((s) => (
               <option key={s} value={s}>
-                {SYMBOL_LABELS[s]}
+                {getSymbolLabel(s)}
               </option>
             ))}
           </select>
 
           <span className="text-xs font-bold text-[#6b6359]">
-            Gösterilen: {filtered.length} / {flags.length}
+            {t('review.shown', { shown: filtered.length, total: flags.length })}
           </span>
         </div>
 
@@ -148,7 +166,7 @@ export function ReviewPage() {
             className="px-3.5 py-2 rounded-xl bg-[#f6f1e7] hover:bg-[#ede5d5] border border-[#dfd5c2] text-xs font-bold flex items-center gap-1.5 cursor-pointer"
           >
             <Download className="w-3.5 h-3.5" />
-            JSON İndir
+            {t('review.downloadJson')}
           </button>
           <button
             type="button"
@@ -156,7 +174,7 @@ export function ReviewPage() {
             className="px-4 py-2 rounded-xl bg-[#2d7a4d] hover:bg-[#24633e] text-white text-xs font-bold flex items-center gap-1.5 cursor-pointer"
           >
             <Save className="w-3.5 h-3.5" />
-            Diske Kaydet (flags.json)
+            {t('review.saveToDisk')}
           </button>
         </div>
       </div>
@@ -167,6 +185,7 @@ export function ReviewPage() {
         <div className="lg:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-2.5 max-h-[72vh] overflow-y-auto pr-1">
           {filtered.map((f) => {
             const active = selectedFlag?.code === f.code;
+            const name = getCountryName(f.code);
             return (
               <button
                 key={f.code}
@@ -180,13 +199,14 @@ export function ReviewPage() {
               >
                 <img
                   src={f.image}
-                  alt={f.names.tr}
+                  alt={name}
                   className="w-12 h-9 object-cover rounded-sm border border-[#dfd5c2] shrink-0 bg-[#f6f1e7]"
                 />
                 <div className="min-w-0">
-                  <div className="font-bold text-xs text-[#22201d] truncate">{f.names.tr}</div>
+                  <div className="font-bold text-xs text-[#22201d] truncate">{name}</div>
                   <div className="text-[11px] text-[#8a8073] truncate">
-                    {f.layouts.map((l) => LAYOUT_LABELS[l]).join(', ')} • {f.symbolCount} sembol
+                    {f.layouts.map((l) => getLayoutLabel(l)).join(', ')} •{' '}
+                    {t('review.symbolCountInline', { count: f.symbolCount })}
                   </div>
                 </div>
               </button>
@@ -201,18 +221,19 @@ export function ReviewPage() {
               <div className="flex items-center gap-3.5">
                 <img
                   src={selectedFlag.image}
-                  alt={selectedFlag.names.tr}
+                  alt={getCountryName(selectedFlag.code)}
                   className="w-20 h-15 object-cover rounded-lg border border-[#dfd5c2] shadow-2xs"
                 />
                 <div>
                   <h2 className="font-display text-lg font-bold text-[#22201d]">
-                    {selectedFlag.names.tr}{' '}
+                    {getCountryName(selectedFlag.code)}{' '}
                     <span className="text-xs font-sans font-bold uppercase text-[#8a8073]">
                       ({selectedFlag.code})
                     </span>
                   </h2>
                   <div className="text-xs text-[#6b6359]">
-                    {selectedFlag.subregion} • {CONTINENT_LABELS[selectedFlag.continent]}
+                    {getSubregionLabel(selectedFlag.subregion)} •{' '}
+                    {getContinentLabel(selectedFlag.continent)}
                   </div>
                 </div>
               </div>
@@ -224,17 +245,17 @@ export function ReviewPage() {
                   navigate('/');
                 }}
                 className="px-3 py-2 rounded-xl bg-[#22201d] text-[#fffdf9] text-xs font-bold flex items-center gap-1.5 cursor-pointer shrink-0"
-                title="Bu bayrağı hedef seçip oyunu aç"
+                title={t('review.makeTargetTitle')}
               >
                 <Play className="w-3.5 h-3.5" />
-                Hedef Yap
+                {t('review.makeTarget')}
               </button>
             </div>
 
             {/* Colors Toggle */}
             <div>
               <label className="block text-xs font-bold uppercase tracking-wider text-[#6b6359] mb-2">
-                Renkler ({selectedFlag.colors.length}) — Arma içi hariç
+                {t('review.colorsSection', { count: selectedFlag.colors.length })}
               </label>
               <div className="flex flex-wrap gap-1.5">
                 {ALL_COLORS.map((c: FlagColor) => {
@@ -261,7 +282,7 @@ export function ReviewPage() {
                         style={{ backgroundColor: COLOR_META[c].hex }}
                         className="w-3 h-3 rounded-full border border-black/25"
                       />
-                      {COLOR_META[c].tr}
+                      {getColorLabel(c)}
                     </button>
                   );
                 })}
@@ -271,7 +292,7 @@ export function ReviewPage() {
             {/* Layouts Multi-Select Toggle */}
             <div>
               <label className="block text-xs font-bold uppercase tracking-wider text-[#6b6359] mb-2">
-                Biçimler ({selectedFlag.layouts.length})
+                {t('review.layoutsSection', { count: selectedFlag.layouts.length })}
               </label>
               <div className="flex flex-wrap gap-1.5">
                 {ALL_LAYOUTS.map((l: Layout) => {
@@ -297,7 +318,7 @@ export function ReviewPage() {
                           : 'bg-[#f6f1e7] text-[#595248] border-[#dfd5c2]'
                       }`}
                     >
-                      {LAYOUT_LABELS[l]}
+                      {getLayoutLabel(l)}
                     </button>
                   );
                 })}
@@ -307,7 +328,7 @@ export function ReviewPage() {
             {/* Symbols Toggle */}
             <div>
               <label className="block text-xs font-bold uppercase tracking-wider text-[#6b6359] mb-2">
-                Semboller (Arma tek parça)
+                {t('review.symbolsSection')}
               </label>
               <div className="flex flex-wrap gap-1.5">
                 {ALL_SYMBOLS.map((s: FlagSymbol) => {
@@ -335,7 +356,7 @@ export function ReviewPage() {
                           : 'bg-[#f6f1e7] text-[#595248] border-[#dfd5c2]'
                       }`}
                     >
-                      {SYMBOL_LABELS[s]}
+                      {getSymbolLabel(s)}
                     </button>
                   );
                 })}
@@ -346,7 +367,7 @@ export function ReviewPage() {
             <div className="flex items-center justify-between gap-4 pt-1">
               <div className="w-40">
                 <label className="block text-xs font-bold uppercase tracking-wider text-[#6b6359] mb-1">
-                  Sembol Sayısı
+                  {t('review.symbolCountLabel')}
                 </label>
                 <input
                   type="number"
@@ -378,7 +399,7 @@ export function ReviewPage() {
                 }`}
               >
                 <Check className="w-4 h-4" />
-                {selectedFlag.reviewed ? 'İnsan Onaylı' : 'Onaylandı İşaretle'}
+                {selectedFlag.reviewed ? t('review.reviewed') : t('review.markReviewed')}
               </button>
             </div>
           </div>

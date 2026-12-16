@@ -17,13 +17,18 @@ export interface ChainStep {
   autoCompleted?: boolean;
 }
 
+export type ChainError =
+  | { type: 'already_used'; flagCode: string }
+  | { type: 'no_shared_features'; flagCode: string; currentFlagCode: string }
+  | { type: 'only_one_category'; flagCode: string; category: 'color' | 'layout' | 'symbol' };
+
 interface ChainState {
   start: Flag;
   target: Flag;
   steps: ChainStep[];
   optimalPath: Flag[];
   status: ChainStatus;
-  errorMessage: string | null;
+  error: ChainError | null;
   roundNumber: number;
   stats: {
     played: number;
@@ -57,7 +62,7 @@ export const useChainStore = create<ChainState>((set, get) => ({
   steps: [],
   optimalPath: initialPair.optimalPath,
   status: 'playing',
-  errorMessage: null,
+  error: null,
   roundNumber: 1,
   stats: {
     played: 0,
@@ -78,7 +83,7 @@ export const useChainStore = create<ChainState>((set, get) => ({
       steps: [],
       optimalPath: next.optimalPath,
       status: 'playing',
-      errorMessage: null,
+      error: null,
       roundNumber: state.roundNumber + 1,
     }));
   },
@@ -91,7 +96,7 @@ export const useChainStore = create<ChainState>((set, get) => ({
     if (!flag) return false;
 
     if (flag.code === start.code || steps.some((s) => s.flag.code === flag.code)) {
-      set({ errorMessage: `${flag.names.tr} zaten zincirde kullanıldı.` });
+      set({ error: { type: 'already_used', flagCode: flag.code } });
       return false;
     }
 
@@ -101,17 +106,25 @@ export const useChainStore = create<ChainState>((set, get) => ({
     if (shared.matchedCategoryCount < 2) {
       if (shared.matchedCategoryCount === 0) {
         set({
-          errorMessage: `${flag.names.tr}, ${currentFlag.names.tr} ile ortak renk, biçim veya sembol içermiyor.`,
+          error: {
+            type: 'no_shared_features',
+            flagCode: flag.code,
+            currentFlagCode: currentFlag.code,
+          },
         });
       } else {
-        const onlyCategory =
+        const category =
           shared.colors.length > 0
-            ? 'Renk'
+            ? 'color'
             : shared.layouts.length > 0
-              ? 'Biçim'
-              : 'Sembol';
+              ? 'layout'
+              : 'symbol';
         set({
-          errorMessage: `${flag.names.tr} ile yalnızca ${onlyCategory} ortak — geçiş için Renk, Biçim ve Sembol kategorilerinden en az 2 tanesi ortak olmalı.`,
+          error: {
+            type: 'only_one_category',
+            flagCode: flag.code,
+            category,
+          },
         });
       }
       return false;
@@ -123,7 +136,7 @@ export const useChainStore = create<ChainState>((set, get) => ({
       set({
         steps: nextSteps,
         status: 'won',
-        errorMessage: null,
+        error: null,
         stats: {
           played: stats.played + 1,
           won: stats.won + 1,
@@ -142,7 +155,7 @@ export const useChainStore = create<ChainState>((set, get) => ({
           { flag: target, sharedWithPrevious: targetShared, autoCompleted: true },
         ],
         status: 'won',
-        errorMessage: null,
+        error: null,
         stats: {
           played: stats.played + 1,
           won: stats.won + 1,
@@ -154,7 +167,7 @@ export const useChainStore = create<ChainState>((set, get) => ({
 
     set({
       steps: nextSteps,
-      errorMessage: null,
+      error: null,
     });
     return true;
   },
@@ -164,7 +177,7 @@ export const useChainStore = create<ChainState>((set, get) => ({
     if (status !== 'playing' || steps.length === 0) return;
     set({
       steps: steps.slice(0, -1),
-      errorMessage: null,
+      error: null,
     });
   },
 
@@ -173,7 +186,7 @@ export const useChainStore = create<ChainState>((set, get) => ({
     if (status !== 'playing') return;
     set({
       status: 'gave_up',
-      errorMessage: null,
+      error: null,
       stats: {
         played: stats.played + 1,
         won: stats.won,
@@ -183,8 +196,8 @@ export const useChainStore = create<ChainState>((set, get) => ({
   },
 
   clearError() {
-    if (get().errorMessage) {
-      set({ errorMessage: null });
+    if (get().error) {
+      set({ error: null });
     }
   },
 }));

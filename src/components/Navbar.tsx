@@ -1,13 +1,91 @@
-import { Eye, Flag as FlagIcon, HelpCircle, RotateCcw, SlidersHorizontal } from 'lucide-react';
+import {
+  Check,
+  Eye,
+  Flag as FlagIcon,
+  Globe,
+  HelpCircle,
+  RotateCcw,
+  SlidersHorizontal,
+} from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
+import { ALL_FLAGS } from '../core/flags';
 import { useChainStore } from '../games/game2/store';
 import { useWordleStore } from '../games/wordle/store';
+import { LOCALES, SUPPORTED_LOCALES, useI18n, type Locale } from '../i18n';
 
 interface NavbarProps {
   onOpenHelp: () => void;
 }
 
+function LanguageSwitcher() {
+  const { locale, setLocale, t } = useI18n();
+  const [open, setOpen] = useState(false);
+  const ref = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    function handleOutside(e: PointerEvent) {
+      if (ref.current && !ref.current.contains(e.target as Node)) {
+        setOpen(false);
+      }
+    }
+    document.addEventListener('pointerdown', handleOutside);
+    return () => document.removeEventListener('pointerdown', handleOutside);
+  }, []);
+
+  const choose = (next: Locale) => {
+    setLocale(next);
+    setOpen(false);
+  };
+
+  return (
+    <div ref={ref} className="relative">
+      <button
+        type="button"
+        onClick={() => setOpen((prev) => !prev)}
+        aria-label={t('languages.label')}
+        aria-expanded={open}
+        aria-haspopup="listbox"
+        title={t('languages.label')}
+        className="px-2 sm:px-2.5 py-2 rounded-xl bg-[#fffdf9] hover:bg-[#ede5d5] border border-[#dfd5c2] text-xs sm:text-sm font-semibold text-[#22201d] flex items-center gap-1.5 transition-colors cursor-pointer"
+      >
+        <Globe className="w-4 h-4 text-[#6b6359] shrink-0" />
+        <span className="font-bold tracking-wide">{LOCALES[locale].meta.shortName}</span>
+      </button>
+
+      {open && (
+        <ul
+          role="listbox"
+          aria-label={t('languages.label')}
+          className="absolute right-0 mt-1.5 w-36 bg-[#fffdf9] border border-[#cfc3ac] rounded-xl shadow-lg overflow-hidden z-50 py-1"
+        >
+          {SUPPORTED_LOCALES.map((code) => {
+            const selected = code === locale;
+            return (
+              <li key={code} role="option" aria-selected={selected}>
+                <button
+                  type="button"
+                  onClick={() => choose(code)}
+                  className={`w-full px-3 py-2 text-left text-xs sm:text-sm flex items-center justify-between gap-2 transition-colors cursor-pointer ${
+                    selected
+                      ? 'bg-[#ede5d5] font-bold text-[#22201d]'
+                      : 'text-[#4f4940] hover:bg-[#f6f1e7] font-medium'
+                  }`}
+                >
+                  <span>{LOCALES[code].meta.name}</span>
+                  {selected && <Check className="w-3.5 h-3.5 text-[#2d7a4d] shrink-0" />}
+                </button>
+              </li>
+            );
+          })}
+        </ul>
+      )}
+    </div>
+  );
+}
+
 export function Navbar({ onOpenHelp }: NavbarProps) {
+  const { t } = useI18n();
   const location = useLocation();
   const isWordle = location.pathname === '/' || location.pathname === '/wordle';
   const isGame2 = location.pathname === '/oyun2';
@@ -16,14 +94,18 @@ export function Navbar({ onOpenHelp }: NavbarProps) {
   const wordle = useWordleStore();
   const chain = useChainStore();
 
-  const activeGame = isWordle
+  const activeGame: {
+    status: string;
+    stats: { played: number; won: number; streak: number };
+    onNewGame: () => void;
+    onGiveUp?: () => void;
+    giveUpLabel?: string;
+    giveUpTitle?: string;
+  } | null = isWordle
     ? {
         status: wordle.status,
         stats: wordle.stats,
         onNewGame: () => wordle.startNewGame(),
-        onGiveUp: wordle.giveUp,
-        giveUpLabel: 'Cevabı Gör',
-        giveUpTitle: 'Hedef bayrağı göster',
       }
     : isGame2
       ? {
@@ -31,8 +113,8 @@ export function Navbar({ onOpenHelp }: NavbarProps) {
           stats: chain.stats,
           onNewGame: () => chain.startNewGame(),
           onGiveUp: chain.giveUp,
-          giveUpLabel: 'Çözümü Gör',
-          giveUpTitle: 'Örnek en kısa yolu göster',
+          giveUpLabel: t('nav.showSolution'),
+          giveUpTitle: t('nav.showSolutionTitle'),
         }
       : null;
 
@@ -46,10 +128,10 @@ export function Navbar({ onOpenHelp }: NavbarProps) {
             </div>
             <div className="flex items-center min-w-0">
               <span className="font-display text-lg sm:text-xl font-bold tracking-tight text-[#22201d] truncate">
-                Flagsle
+                {t('app.brand')}
               </span>
               <span className="hidden sm:inline-block ml-2 text-[11px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-full bg-[#ede5d5] text-[#6b6359] shrink-0">
-                Test Sürümü
+                {t('app.betaBadge')}
               </span>
             </div>
           </Link>
@@ -63,7 +145,7 @@ export function Navbar({ onOpenHelp }: NavbarProps) {
                   : 'text-[#6b6359] hover:text-[#22201d]'
               }`}
             >
-              1. Oyun: Bayrak Wordle
+              {t('nav.game1')}
             </Link>
             <Link
               to="/oyun2"
@@ -73,7 +155,7 @@ export function Navbar({ onOpenHelp }: NavbarProps) {
                   : 'text-[#6b6359] hover:text-[#22201d]'
               }`}
             >
-              2. Oyun: Bayrak Zinciri
+              {t('nav.game2')}
             </Link>
             {import.meta.env.DEV && (
               <Link
@@ -85,7 +167,7 @@ export function Navbar({ onOpenHelp }: NavbarProps) {
                 }`}
               >
                 <SlidersHorizontal className="w-3.5 h-3.5" />
-                Veri İncele (195)
+                {t('nav.review', { count: ALL_FLAGS.length })}
               </Link>
             )}
           </nav>
@@ -96,30 +178,34 @@ export function Navbar({ onOpenHelp }: NavbarProps) {
             <>
               <div className="hidden lg:flex items-center gap-3 px-3.5 py-1.5 rounded-xl bg-[#fffdf9] border border-[#dfd5c2] text-xs font-medium text-[#6b6359]">
                 <span>
-                  Skor: <strong className="text-[#22201d]">{activeGame.stats.won}/{activeGame.stats.played}</strong>
+                  {t('nav.score')}{' '}
+                  <strong className="text-[#22201d]">
+                    {activeGame.stats.won}/{activeGame.stats.played}
+                  </strong>
                 </span>
                 <span className="text-[#dfd5c2]">|</span>
                 <span>
-                  Seri: <strong className="text-[#2d7a4d]">{activeGame.stats.streak}</strong>
+                  {t('nav.streak')}{' '}
+                  <strong className="text-[#2d7a4d]">{activeGame.stats.streak}</strong>
                 </span>
               </div>
 
               <button
                 type="button"
                 onClick={onOpenHelp}
-                aria-label="Kurallar ve Kategoriler"
+                aria-label={t('nav.rulesAria')}
                 className="p-2 sm:px-3 sm:py-2 rounded-xl bg-[#fffdf9] hover:bg-[#ede5d5] border border-[#dfd5c2] text-sm font-semibold text-[#22201d] flex items-center gap-1.5 transition-colors cursor-pointer"
-                title="Kurallar"
+                title={t('nav.rules')}
               >
                 <HelpCircle className="w-4 h-4 text-[#6b6359]" />
-                <span className="hidden sm:inline">Kurallar</span>
+                <span className="hidden sm:inline">{t('nav.rules')}</span>
               </button>
 
-              {activeGame.status === 'playing' && (
+              {activeGame.status === 'playing' && activeGame.onGiveUp && (
                 <button
                   type="button"
                   onClick={activeGame.onGiveUp}
-                  aria-label="Cevabı Gör"
+                  aria-label={activeGame.giveUpLabel}
                   className="p-2 sm:px-3 sm:py-2 rounded-xl bg-[#fffdf9] hover:bg-[#fbeae5] border border-[#dfd5c2] hover:border-[#e3b5a8] text-sm font-semibold text-[#9e3521] flex items-center gap-1.5 transition-colors cursor-pointer"
                   title={activeGame.giveUpTitle}
                 >
@@ -131,15 +217,17 @@ export function Navbar({ onOpenHelp }: NavbarProps) {
               <button
                 type="button"
                 onClick={activeGame.onNewGame}
-                aria-label="Yeni Oyun"
+                aria-label={t('nav.newGame')}
                 className="px-2.5 py-2 sm:px-4 sm:py-2 rounded-xl bg-[#22201d] hover:bg-[#383530] text-[#fffdf9] text-xs sm:text-sm font-semibold flex items-center gap-1.5 sm:gap-2 shadow-xs transition-all cursor-pointer active:scale-[0.98]"
               >
                 <RotateCcw className="w-4 h-4" />
-                <span className="hidden min-[390px]:inline sm:hidden">Yeni</span>
-                <span className="hidden sm:inline">Yeni Oyun</span>
+                <span className="hidden min-[390px]:inline sm:hidden">{t('nav.newShort')}</span>
+                <span className="hidden sm:inline">{t('nav.newGame')}</span>
               </button>
             </>
           )}
+
+          <LanguageSwitcher />
         </div>
       </div>
     </header>

@@ -1,6 +1,7 @@
 import { LayoutGrid, Sparkles } from 'lucide-react';
-import { COLOR_META, LAYOUT_LABELS, SYMBOL_LABELS } from '../../core/labels';
+import { COLOR_META } from '../../core/labels';
 import type { FlagColor, FlagSymbol, Layout } from '../../core/types';
+import { useI18n } from '../../i18n';
 
 interface FeatureBadgesProps {
   colors: FlagColor[];
@@ -17,15 +18,18 @@ export function FeatureBadges({
   compact = false,
   showEmptySymbolHint = false,
 }: FeatureBadgesProps) {
+  const { t, getColorLabel, getLayoutLabel, getSymbolLabel } = useI18n();
+
   return (
     <div className="flex flex-wrap items-center gap-1.5">
       {colors.map((color) => {
         const meta = COLOR_META[color];
+        const label = getColorLabel(color);
         return (
           <span
             key={`color-${color}`}
-            title={meta.tr}
-            aria-label={meta.tr}
+            title={label}
+            aria-label={label}
             className={`${compact ? 'w-3.5 h-3.5' : 'w-4 h-4'} inline-block rounded-full shrink-0 shadow-2xs`}
             style={{
               backgroundColor: meta.hex,
@@ -43,7 +47,7 @@ export function FeatureBadges({
           }`}
         >
           <LayoutGrid className="w-3 h-3 text-[#4b6f94]" />
-          {LAYOUT_LABELS[layout]}
+          {getLayoutLabel(layout)}
         </span>
       ))}
 
@@ -55,7 +59,7 @@ export function FeatureBadges({
           }`}
         >
           <Sparkles className="w-3 h-3 text-[#b8820d]" />
-          {SYMBOL_LABELS[symbol]}
+          {getSymbolLabel(symbol)}
         </span>
       ))}
 
@@ -69,7 +73,7 @@ export function FeatureBadges({
               compact ? 'px-2 py-0.5 text-[11px]' : 'px-2.5 py-0.5 text-xs'
             }`}
           >
-            Sembol yok
+            {t('chain.noSymbol')}
           </span>
         </>
       )}

@@ -1,8 +1,9 @@
 import { CheckCircle2, Flag as FlagIcon, LayoutGrid, Sparkles } from 'lucide-react';
 import { useEffect, useRef } from 'react';
 import type { SharedFeatures } from '../../core/flagChain';
-import { COLOR_META, LAYOUT_LABELS, SYMBOL_LABELS } from '../../core/labels';
+import { COLOR_META } from '../../core/labels';
 import type { Flag, FlagColor, FlagSymbol, Layout } from '../../core/types';
+import { useI18n } from '../../i18n';
 import { useChainStore } from './store';
 
 type CategoryKind = 'colors' | 'layouts' | 'symbols';
@@ -14,12 +15,14 @@ const CATEGORY_STROKE: Record<CategoryKind, string> = {
 };
 
 function ColorSwatch({ color, size = 'md' }: { color: FlagColor; size?: 'sm' | 'md' }) {
+  const { getColorLabel } = useI18n();
   const meta = COLOR_META[color];
+  const label = getColorLabel(color);
   const sizeClass = size === 'sm' ? 'w-3 h-3 sm:w-3.5 sm:h-3.5' : 'w-4 h-4 sm:w-[18px] sm:h-[18px]';
   return (
     <span
-      title={meta.tr}
-      aria-label={meta.tr}
+      title={label}
+      aria-label={label}
       className={`${sizeClass} inline-block rounded-full shrink-0 shadow-2xs`}
       style={{
         backgroundColor: meta.hex,
@@ -30,24 +33,27 @@ function ColorSwatch({ color, size = 'md' }: { color: FlagColor; size?: 'sm' | '
 }
 
 function LayoutPill({ layout }: { layout: Layout }) {
+  const { getLayoutLabel } = useI18n();
   return (
     <span className="inline-flex items-center gap-1 rounded-full bg-[#edf3f9] border border-[#c3d5e8] px-2 sm:px-2.5 py-0.5 text-[10px] sm:text-xs font-semibold text-[#233b54] shadow-2xs whitespace-nowrap">
       <LayoutGrid className="w-2.5 h-2.5 sm:w-3 sm:h-3 text-[#4b6f94] shrink-0" />
-      {LAYOUT_LABELS[layout]}
+      {getLayoutLabel(layout)}
     </span>
   );
 }
 
 function SymbolPill({ symbol }: { symbol: FlagSymbol }) {
+  const { getSymbolLabel } = useI18n();
   return (
     <span className="inline-flex items-center gap-1 rounded-full bg-[#fdf4da] border border-[#e7cc7e] px-2 sm:px-2.5 py-0.5 text-[10px] sm:text-xs font-semibold text-[#6b4d08] shadow-2xs whitespace-nowrap">
       <Sparkles className="w-2.5 h-2.5 sm:w-3 sm:h-3 text-[#b8820d] shrink-0" />
-      {SYMBOL_LABELS[symbol]}
+      {getSymbolLabel(symbol)}
     </span>
   );
 }
 
 function StackedAttributeRows({ flag }: { flag: Flag }) {
+  const { t } = useI18n();
   return (
     <div className="flex flex-col gap-1.5 items-start">
       {/* Row 1: Colors */}
@@ -64,7 +70,7 @@ function StackedAttributeRows({ flag }: { flag: Flag }) {
         ))}
       </div>
 
-      {/* Row 3: Symbols or red divider + Sembol yok */}
+      {/* Row 3: Symbols or red divider + No symbol */}
       {flag.symbols.length > 0 ? (
         <div className="flex flex-wrap items-center gap-1.5">
           {flag.symbols.map((s) => (
@@ -75,7 +81,7 @@ function StackedAttributeRows({ flag }: { flag: Flag }) {
         <div className="flex flex-col items-start gap-1 pt-0.5">
           <div className="w-16 sm:w-20 h-[1.5px] rounded-full bg-[#d8644f]" />
           <span className="inline-flex items-center rounded-full bg-[#fbeae5] border border-[#e7bcb1] px-2 sm:px-2.5 py-0.5 text-[10px] sm:text-xs font-semibold text-[#a83622] whitespace-nowrap">
-            Sembol yok
+            {t('chain.noSymbol')}
           </span>
         </div>
       )}
@@ -130,6 +136,8 @@ function FlagNodeRow({
   isDashedTarget?: boolean;
   animated?: boolean;
 }) {
+  const { getCountryName } = useI18n();
+  const countryName = getCountryName(flag.code);
   const badgeStyle =
     badgeTone === 'dark'
       ? 'bg-[#22201d] text-[#fffdf9]'
@@ -168,13 +176,13 @@ function FlagNodeRow({
         <div className="aspect-[4/3] w-full bg-[#f6f1e7] overflow-hidden">
           <img
             src={flag.image}
-            alt={flag.names.tr}
+            alt={countryName}
             className="w-full h-full object-contain"
           />
         </div>
         <div className="px-2.5 py-1.5 border-t border-[#ece3d3] flex items-center justify-center gap-1.5">
           <span className="font-display font-bold text-xs sm:text-[13px] text-[#22201d] truncate">
-            {flag.names.tr}
+            {countryName}
           </span>
           {isTarget && !isDashedTarget && (
             <CheckCircle2 className="w-3.5 h-3.5 text-[#2d7a4d] shrink-0" />
@@ -208,14 +216,12 @@ function LinkedArcConnector({ shared }: { shared: SharedFeatures }) {
   return (
     <div className="relative z-0 flex justify-center">
       <div className="relative w-[120px] sm:w-[172px] h-[108px]">
-        {/* Left badge anchored tightly next to the left curve */}
         {leftKind && (
           <div className="absolute right-[calc(100%-16px)] top-1/2 -translate-y-1/2 animate-chain-badge">
             <CategoryBadgeStack kind={leftKind} shared={shared} align="right" />
           </div>
         )}
 
-        {/* Sleek vertical curved SVG lines */}
         <svg
           viewBox="0 0 172 108"
           preserveAspectRatio="none"
@@ -223,7 +229,6 @@ function LinkedArcConnector({ shared }: { shared: SharedFeatures }) {
           fill="none"
           aria-hidden="true"
         >
-          {/* Left slender curve */}
           <path
             d="M 46 0 C 26 32, 26 76, 46 108"
             pathLength={100}
@@ -244,7 +249,6 @@ function LinkedArcConnector({ shared }: { shared: SharedFeatures }) {
             className="animate-chain-badge"
           />
 
-          {/* Center straight line when all 3 categories match */}
           {isThree && (
             <path
               d="M 86 0 L 86 108"
@@ -257,7 +261,6 @@ function LinkedArcConnector({ shared }: { shared: SharedFeatures }) {
             />
           )}
 
-          {/* Right slender curve */}
           <path
             d="M 126 0 C 146 32, 146 76, 126 108"
             pathLength={100}
@@ -280,7 +283,6 @@ function LinkedArcConnector({ shared }: { shared: SharedFeatures }) {
           />
         </svg>
 
-        {/* Center badge overlay when all 3 categories match */}
         {centerKind && (
           <div className="absolute inset-0 flex items-center justify-center pointer-events-none animate-chain-badge">
             <div className="bg-[#f6f1e7] px-1.5 py-0.5 rounded-full">
@@ -289,7 +291,6 @@ function LinkedArcConnector({ shared }: { shared: SharedFeatures }) {
           </div>
         )}
 
-        {/* Right badge anchored tightly next to the right curve */}
         {rightKind && (
           <div className="absolute left-[calc(100%-16px)] top-1/2 -translate-y-1/2 animate-chain-badge">
             <CategoryBadgeStack kind={rightKind} shared={shared} align="left" />
@@ -311,7 +312,6 @@ function PendingDashedConnector() {
           fill="none"
           aria-hidden="true"
         >
-          {/* Top half slender dashed arcs */}
           <path
             d="M 46 0 C 32 18, 29 31, 30 44"
             stroke="#b5a996"
@@ -327,7 +327,6 @@ function PendingDashedConnector() {
             strokeDasharray="5 5"
           />
 
-          {/* Subtle horizontal dotted separator in the middle */}
           <line
             x1="24"
             y1="56"
@@ -339,7 +338,6 @@ function PendingDashedConnector() {
             strokeDasharray="1 9"
           />
 
-          {/* Bottom half slender dashed arcs */}
           <path
             d="M 30 68 C 29 81, 32 94, 46 112"
             stroke="#b5a996"
@@ -361,6 +359,7 @@ function PendingDashedConnector() {
 }
 
 export function ChainBoard() {
+  const { t } = useI18n();
   const { start, target, steps, status } = useChainStore();
   const latestNodeRef = useRef<HTMLDivElement>(null);
 
@@ -378,7 +377,7 @@ export function ChainBoard() {
       {/* Start Node */}
       <FlagNodeRow
         flag={start}
-        badgeLabel="Başlangıç"
+        badgeLabel={t('chain.start')}
         badgeTone="dark"
         isCurrent={steps.length === 0 && status === 'playing'}
       />
@@ -396,9 +395,9 @@ export function ChainBoard() {
               badgeLabel={
                 isTarget
                   ? step.autoCompleted
-                    ? 'Otomatik Bağlandı'
-                    : 'Hedef'
-                  : `${index + 1}. Hamle`
+                    ? t('chain.autoConnected')
+                    : t('chain.target')
+                  : t('chain.moveBadge', { step: index + 1 })
               }
               badgeTone={isTarget ? 'green' : 'warm'}
               isCurrent={isLast && !isTarget && status === 'playing'}
@@ -415,7 +414,7 @@ export function ChainBoard() {
           <PendingDashedConnector />
           <FlagNodeRow
             flag={target}
-            badgeLabel="Hedef"
+            badgeLabel={t('chain.target')}
             badgeTone="green"
             isTarget
             isDashedTarget

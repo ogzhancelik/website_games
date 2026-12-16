@@ -1,8 +1,34 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import countries from 'world-countries';
-import { SUBREGION_TR } from '../src/core/labels';
 import type { Continent, Flag } from '../src/core/types';
+
+const SUBREGION_TR: Record<string, string> = {
+  'Northern Europe': 'Kuzey Avrupa',
+  'Western Europe': 'Batı Avrupa',
+  'Southern Europe': 'Güney Avrupa',
+  'Southeast Europe': 'Güneydoğu Avrupa',
+  'Eastern Europe': 'Doğu Avrupa',
+  'Central Europe': 'Orta Avrupa',
+  'Western Asia': 'Batı Asya ve Orta Doğu',
+  'Central Asia': 'Orta Asya',
+  'Southern Asia': 'Güney Asya',
+  'Eastern Asia': 'Doğu Asya',
+  'South-Eastern Asia': 'Güneydoğu Asya',
+  'Northern Africa': 'Kuzey Afrika',
+  'Western Africa': 'Batı Afrika',
+  'Middle Africa': 'Orta Afrika',
+  'Eastern Africa': 'Doğu Afrika',
+  'Southern Africa': 'Güney Afrika',
+  'North America': 'Kuzey Amerika',
+  'Central America': 'Orta Amerika',
+  Caribbean: 'Karayipler',
+  'South America': 'Güney Amerika',
+  'Australia and New Zealand': 'Avustralya ve Yeni Zelanda',
+  Melanesia: 'Melanezya',
+  Micronesia: 'Mikronezya',
+  Polynesia: 'Polinezya',
+};
 
 const TR_NAME_OVERRIDES: Record<string, { tr: string; aliases?: string[] }> = {
   us: { tr: 'Amerika Birleşik Devletleri', aliases: ['ABD', 'Amerika', 'USA'] },

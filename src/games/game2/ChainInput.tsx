@@ -2,12 +2,13 @@ import { AlertCircle, Search, Undo2 } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { canLinkFlags } from '../../core/flagChain';
 import { ALL_FLAGS } from '../../core/flags';
-import { CONTINENT_LABELS } from '../../core/labels';
 import { searchFlags } from '../../core/search';
-import { useChainStore } from './store';
+import { getCountryName as getCountryNameForLocale, useI18n } from '../../i18n';
+import { useChainStore, type ChainError } from './store';
 
 export function ChainInput() {
-  const { start, target, steps, status, errorMessage, submitStep, undoLastStep, clearError } =
+  const { locale, t, getCountryName, getContinentLabel } = useI18n();
+  const { start, target, steps, status, error, submitStep, undoLastStep, clearError } =
     useChainStore();
   const [query, setQuery] = useState('');
   const [open, setOpen] = useState(false);
@@ -29,8 +30,8 @@ export function ChainInput() {
   const hasQuery = query.trim().length > 0;
 
   const results = useMemo(
-    () => (hasQuery ? searchFlags(ALL_FLAGS, query, excluded, ALL_FLAGS.length) : []),
-    [hasQuery, query, excluded],
+    () => (hasQuery ? searchFlags(ALL_FLAGS, query, excluded, ALL_FLAGS.length, locale) : []),
+    [hasQuery, query, excluded, locale],
   );
 
   useEffect(() => {
@@ -48,6 +49,31 @@ export function ChainInput() {
   }, []);
 
   if (status !== 'playing') return null;
+
+  const formatError = (err: ChainError | null): string | null => {
+    if (!err) return null;
+    if (err.type === 'already_used') {
+      return t('chain.errors.alreadyUsed', { country: getCountryName(err.flagCode) });
+    }
+    if (err.type === 'no_shared_features') {
+      return t('chain.errors.noSharedFeatures', {
+        country: getCountryName(err.flagCode),
+        current: getCountryName(err.currentFlagCode),
+      });
+    }
+    const categoryLabel =
+      err.category === 'color'
+        ? t('chain.errors.categoryColor')
+        : err.category === 'layout'
+          ? t('chain.errors.categoryLayout')
+          : t('chain.errors.categorySymbol');
+    return t('chain.errors.onlyOneCategory', {
+      country: getCountryName(err.flagCode),
+      category: categoryLabel,
+    });
+  };
+
+  const errorMessage = formatError(error);
 
   const choose = (code: string) => {
     const ok = submitStep(code);
@@ -104,12 +130,16 @@ export function ChainInput() {
                 setOpen(false);
               }
             }}
-            placeholder={`${currentFlag.names.tr} ile en az 2 kategoride (renk/biçim/sembol) ortak ülke yazın...`}
+            placeholder={t('chain.input.placeholder', {
+              country: getCountryName(currentFlag.code),
+            })}
             className="w-full bg-transparent text-[#22201d] placeholder-[#9a9083] text-base font-medium focus:outline-none"
             autoComplete="off"
           />
           <span className="ml-3 shrink-0 text-xs font-bold px-2.5 py-1 rounded-lg bg-[#ede5d5] text-[#595248]">
-            Hamle {steps.filter((s) => !s.autoCompleted).length + 1}
+            {t('chain.input.moveCounter', {
+              count: steps.filter((s) => !s.autoCompleted).length + 1,
+            })}
           </span>
         </div>
 
@@ -118,10 +148,10 @@ export function ChainInput() {
             type="button"
             onClick={undoLastStep}
             className="px-3.5 py-3 rounded-2xl bg-[#fffdf9] hover:bg-[#ede5d5] border-2 border-[#cfc3ac] text-[#22201d] text-sm font-semibold flex items-center gap-1.5 transition-colors cursor-pointer shrink-0"
-            title="Son adımı geri al"
+            title={t('chain.input.undoTitle')}
           >
             <Undo2 className="w-4 h-4" />
-            <span className="hidden sm:inline">Geri Al</span>
+            <span className="hidden sm:inline">{t('chain.input.undo')}</span>
           </button>
         )}
       </div>
@@ -138,6 +168,8 @@ export function ChainInput() {
           {results.map((flag, idx) => {
             const active = idx === activeIndex;
             const isTarget = flag.code === target.code;
+            const localName = getCountryName(flag.code);
+            const enName = getCountryNameForLocale(flag.code, 'en');
             return (
               <li key={flag.code}>
                 <button
@@ -151,25 +183,25 @@ export function ChainInput() {
                   <div className="flex items-center gap-3">
                     <img
                       src={flag.image}
-                      alt={flag.names.tr}
+                      alt={localName}
                       className="w-8 h-6 object-cover rounded-sm border border-[#dfd5c2] shadow-2xs bg-[#f6f1e7]"
                     />
                     <div>
                       <div className="font-semibold text-sm text-[#22201d] flex items-center gap-2">
-                        <span>{flag.names.tr}</span>
+                        <span>{localName}</span>
                         {isTarget && (
                           <span className="text-[10px] font-bold uppercase tracking-wider px-1.5 py-0.5 rounded bg-[#2d7a4d] text-white">
-                            Hedef
+                            {t('chain.target')}
                           </span>
                         )}
                       </div>
-                      {flag.names.en !== flag.names.tr && (
-                        <div className="text-xs text-[#8a8073]">{flag.names.en}</div>
+                      {locale !== 'en' && enName !== localName && (
+                        <div className="text-xs text-[#8a8073]">{enName}</div>
                       )}
                     </div>
                   </div>
                   <span className="text-xs font-medium px-2.5 py-0.5 rounded-full bg-[#f6f1e7] border border-[#dfd5c2] text-[#6b6359]">
-                    {CONTINENT_LABELS[flag.continent]}
+                    {getContinentLabel(flag.continent)}
                   </span>
                 </button>
               </li>
@@ -180,7 +212,7 @@ export function ChainInput() {
 
       {open && hasQuery && results.length === 0 && (
         <div className="absolute left-0 right-0 mt-1 bg-[#fffdf9] border border-[#cfc3ac] rounded-2xl p-4 text-center text-sm text-[#6b6359] shadow-lg z-40">
-          Eşleşen veya henüz kullanılmamış ülke bulunamadı.
+          {t('chain.input.noResults')}
         </div>
       )}
     </div>

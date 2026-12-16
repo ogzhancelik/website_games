@@ -1,9 +1,9 @@
 import { BookOpen, ChevronDown, ChevronUp, Search } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { ALL_FLAGS } from '../../core/flags';
-import { CONTINENT_LABELS } from '../../core/labels';
 import { normalizeQuery } from '../../core/search';
 import type { Continent } from '../../core/types';
+import { getCountryName as getCountryNameForLocale, SUPPORTED_LOCALES, useI18n } from '../../i18n';
 import { useWordleStore } from './store';
 
 const CONTINENTS: Continent[] = [
@@ -16,6 +16,7 @@ const CONTINENTS: Continent[] = [
 ];
 
 export function FlagReferenceDrawer() {
+  const { locale, t, getCountryName, getContinentLabel } = useI18n();
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState('');
   const [continent, setContinent] = useState<'all' | Continent>('all');
@@ -24,8 +25,14 @@ export function FlagReferenceDrawer() {
   const guessedCodes = useMemo(() => new Set(guesses.map((g) => g.flag.code)), [guesses]);
 
   const sortedFlags = useMemo(
-    () => ALL_FLAGS.slice().sort((a, b) => a.names.tr.localeCompare(b.names.tr, 'tr')),
-    [],
+    () =>
+      ALL_FLAGS.slice().sort((a, b) =>
+        getCountryNameForLocale(a.code, locale).localeCompare(
+          getCountryNameForLocale(b.code, locale),
+          locale,
+        ),
+      ),
+    [locale],
   );
 
   const filtered = useMemo(() => {
@@ -34,9 +41,9 @@ export function FlagReferenceDrawer() {
       if (continent !== 'all' && f.continent !== continent) return false;
       if (!q) return true;
       return (
-        normalizeQuery(f.names.tr).includes(q) ||
-        normalizeQuery(f.names.en).includes(q) ||
-        f.aliases.some((a) => normalizeQuery(a).includes(q))
+        SUPPORTED_LOCALES.some((loc) =>
+          normalizeQuery(getCountryNameForLocale(f.code, loc)).includes(q),
+        ) || f.aliases.some((a) => normalizeQuery(a).includes(q))
       );
     });
   }, [sortedFlags, query, continent]);
@@ -52,10 +59,10 @@ export function FlagReferenceDrawer() {
           <BookOpen className="w-4 h-4 text-[#6b6359] shrink-0" />
           <div className="flex flex-col sm:flex-row sm:items-center sm:gap-2.5 min-w-0">
             <span className="font-display text-sm sm:text-base font-bold text-[#22201d]">
-              Bayrak Listesi ({ALL_FLAGS.length} Ülke)
+              {t('wordle.drawer.title', { count: filtered.length })}
             </span>
             <span className="text-[11px] sm:text-xs text-[#8a8073]">
-              {open ? 'Gizlemek için dokunun' : 'Tüm bayraklara göz atın'}
+              {open ? t('wordle.drawer.hideHint') : t('wordle.drawer.browseHint')}
             </span>
           </div>
         </div>
@@ -75,7 +82,7 @@ export function FlagReferenceDrawer() {
                 type="text"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Listede ülke ara..."
+                placeholder={t('wordle.drawer.searchPlaceholder')}
                 className="w-full pl-9 pr-3 py-2 sm:py-1.5 rounded-xl bg-[#f6f1e7] border border-[#dfd5c2] text-base sm:text-sm font-medium focus:outline-none focus:border-[#22201d]"
               />
             </div>
@@ -90,7 +97,7 @@ export function FlagReferenceDrawer() {
                     : 'bg-[#f6f1e7] text-[#595248] border-[#dfd5c2] hover:bg-[#ede5d5]'
                 }`}
               >
-                Tümü
+                {t('wordle.drawer.allContinents')}
               </button>
               {CONTINENTS.map((c) => (
                 <button
@@ -103,7 +110,7 @@ export function FlagReferenceDrawer() {
                       : 'bg-[#f6f1e7] text-[#595248] border-[#dfd5c2] hover:bg-[#ede5d5]'
                   }`}
                 >
-                  {CONTINENT_LABELS[c]}
+                  {getContinentLabel(c)}
                 </button>
               ))}
             </div>
@@ -112,6 +119,7 @@ export function FlagReferenceDrawer() {
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-2 sm:gap-2.5 max-h-[420px] sm:max-h-[520px] overflow-y-auto pr-0.5 sm:pr-1">
             {filtered.map((flag) => {
               const tried = guessedCodes.has(flag.code);
+              const name = getCountryName(flag.code);
               return (
                 <div
                   key={flag.code}
@@ -123,13 +131,13 @@ export function FlagReferenceDrawer() {
                 >
                   <img
                     src={flag.image}
-                    alt={flag.names.tr}
+                    alt={name}
                     loading="lazy"
                     className="w-9 sm:w-11 aspect-[4/3] object-cover rounded-sm border border-[#dfd5c2] shrink-0 bg-[#f6f1e7]"
                   />
                   <div className="min-w-0">
-                    <div className="text-xs font-bold text-[#22201d] truncate" title={flag.names.tr}>
-                      {flag.names.tr}
+                    <div className="text-xs font-bold text-[#22201d] truncate" title={name}>
+                      {name}
                     </div>
                   </div>
                 </div>

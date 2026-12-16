@@ -2,14 +2,8 @@ import { Check, ChevronDown, ChevronUp, X } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { LayoutPreviewSvg, SymbolPreviewSvg } from '../../components/FlagAttributeIcons';
 import { deriveHints, type HintStatus } from '../../core/hints';
-import {
-  ALL_COLORS,
-  ALL_LAYOUTS,
-  ALL_SYMBOLS,
-  COLOR_META,
-  LAYOUT_LABELS,
-  SYMBOL_LABELS,
-} from '../../core/labels';
+import { ALL_COLORS, ALL_LAYOUTS, ALL_SYMBOLS, COLOR_META } from '../../core/labels';
+import { useI18n } from '../../i18n';
 import { useWordleStore } from './store';
 
 const STATUS_ORDER: Record<HintStatus, number> = {
@@ -33,6 +27,7 @@ function statusCardClasses(status: HintStatus): string {
 }
 
 export function HintPanel() {
+  const { t, getColorLabel, getSymbolLabel, getLayoutLabel } = useI18n();
   const { guesses } = useWordleStore();
   const [showAllColors, setShowAllColors] = useState(false);
   const [showAllSymbols, setShowAllSymbols] = useState(false);
@@ -57,7 +52,7 @@ export function HintPanel() {
 
   return (
     <section className="grid grid-cols-1 lg:grid-cols-3 gap-3 sm:gap-4 items-start">
-      {/* 1. Renkler */}
+      {/* 1. Colors */}
       <div className="bg-[#fffdf9] border border-[#dfd5c2] rounded-2xl p-3.5 sm:p-4 shadow-2xs">
         <button
           type="button"
@@ -66,7 +61,7 @@ export function HintPanel() {
           aria-expanded={showAllColors}
         >
           <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#595248] group-hover:text-[#22201d] transition-colors">
-            Renkler
+            {t('wordle.hints.colorsTitle')}
             {showAllColors ? (
               <ChevronUp className="w-4 h-4 text-[#8a8073] group-hover:text-[#22201d]" />
             ) : (
@@ -74,12 +69,12 @@ export function HintPanel() {
             )}
           </span>
           <span className="text-[11px] font-medium text-[#8a8073]">
-            {showAllColors ? 'Sadece ipuçları' : 'Tümünü gör'}
+            {showAllColors ? t('wordle.hints.onlyHints') : t('wordle.hints.showAll')}
           </span>
         </button>
 
         {visibleColors.length === 0 ? (
-          <p className="text-xs text-[#9a9083] py-1">Henüz ipucu yok.</p>
+          <p className="text-xs text-[#9a9083] py-1">{t('wordle.hints.noHintsYet')}</p>
         ) : (
           <div className="flex flex-wrap gap-2">
             {visibleColors.map((color) => {
@@ -97,7 +92,7 @@ export function HintPanel() {
                     }}
                     className="w-3.5 h-3.5 rounded-full border shrink-0"
                   />
-                  <span>{meta.tr}</span>
+                  <span>{getColorLabel(color)}</span>
                   {st === 'confirmed' && <Check className="w-3.5 h-3.5 text-[#2d7a4d]" />}
                   {st === 'eliminated' && <X className="w-3.5 h-3.5 text-[#c44932]" />}
                 </span>
@@ -107,7 +102,7 @@ export function HintPanel() {
         )}
       </div>
 
-      {/* 2. Semboller */}
+      {/* 2. Symbols */}
       <div className="bg-[#fffdf9] border border-[#dfd5c2] rounded-2xl p-3.5 sm:p-4 shadow-2xs">
         <button
           type="button"
@@ -116,7 +111,7 @@ export function HintPanel() {
           aria-expanded={showAllSymbols}
         >
           <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#595248] group-hover:text-[#22201d] transition-colors">
-            Semboller
+            {t('wordle.hints.symbolsTitle')}
             {showAllSymbols ? (
               <ChevronUp className="w-4 h-4 text-[#8a8073] group-hover:text-[#22201d]" />
             ) : (
@@ -124,12 +119,12 @@ export function HintPanel() {
             )}
           </span>
           <span className="text-[11px] font-medium text-[#8a8073]">
-            {showAllSymbols ? 'Sadece ipuçları' : 'Tümünü gör'}
+            {showAllSymbols ? t('wordle.hints.onlyHints') : t('wordle.hints.showAll')}
           </span>
         </button>
 
         {visibleSymbols.length === 0 ? (
-          <p className="text-xs text-[#9a9083] py-1">Henüz ipucu yok.</p>
+          <p className="text-xs text-[#9a9083] py-1">{t('wordle.hints.noHintsYet')}</p>
         ) : (
           <div className="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-3 gap-2">
             {visibleSymbols.map((sym) => {
@@ -146,7 +141,7 @@ export function HintPanel() {
                     <X className="w-3.5 h-3.5 text-[#c44932] absolute top-1.5 right-1.5" />
                   )}
                   <SymbolPreviewSvg symbol={sym} className="w-6.5 h-6.5" />
-                  <span className="text-[11px] leading-tight">{SYMBOL_LABELS[sym]}</span>
+                  <span className="text-[11px] leading-tight">{getSymbolLabel(sym)}</span>
                 </div>
               );
             })}
@@ -154,7 +149,7 @@ export function HintPanel() {
         )}
       </div>
 
-      {/* 3. Biçim / Düzen */}
+      {/* 3. Layout */}
       <div className="bg-[#fffdf9] border border-[#dfd5c2] rounded-2xl p-3.5 sm:p-4 shadow-2xs">
         <button
           type="button"
@@ -163,7 +158,7 @@ export function HintPanel() {
           aria-expanded={showAllLayouts}
         >
           <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#595248] group-hover:text-[#22201d] transition-colors">
-            Biçim / Düzen
+            {t('wordle.hints.layoutsTitle')}
             {showAllLayouts ? (
               <ChevronUp className="w-4 h-4 text-[#8a8073] group-hover:text-[#22201d]" />
             ) : (
@@ -171,12 +166,12 @@ export function HintPanel() {
             )}
           </span>
           <span className="text-[11px] font-medium text-[#8a8073]">
-            {showAllLayouts ? 'Sadece ipuçları' : 'Tümünü gör'}
+            {showAllLayouts ? t('wordle.hints.onlyHints') : t('wordle.hints.showAll')}
           </span>
         </button>
 
         {visibleLayouts.length === 0 ? (
-          <p className="text-xs text-[#9a9083] py-1">Henüz ipucu yok.</p>
+          <p className="text-xs text-[#9a9083] py-1">{t('wordle.hints.noHintsYet')}</p>
         ) : (
           <div className="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-3 gap-2">
             {visibleLayouts.map((lay) => {
@@ -193,7 +188,7 @@ export function HintPanel() {
                     <X className="w-3.5 h-3.5 text-[#c44932] absolute top-1.5 right-1.5" />
                   )}
                   <LayoutPreviewSvg layout={lay} className="w-10 h-7" />
-                  <span className="text-[11px] leading-tight">{LAYOUT_LABELS[lay]}</span>
+                  <span className="text-[11px] leading-tight">{getLayoutLabel(lay)}</span>
                 </div>
               );
             })}
