@@ -235,7 +235,6 @@
     },
     "welcome": {
       "title": "Nasıl Oynanır?",
-      "subtitle": "Gizli bayrağı 6 ipucu sütunuyla tahmin et. İşte örnek bir oyun:",
       "legendGreen": "Yeşil = Aynı",
       "legendYellow": "Sarı = Yakın / Ortak",
       "legendRed": "Kırmızı = Farklı",

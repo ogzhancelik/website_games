@@ -235,7 +235,6 @@
     },
     "welcome": {
       "title": "How to Play",
-      "subtitle": "Find the mystery flag using 6 clue columns. Here is a quick example:",
       "legendGreen": "Green = Exact",
       "legendYellow": "Yellow = Close / Shared",
       "legendRed": "Red = No match",

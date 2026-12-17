@@ -12,7 +12,7 @@ interface WelcomeDemoModalProps {
 }
 
 const DEMO_TARGET_CODE = 'nl';
-const DEMO_GUESS_CODES = ['jp', 'it', 'fr', 'nl'] as const;
+const DEMO_GUESS_CODES = ['jp', 'it', 'nl'] as const;
 
 const VERDICT_STYLES: Record<Verdict, string> = {
   match: 'bg-[#2d7a4d] border-[#215e3a] text-white',
@@ -40,8 +40,13 @@ function MiniCell({
   const { t, getColorLabel } = useI18n();
   const isNumeric = cell.categoryId === 'colorCount' || cell.categoryId === 'symbolCount';
   const isColorsOnly = cell.categoryId === 'colors' && cell.colorDots && cell.colorDots.length > 0;
+  const hiddenSecondaryTexts = new Set([
+    t('comparison.differentBandDirection'),
+    t('comparison.higher'),
+    t('comparison.lower'),
+  ]);
   const showSecondary =
-    Boolean(cell.secondaryText) && cell.secondaryText !== t('comparison.differentBandDirection');
+    Boolean(cell.secondaryText) && !hiddenSecondaryTexts.has(cell.secondaryText ?? '');
 
   return (
     <div
@@ -159,22 +164,17 @@ export function WelcomeDemoModal({ open, onClose }: WelcomeDemoModalProps) {
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}
-        <div className="flex items-start justify-between gap-3 border-b border-[#ece4d4] pb-2.5">
+        <div className="flex items-center justify-between gap-3 border-b border-[#ece4d4] pb-2.5">
           <div className="flex items-center gap-2.5 min-w-0">
             <div className="w-8 h-8 rounded-xl bg-[#22201d] text-[#fffdf9] flex items-center justify-center shrink-0">
               <FlagIcon className="w-4 h-4" />
             </div>
-            <div className="min-w-0">
-              <h2
-                id="welcome-demo-title"
-                className="font-display text-base sm:text-lg font-bold text-[#22201d] leading-tight"
-              >
-                {t('wordle.welcome.title')}
-              </h2>
-              <p className="text-xs text-[#6b6359] mt-0.5">
-                {t('wordle.welcome.subtitle')}
-              </p>
-            </div>
+            <h2
+              id="welcome-demo-title"
+              className="font-display text-base sm:text-lg font-bold text-[#22201d] leading-tight min-w-0"
+            >
+              {t('wordle.welcome.title')}
+            </h2>
           </div>
           <button
             type="button"

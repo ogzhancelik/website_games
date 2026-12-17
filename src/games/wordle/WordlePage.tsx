@@ -6,10 +6,10 @@ import { ResultBanner } from './ResultBanner';
 
 export function WordlePage() {
   return (
-    <main className="max-w-[1360px] mx-auto px-3 sm:px-6 py-3.5 sm:py-6 space-y-3.5 sm:space-y-5">
+    <main className="max-w-[1360px] mx-auto px-3 sm:px-6 py-3.5 sm:py-6 flex flex-col gap-3.5 sm:gap-5">
+      <GuessInput />
       <div className="flex flex-col gap-3.5 sm:gap-5">
         <ResultBanner className="order-2 lg:order-1" />
-        <GuessInput />
         <div className="order-1 lg:order-2">
           <ComparisonBoard />
         </div>

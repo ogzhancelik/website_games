@@ -234,23 +234,11 @@ export function ComparisonBoard() {
         })}
 
         {status === 'playing' && emptyCount > 0 && (
-          <div className="rounded-2xl border border-dashed border-[#d8ccb6] bg-[#efe8da]/50 p-3.5 text-center space-y-2">
+          <div className="rounded-2xl border border-dashed border-[#d8ccb6] bg-[#efe8da]/50 p-3.5 text-center">
             {localizedGuesses.length === 0 ? (
-              <>
-                <p className="text-xs font-semibold text-[#595248]">
-                  {t('wordle.board.emptyPrompt', { max: MAX_GUESSES })}
-                </p>
-                <div className="flex flex-wrap items-center justify-center gap-1.5">
-                  {categories.map((cat) => (
-                    <span
-                      key={cat.id}
-                      className="text-[11px] font-semibold px-2 py-0.5 rounded-lg bg-[#fffdf9]/80 border border-[#dfd5c2] text-[#6b6359]"
-                    >
-                      {cat.label}
-                    </span>
-                  ))}
-                </div>
-              </>
+              <p className="text-xs font-semibold text-[#595248]">
+                {t('wordle.board.emptyPrompt', { max: MAX_GUESSES })}
+              </p>
             ) : (
               <div className="flex items-center justify-between text-xs text-[#6b6359]">
                 <span className="flex items-center gap-2 font-medium">

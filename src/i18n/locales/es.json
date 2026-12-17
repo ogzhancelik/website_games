@@ -235,7 +235,6 @@
     },
     "welcome": {
       "title": "¿Cómo Jugar?",
-      "subtitle": "Adivina la bandera oculta usando 6 columnas de pistas. Aquí tienes un ejemplo:",
       "legendGreen": "Verde = Exacto",
       "legendYellow": "Amarillo = Cerca / Común",
       "legendRed": "Rojo = Sin coincidencia",
