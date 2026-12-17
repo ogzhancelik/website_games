@@ -81,10 +81,6 @@ export function ChainHelpModal({ open, onClose }: ChainHelpModalProps) {
             <strong>{t('chain.help.rulePairStrong')}</strong>
             {t('chain.help.rulePairPart2')}
           </li>
-          <li>
-            <strong>{t('chain.help.ruleUndoTitle')}</strong>
-            {t('chain.help.ruleUndoBody')}
-          </li>
         </ul>
       </div>
     </div>

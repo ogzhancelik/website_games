@@ -1,18 +1,68 @@
-import { ArrowRight, RotateCcw, Trophy } from 'lucide-react';
-import { useEffect, useRef } from 'react';
+import { ArrowRight, RotateCcw, Share2, Trophy } from 'lucide-react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { DailyCountdown } from '../../components/DailyCountdown';
+import { ShareResultModal } from '../../components/ShareResultModal';
 import { getSharedFeatures } from '../../core/flagChain';
 import { useGameModeStore } from '../../core/gameMode';
 import { useI18n } from '../../i18n';
 import { FeatureBadges } from './FeatureBadges';
+import { buildChainShareText, getChainShareUrl } from './share';
 import { useChainStore } from './store';
 
 export function ChainResultBanner({ className = '' }: { className?: string }) {
   const { t, getCountryName } = useI18n();
-  const { start, target, steps, optimalPath, status, startNewGame } = useChainStore();
+  const {
+    start,
+    target,
+    steps,
+    optimalPath,
+    status,
+    activeMode,
+    activeDailyDate,
+    startNewGame,
+  } = useChainStore();
   const mode = useGameModeStore((s) => s.mode);
+  const [shareOpen, setShareOpen] = useState(false);
   const bannerRef = useRef<HTMLElement>(null);
   const prevStatusRef = useRef(status);
+
+  const movesCount = steps.filter((s) => !s.autoCompleted).length;
+  const optimalMoves = Math.max(1, optimalPath.length - 2);
+
+  const { spoilerFreeText, withSpoilersText } = useMemo(() => {
+    if (status === 'playing') {
+      return { spoilerFreeText: '', withSpoilersText: '' };
+    }
+    const common = {
+      start,
+      target,
+      steps,
+      optimalPath,
+      status,
+      mode: activeMode,
+      dailyDate: activeDailyDate,
+      gameTitle: t('nav.game2'),
+      endlessLabel: t('wordle.share.endlessLabel'),
+      movesLabel: t('chain.moves', { count: movesCount }),
+      getCountryName,
+      shareUrl: getChainShareUrl(),
+    };
+    return {
+      spoilerFreeText: buildChainShareText({ ...common, includeSpoilers: false }),
+      withSpoilersText: buildChainShareText({ ...common, includeSpoilers: true }),
+    };
+  }, [
+    start,
+    target,
+    steps,
+    optimalPath,
+    status,
+    activeMode,
+    activeDailyDate,
+    movesCount,
+    t,
+    getCountryName,
+  ]);
 
   useEffect(() => {
     const prevStatus = prevStatusRef.current;
@@ -36,13 +86,12 @@ export function ChainResultBanner({ className = '' }: { className?: string }) {
 
   if (status === 'playing') return null;
 
-  const movesCount = steps.filter((s) => !s.autoCompleted).length;
-  const optimalMoves = Math.max(1, optimalPath.length - 2);
   const isWon = status === 'won';
   const isOptimal = isWon && movesCount <= optimalMoves;
 
   return (
-    <section
+    <>
+      <section
       ref={bannerRef}
       className={`max-w-2xl mx-auto w-full rounded-2xl border p-5 shadow-sm animate-tile space-y-4 ${
         isWon ? 'bg-[#eef7f1] border-[#b7dec5]' : 'bg-[#fbf4eb] border-[#e2c9a6]'
@@ -76,18 +125,29 @@ export function ChainResultBanner({ className = '' }: { className?: string }) {
           </div>
         </div>
 
-        {mode === 'daily' ? (
-          <DailyCountdown />
-        ) : (
+        <div className="flex flex-wrap items-center gap-2 shrink-0">
           <button
             type="button"
-            onClick={() => startNewGame()}
-            className="px-4 py-2.5 rounded-xl bg-[#22201d] hover:bg-[#383530] text-[#fffdf9] text-sm font-semibold flex items-center justify-center gap-2 shrink-0 cursor-pointer transition-colors"
+            onClick={() => setShareOpen(true)}
+            className="px-4 py-2.5 rounded-xl bg-[#2d7a4d] hover:bg-[#25663f] text-white text-sm font-semibold flex items-center justify-center gap-2 shadow-xs transition-all cursor-pointer active:scale-[0.98]"
           >
-            <RotateCcw className="w-4 h-4" />
-            {t('nav.newGame')}
+            <Share2 className="w-4 h-4" />
+            {t('wordle.share.button')}
           </button>
-        )}
+
+          {mode === 'daily' ? (
+            <DailyCountdown />
+          ) : (
+            <button
+              type="button"
+              onClick={() => startNewGame()}
+              className="px-4 py-2.5 rounded-xl bg-[#22201d] hover:bg-[#383530] text-[#fffdf9] text-sm font-semibold flex items-center justify-center gap-2 shrink-0 cursor-pointer transition-colors"
+            >
+              <RotateCcw className="w-4 h-4" />
+              {t('nav.newGame')}
+            </button>
+          )}
+        </div>
       </div>
 
       {/* Show an example optimal path when the user gave up or took more than optimal steps */}
@@ -128,6 +188,16 @@ export function ChainResultBanner({ className = '' }: { className?: string }) {
           </div>
         </div>
       )}
-    </section>
+      </section>
+
+      <ShareResultModal
+        open={shareOpen}
+        onClose={() => setShareOpen(false)}
+        spoilerFreeText={spoilerFreeText}
+        withSpoilersText={withSpoilersText}
+        spoilerFreeHint={t('chain.share.spoilerFreeHint')}
+        withSpoilersHint={t('chain.share.withSpoilersHint')}
+      />
+    </>
   );
 }

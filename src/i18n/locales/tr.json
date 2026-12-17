@@ -5,7 +5,21 @@
     "name": "Türkçe",
     "shortName": "TR",
     "pageTitle": "Flagsle — Günlük Bayrak ve Ülke Tahmin Oyunu",
-    "description": "Flagsle ile her gün yeni bayrak, bayrak zinciri ve ülke tahmin bulmacaları çöz. Renkler, biçimler, semboller ve kıta ipuçlarıyla dünya bayraklarını keşfet."
+    "description": "Flagsle ile her gün yeni bayrak, bayrak zinciri ve ülke tahmin bulmacaları çöz. Renkler, biçimler, semboller ve kıta ipuçlarıyla dünya bayraklarını keşfet.",
+    "pages": {
+      "wordle": {
+        "title": "Flagsle — Günlük Bayrak Tahmin Oyunu",
+        "description": "Her gün yeni bir dünya bayrağını renk, biçim, sembol ve kıta ipuçlarıyla 5 tahminde bul."
+      },
+      "chain": {
+        "title": "Bayrak Zinciri — Flagsle",
+        "description": "Ortak renk, biçim ve sembol özellikleriyle başlangıç bayrağından hedef bayrağa en kısa zinciri kur."
+      },
+      "countryWordle": {
+        "title": "Ülke Bulma — Flagsle",
+        "description": "Kıta, kişi başı GSYİH, nüfus ve yüzölçümü ipuçlarıyla gizli ülkeyi 6 tahminde bul."
+      }
+    }
   },
   "languages": {
     "label": "Dil",
@@ -20,7 +34,7 @@
   "nav": {
     "game1": "Flagsle",
     "game2": "Bayrak Zinciri",
-    "game3": "Ülke Wordle",
+    "game3": "Ülke Bulma",
     "game1Short": "Bayrak",
     "game2Short": "Zincir",
     "game3Short": "Ülke",
@@ -258,8 +272,6 @@
     "input": {
       "placeholder": "{{country}} ile en az 2 kategoride (renk/biçim/sembol) ortak ülke yazın...",
       "moveCounter": "Hamle {{count}}",
-      "undo": "Geri Al",
-      "undoTitle": "Son adımı geri al",
       "noResults": "Eşleşen veya henüz kullanılmamış ülke bulunamadı."
     },
     "errors": {
@@ -315,9 +327,11 @@
       "rulePairTitle": "• Başlangıç ve Hedef Seçimi:",
       "rulePairPart1": " En kısa çözümü en az ",
       "rulePairStrong": "2 ara bayrak",
-      "rulePairPart2": " gerektiren çiftler seçilir.",
-      "ruleUndoTitle": "• Geri Al:",
-      "ruleUndoBody": " İstediğiniz zaman son adımı geri alıp farklı bir yoldan deneyebilirsiniz."
+      "rulePairPart2": " gerektiren çiftler seçilir."
+    },
+    "share": {
+      "spoilerFreeHint": "Başlangıç, hedef ve hamle sayısını paylaşır; ara bayrakları gizler.",
+      "withSpoilersHint": "Başlangıçtan hedefe kurduğun tüm zinciri ve ülke adlarını gösterir."
     },
     "placeholder": {
       "title": "2. Oyun Yakında",
@@ -590,8 +604,12 @@
       "areaLabel": "Yüzölçümü:",
       "startNewGame": "Yeni Oyun Başlat"
     },
+    "share": {
+      "spoilerFreeHint": "Sadece renkli kareleri ve okları paylaşır, tahmin ettiğin ülkeleri gizler.",
+      "withSpoilersHint": "Her satırda tahmin ettiğin ülkeleri ve bayraklarını gösterir."
+    },
     "help": {
-      "title": "Ülke Wordle — Nasıl Oynanır?",
+      "title": "Ülke Bulma — Nasıl Oynanır?",
       "closeAria": "Kapat",
       "introPrefix": "Gizli ülkeyi ",
       "introStrong": "{{max}} tahminde",

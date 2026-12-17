@@ -5,7 +5,21 @@
     "name": "Español",
     "shortName": "ES",
     "pageTitle": "Flagsle — Juego Diario de Banderas y Países",
-    "description": "Resuelve rompecabezas diarios de banderas, cadenas de banderas y países en Flagsle usando pistas de colores, diseño, símbolos y regiones."
+    "description": "Resuelve rompecabezas diarios de banderas, cadenas de banderas y países en Flagsle usando pistas de colores, diseño, símbolos y regiones.",
+    "pages": {
+      "wordle": {
+        "title": "Flagsle — Juego Diario de Banderas",
+        "description": "Adivina la bandera secreta en 5 intentos usando pistas de colores, diseño, símbolos y región."
+      },
+      "chain": {
+        "title": "Cadena de Banderas — Flagsle",
+        "description": "Conecta la bandera inicial con la objetivo en los menos movimientos posibles usando colores, diseños y símbolos en común."
+      },
+      "countryWordle": {
+        "title": "Adivina el País — Flagsle",
+        "description": "Adivina el país secreto en 6 intentos usando pistas de región, PIB per cápita, población y superficie."
+      }
+    }
   },
   "languages": {
     "label": "Idioma",
@@ -20,7 +34,7 @@
   "nav": {
     "game1": "Flagsle",
     "game2": "Cadena de Banderas",
-    "game3": "Wordle de Países",
+    "game3": "Adivina el País",
     "game1Short": "Banderas",
     "game2Short": "Cadena",
     "game3Short": "Países",
@@ -258,8 +272,6 @@
     "input": {
       "placeholder": "Escribe un país que comparta al menos 2 categorías (color/diseño/símbolo) con {{country}}...",
       "moveCounter": "Paso {{count}}",
-      "undo": "Deshacer",
-      "undoTitle": "Deshacer el último paso",
       "noResults": "No se encontró ningún país coincidente o sin usar."
     },
     "errors": {
@@ -315,9 +327,11 @@
       "rulePairTitle": "• Selección de Inicio y Objetivo:",
       "rulePairPart1": " Se eligen pares cuya solución más corta requiere al menos ",
       "rulePairStrong": "2 banderas puente",
-      "rulePairPart2": ".",
-      "ruleUndoTitle": "• Deshacer:",
-      "ruleUndoBody": " Puedes deshacer el último paso en cualquier momento para probar otra ruta."
+      "rulePairPart2": "."
+    },
+    "share": {
+      "spoilerFreeHint": "Comparte inicio, objetivo y número de movimientos ocultando las banderas puente.",
+      "withSpoilersHint": "Muestra toda la cadena de banderas y nombres de países de inicio a objetivo."
     },
     "placeholder": {
       "title": "Juego 2 Próximamente",
@@ -590,8 +604,12 @@
       "areaLabel": "Superficie:",
       "startNewGame": "Nuevo Juego"
     },
+    "share": {
+      "spoilerFreeHint": "Comparte solo la cuadrícula de colores y flechas ocultando los países que probaste.",
+      "withSpoilersHint": "Muestra los países y banderas que probaste en cada fila."
+    },
     "help": {
-      "title": "Wordle de Países — Cómo jugar",
+      "title": "Adivina el País — Cómo jugar",
       "closeAria": "Cerrar",
       "introPrefix": "Adivina el país secreto en ",
       "introStrong": "{{max}} intentos",

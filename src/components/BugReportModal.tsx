@@ -13,8 +13,15 @@ interface BugReportModalProps {
 const BUG_REPORT_ENDPOINT = '/api/bug-report';
 
 function getGameName(pathname: string): string {
-  if (pathname === '/oyun2') return 'Flag Chain (/oyun2)';
-  if (pathname === '/oyun3') return 'Country Wordle (/oyun3)';
+  if (pathname === '/flag-chain' || pathname === '/oyun2') return 'Flag Chain (/flag-chain)';
+  if (
+    pathname === '/country-guesser' ||
+    pathname === '/country-flagsle' ||
+    pathname === '/country-wordle' ||
+    pathname === '/oyun3'
+  ) {
+    return 'Country Guesser (/country-guesser)';
+  }
   if (pathname === '/review') return 'Review (/review)';
   return `Flagsle (${pathname})`;
 }

@@ -38,13 +38,17 @@ function markWelcomeDemoSeen(): void {
 }
 
 function AppShell() {
-  const { t } = useI18n();
+  const { t, locale } = useI18n();
   const [helpOpen, setHelpOpen] = useState(false);
   const [bugReportOpen, setBugReportOpen] = useState(false);
   const location = useLocation();
   const isWordle = location.pathname === '/' || location.pathname === '/wordle';
-  const isGame2 = location.pathname === '/oyun2';
-  const isGame3 = location.pathname === '/oyun3';
+  const isGame2 = location.pathname === '/flag-chain' || location.pathname === '/oyun2';
+  const isGame3 =
+    location.pathname === '/country-guesser' ||
+    location.pathname === '/country-flagsle' ||
+    location.pathname === '/country-wordle' ||
+    location.pathname === '/oyun3';
   const [welcomeOpen, setWelcomeOpen] = useState(() => isWordle && !hasSeenWelcomeDemo());
 
   const handleCloseWelcome = () => {
@@ -67,6 +71,25 @@ function AppShell() {
     useChainStore.getState().syncMode(mode, daily);
     useCountryWordleStore.getState().syncMode(mode, daily);
   }, [mode, daily]);
+
+  useEffect(() => {
+    const pageTitle = isGame2
+      ? t('meta.pages.chain.title')
+      : isGame3
+        ? t('meta.pages.countryWordle.title')
+        : t('meta.pages.wordle.title');
+    const pageDesc = isGame2
+      ? t('meta.pages.chain.description')
+      : isGame3
+        ? t('meta.pages.countryWordle.description')
+        : t('meta.pages.wordle.description');
+
+    document.title = pageTitle;
+    const descEl = document.querySelector('meta[name="description"]');
+    if (descEl) {
+      descEl.setAttribute('content', pageDesc);
+    }
+  }, [isGame2, isGame3, locale, t]);
 
   useEffect(() => {
     if (!justUnlockedNotice) return;
@@ -102,8 +125,12 @@ function AppShell() {
         <Routes>
           <Route path="/" element={<WordlePage />} />
           <Route path="/wordle" element={<WordlePage />} />
-          <Route path="/oyun2" element={<ChainPage />} />
-          <Route path="/oyun3" element={<CountryWordlePage />} />
+          <Route path="/flag-chain" element={<ChainPage />} />
+          <Route path="/country-guesser" element={<CountryWordlePage />} />
+          <Route path="/country-flagsle" element={<Navigate to="/country-guesser" replace />} />
+          <Route path="/country-wordle" element={<Navigate to="/country-guesser" replace />} />
+          <Route path="/oyun2" element={<Navigate to="/flag-chain" replace />} />
+          <Route path="/oyun3" element={<Navigate to="/country-guesser" replace />} />
           {import.meta.env.DEV && <Route path="/review" element={<ReviewPage />} />}
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>

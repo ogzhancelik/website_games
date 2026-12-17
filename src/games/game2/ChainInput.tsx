@@ -1,4 +1,4 @@
-import { AlertCircle, Search, Undo2 } from 'lucide-react';
+import { AlertCircle, Search } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { canLinkFlags } from '../../core/flagChain';
 import { ALL_FLAGS } from '../../core/flags';
@@ -9,8 +9,7 @@ import { useChainStore, type ChainError } from './store';
 
 export function ChainInput() {
   const { locale, t, getCountryName, getContinentLabel } = useI18n();
-  const { start, target, steps, status, error, submitStep, undoLastStep, clearError } =
-    useChainStore();
+  const { start, target, steps, status, error, submitStep, clearError } = useChainStore();
   const unlockEndless = useGameModeStore((s) => s.unlockEndless);
   const [query, setQuery] = useState('');
   const [open, setOpen] = useState(false);
@@ -181,17 +180,6 @@ export function ChainInput() {
           </span>
         </div>
 
-        {steps.length > 0 && (
-          <button
-            type="button"
-            onClick={undoLastStep}
-            className="px-3.5 py-3 rounded-2xl bg-[#fffdf9] hover:bg-[#ede5d5] border-2 border-[#cfc3ac] text-[#22201d] text-sm font-semibold flex items-center gap-1.5 transition-colors cursor-pointer shrink-0"
-            title={t('chain.input.undoTitle')}
-          >
-            <Undo2 className="w-4 h-4" />
-            <span className="hidden sm:inline">{t('chain.input.undo')}</span>
-          </button>
-        )}
       </div>
 
       {errorMessage && (

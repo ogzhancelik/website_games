@@ -74,11 +74,10 @@ function LanguageSwitcher() {
                 <button
                   type="button"
                   onClick={() => choose(code)}
-                  className={`w-full px-3 py-2 text-left text-xs sm:text-sm flex items-center justify-between gap-2 transition-colors cursor-pointer ${
-                    selected
-                      ? 'bg-[#ede5d5] font-bold text-[#22201d]'
-                      : 'text-[#4f4940] hover:bg-[#f6f1e7] font-medium'
-                  }`}
+                  className={`w-full px-3 py-2 text-left text-xs sm:text-sm flex items-center justify-between gap-2 transition-colors cursor-pointer ${selected
+                    ? 'bg-[#ede5d5] font-bold text-[#22201d]'
+                    : 'text-[#4f4940] hover:bg-[#f6f1e7] font-medium'
+                    }`}
                 >
                   <span>{LOCALES[code].meta.name}</span>
                   {selected && <Check className="w-3.5 h-3.5 text-[#2d7a4d] shrink-0" />}
@@ -96,8 +95,12 @@ export function Navbar({ onOpenHelp, onOpenBugReport }: NavbarProps) {
   const { locale, setLocale, t } = useI18n();
   const location = useLocation();
   const isWordle = location.pathname === '/' || location.pathname === '/wordle';
-  const isGame2 = location.pathname === '/oyun2';
-  const isGame3 = location.pathname === '/oyun3';
+  const isGame2 = location.pathname === '/flag-chain' || location.pathname === '/oyun2';
+  const isGame3 =
+    location.pathname === '/country-guesser' ||
+    location.pathname === '/country-flagsle' ||
+    location.pathname === '/country-wordle' ||
+    location.pathname === '/oyun3';
   const isReview = location.pathname === '/review';
   const [mobileDrawerOpen, setMobileDrawerOpen] = useState(false);
 
@@ -126,24 +129,24 @@ export function Navbar({ onOpenHelp, onOpenBugReport }: NavbarProps) {
     giveUpLabel?: string;
     giveUpTitle?: string;
   } | null = isWordle
-    ? {
+      ? {
         status: wordle.status,
         onNewGame: () => wordle.startNewGame(),
       }
-    : isGame2
-      ? {
+      : isGame2
+        ? {
           status: chain.status,
           onNewGame: () => chain.startNewGame(),
         }
-      : isGame3
-        ? {
+        : isGame3
+          ? {
             status: countryWordle.status,
             onNewGame: () => countryWordle.startNewGame(),
             onGiveUp: countryWordle.giveUp,
             giveUpLabel: t('nav.showAnswer'),
             giveUpTitle: t('nav.showCountryAnswerTitle'),
           }
-        : null;
+          : null;
 
   return (
     <>
@@ -162,31 +165,29 @@ export function Navbar({ onOpenHelp, onOpenBugReport }: NavbarProps) {
             </button>
 
             <Link to="/" className="flex items-center gap-2 sm:gap-2.5 group min-w-0">
-            <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-[#22201d] text-[#fffdf9] flex items-center justify-center shadow-sm group-hover:bg-[#2d7a4d] transition-colors shrink-0">
-              <FlagIcon className="w-4 h-4" />
-            </div>
-            <div className="flex items-center min-w-0">
-              <span className="font-display text-lg sm:text-xl font-bold tracking-tight text-[#22201d] truncate">
-                {t('app.brand')}
-              </span>
-            </div>
-          </Link>
+              <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-[#22201d] text-[#fffdf9] flex items-center justify-center shadow-sm group-hover:bg-[#2d7a4d] transition-colors shrink-0">
+                <FlagIcon className="w-4 h-4" />
+              </div>
+              <div className="flex items-center min-w-0">
+                <span className="font-display text-lg sm:text-xl font-bold tracking-tight text-[#22201d] truncate">
+                  {t('app.brand')}
+                </span>
+              </div>
+            </Link>
 
-          <nav className="hidden md:flex items-center gap-1 bg-[#ede5d5]/70 p-1 rounded-xl border border-[#dfd5c2]">
-            <Link
-              to="/"
-              className={`px-3.5 py-1.5 rounded-lg text-sm font-semibold transition-all ${
-                isWordle
+            <nav className="hidden md:flex items-center gap-1 bg-[#ede5d5]/70 p-1 rounded-xl border border-[#dfd5c2]">
+              <Link
+                to="/"
+                className={`px-3.5 py-1.5 rounded-lg text-sm font-semibold transition-all ${isWordle
                   ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
                   : 'text-[#6b6359] hover:text-[#22201d]'
-              }`}
-            >
-              {t('nav.game1')}
-            </Link>
-            <Link
-              to="/oyun2"
-              className={`px-3.5 py-1.5 rounded-lg text-sm font-semibold transition-all ${
-                isGame2
+                  }`}
+              >
+                {t('nav.game1')}
+              </Link>
+              <Link
+                to="/flag-chain"
+                className={`px-3.5 py-1.5 rounded-lg text-sm font-semibold transition-all ${isGame2
                   ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
                   : 'text-[#6b6359] hover:text-[#22201d]'
               }`}
@@ -194,122 +195,119 @@ export function Navbar({ onOpenHelp, onOpenBugReport }: NavbarProps) {
               {t('nav.game2')}
             </Link>
             <Link
-              to="/oyun3"
+              to="/country-guesser"
               className={`px-3.5 py-1.5 rounded-lg text-sm font-semibold transition-all ${
                 isGame3
                   ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
                   : 'text-[#6b6359] hover:text-[#22201d]'
-              }`}
-            >
-              {t('nav.game3')}
-            </Link>
-            {import.meta.env.DEV && (
-              <Link
-                to="/review"
-                className={`px-3.5 py-1.5 rounded-lg text-sm font-semibold transition-all flex items-center gap-1.5 ${
-                  isReview
+                  }`}
+              >
+                {t('nav.game3')}
+              </Link>
+              {import.meta.env.DEV && (
+                <Link
+                  to="/review"
+                  className={`px-3.5 py-1.5 rounded-lg text-sm font-semibold transition-all flex items-center gap-1.5 ${isReview
                     ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
                     : 'text-[#6b6359] hover:text-[#22201d]'
-                }`}
-              >
-                <SlidersHorizontal className="w-3.5 h-3.5" />
-                {t('nav.review', { count: ALL_FLAGS.length })}
-              </Link>
-            )}
-          </nav>
-        </div>
+                    }`}
+                >
+                  <SlidersHorizontal className="w-3.5 h-3.5" />
+                  {t('nav.review', { count: ALL_FLAGS.length })}
+                </Link>
+              )}
+            </nav>
+          </div>
 
-        <div className="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
-          {activeGame && (
-            <>
-              <button
-                type="button"
-                onClick={onOpenHelp}
-                aria-label={t('nav.rulesAria')}
-                className="p-2 rounded-xl bg-[#fffdf9] hover:bg-[#ede5d5] border border-[#dfd5c2] text-[#6b6359] hover:text-[#22201d] flex items-center justify-center transition-colors cursor-pointer"
-                title={t('nav.rules')}
-              >
-                <HelpCircle className="w-4 h-4" />
-              </button>
-
-              <button
-                type="button"
-                onClick={onOpenBugReport}
-                aria-label={t('nav.reportBug')}
-                className="hidden md:flex p-2 rounded-xl bg-[#fffdf9] hover:bg-[#ede5d5] border border-[#dfd5c2] text-[#6b6359] hover:text-[#22201d] items-center justify-center transition-colors cursor-pointer"
-                title={t('nav.reportBug')}
-              >
-                <Bug className="w-4 h-4" />
-              </button>
-
-              {activeGame.status === 'playing' && activeGame.onGiveUp && (
+          <div className="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
+            {activeGame && (
+              <>
                 <button
                   type="button"
-                  onClick={activeGame.onGiveUp}
-                  aria-label={activeGame.giveUpLabel}
-                  className="p-2 sm:px-3 sm:py-2 rounded-xl bg-[#fffdf9] hover:bg-[#fbeae5] border border-[#dfd5c2] hover:border-[#e3b5a8] text-sm font-semibold text-[#9e3521] flex items-center gap-1.5 transition-colors cursor-pointer"
-                  title={activeGame.giveUpTitle}
+                  onClick={onOpenHelp}
+                  aria-label={t('nav.rulesAria')}
+                  className="p-2 rounded-xl bg-[#fffdf9] hover:bg-[#ede5d5] border border-[#dfd5c2] text-[#6b6359] hover:text-[#22201d] flex items-center justify-center transition-colors cursor-pointer"
+                  title={t('nav.rules')}
                 >
-                  <Eye className="w-4 h-4" />
-                  <span className="hidden sm:inline">{activeGame.giveUpLabel}</span>
+                  <HelpCircle className="w-4 h-4" />
                 </button>
-              )}
 
-              {endlessUnlocked && (
-                <div
-                  role="group"
-                  aria-label={t('mode.label')}
-                  className="flex items-center bg-[#ede5d5]/80 p-0.5 rounded-xl border border-[#dfd5c2]"
+                <button
+                  type="button"
+                  onClick={onOpenBugReport}
+                  aria-label={t('nav.reportBug')}
+                  className="hidden md:flex p-2 rounded-xl bg-[#fffdf9] hover:bg-[#ede5d5] border border-[#dfd5c2] text-[#6b6359] hover:text-[#22201d] items-center justify-center transition-colors cursor-pointer"
+                  title={t('nav.reportBug')}
                 >
+                  <Bug className="w-4 h-4" />
+                </button>
+
+                {activeGame.status === 'playing' && activeGame.onGiveUp && (
                   <button
                     type="button"
-                    onClick={() => setMode('daily')}
-                    aria-label={t('mode.daily')}
-                    className={`px-2 py-1.5 rounded-lg flex items-center justify-center transition-all cursor-pointer ${
-                      mode === 'daily'
+                    onClick={activeGame.onGiveUp}
+                    aria-label={activeGame.giveUpLabel}
+                    className="p-2 sm:px-3 sm:py-2 rounded-xl bg-[#fffdf9] hover:bg-[#fbeae5] border border-[#dfd5c2] hover:border-[#e3b5a8] text-sm font-semibold text-[#9e3521] flex items-center gap-1.5 transition-colors cursor-pointer"
+                    title={activeGame.giveUpTitle}
+                  >
+                    <Eye className="w-4 h-4" />
+                    <span className="hidden sm:inline">{activeGame.giveUpLabel}</span>
+                  </button>
+                )}
+
+                {endlessUnlocked && (
+                  <div
+                    role="group"
+                    aria-label={t('mode.label')}
+                    className="flex items-center bg-[#ede5d5]/80 p-0.5 rounded-xl border border-[#dfd5c2]"
+                  >
+                    <button
+                      type="button"
+                      onClick={() => setMode('daily')}
+                      aria-label={t('mode.daily')}
+                      className={`px-2 py-1.5 rounded-lg flex items-center justify-center transition-all cursor-pointer ${mode === 'daily'
                         ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
                         : 'text-[#6b6359] hover:text-[#22201d]'
-                    }`}
-                    title={t('mode.daily')}
-                  >
-                    <Calendar className="w-3.5 h-3.5 shrink-0" />
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => setMode('endless')}
-                    aria-label={t('mode.endless')}
-                    className={`px-2 py-1.5 rounded-lg flex items-center justify-center transition-all cursor-pointer ${
-                      mode === 'endless'
+                        }`}
+                      title={t('mode.daily')}
+                    >
+                      <Calendar className="w-3.5 h-3.5 shrink-0" />
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setMode('endless')}
+                      aria-label={t('mode.endless')}
+                      className={`px-2 py-1.5 rounded-lg flex items-center justify-center transition-all cursor-pointer ${mode === 'endless'
                         ? 'bg-[#22201d] text-[#fffdf9] shadow-xs'
                         : 'text-[#6b6359] hover:text-[#22201d]'
-                    }`}
-                    title={t('mode.endless')}
+                        }`}
+                      title={t('mode.endless')}
+                    >
+                      <InfinityIcon className="w-3.5 h-3.5 shrink-0" />
+                    </button>
+                  </div>
+                )}
+
+                {mode === 'endless' && (
+                  <button
+                    type="button"
+                    onClick={activeGame.onNewGame}
+                    aria-label={t('nav.newGame')}
+                    className="px-2.5 py-2 sm:px-4 sm:py-2 rounded-xl bg-[#22201d] hover:bg-[#383530] text-[#fffdf9] text-xs sm:text-sm font-semibold flex items-center gap-1.5 sm:gap-2 shadow-xs transition-all cursor-pointer active:scale-[0.98]"
                   >
-                    <InfinityIcon className="w-3.5 h-3.5 shrink-0" />
+                    <RotateCcw className="w-4 h-4" />
+                    <span className="hidden min-[390px]:inline sm:hidden">{t('nav.newShort')}</span>
+                    <span className="hidden sm:inline">{t('nav.newGame')}</span>
                   </button>
-                </div>
-              )}
+                )}
+              </>
+            )}
 
-              {mode === 'endless' && (
-                <button
-                  type="button"
-                  onClick={activeGame.onNewGame}
-                  aria-label={t('nav.newGame')}
-                  className="px-2.5 py-2 sm:px-4 sm:py-2 rounded-xl bg-[#22201d] hover:bg-[#383530] text-[#fffdf9] text-xs sm:text-sm font-semibold flex items-center gap-1.5 sm:gap-2 shadow-xs transition-all cursor-pointer active:scale-[0.98]"
-                >
-                  <RotateCcw className="w-4 h-4" />
-                  <span className="hidden min-[390px]:inline sm:hidden">{t('nav.newShort')}</span>
-                  <span className="hidden sm:inline">{t('nav.newGame')}</span>
-                </button>
-              )}
-            </>
-          )}
-
-          <div className="hidden md:block">
-            <LanguageSwitcher />
+            <div className="hidden md:block">
+              <LanguageSwitcher />
+            </div>
           </div>
         </div>
-      </div>
 
         {/* Mobile Game Drawer */}
         {mobileDrawerOpen && (
@@ -325,35 +323,32 @@ export function Navbar({ onOpenHelp, onOpenBugReport }: NavbarProps) {
                 <Link
                   to="/"
                   onClick={() => setMobileDrawerOpen(false)}
-                  className={`px-3 py-2.5 rounded-lg text-sm font-semibold transition-all flex items-center justify-between ${
-                    isWordle
-                      ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
-                      : 'text-[#6b6359] hover:text-[#22201d]'
-                  }`}
+                  className={`px-3 py-2.5 rounded-lg text-sm font-semibold transition-all flex items-center justify-between ${isWordle
+                    ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
+                    : 'text-[#6b6359] hover:text-[#22201d]'
+                    }`}
                 >
                   <span>{t('nav.game1')}</span>
                   {isWordle && <Check className="w-4 h-4 text-[#2d7a4d] shrink-0" />}
                 </Link>
                 <Link
-                  to="/oyun2"
+                  to="/flag-chain"
                   onClick={() => setMobileDrawerOpen(false)}
-                  className={`px-3 py-2.5 rounded-lg text-sm font-semibold transition-all flex items-center justify-between ${
-                    isGame2
-                      ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
-                      : 'text-[#6b6359] hover:text-[#22201d]'
-                  }`}
+                  className={`px-3 py-2.5 rounded-lg text-sm font-semibold transition-all flex items-center justify-between ${isGame2
+                    ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
+                    : 'text-[#6b6359] hover:text-[#22201d]'
+                    }`}
                 >
                   <span>{t('nav.game2')}</span>
                   {isGame2 && <Check className="w-4 h-4 text-[#2d7a4d] shrink-0" />}
                 </Link>
                 <Link
-                  to="/oyun3"
+                  to="/country-guesser"
                   onClick={() => setMobileDrawerOpen(false)}
-                  className={`px-3 py-2.5 rounded-lg text-sm font-semibold transition-all flex items-center justify-between ${
-                    isGame3
-                      ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
-                      : 'text-[#6b6359] hover:text-[#22201d]'
-                  }`}
+                  className={`px-3 py-2.5 rounded-lg text-sm font-semibold transition-all flex items-center justify-between ${isGame3
+                    ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
+                    : 'text-[#6b6359] hover:text-[#22201d]'
+                    }`}
                 >
                   <span>{t('nav.game3')}</span>
                   {isGame3 && <Check className="w-4 h-4 text-[#2d7a4d] shrink-0" />}
@@ -362,11 +357,10 @@ export function Navbar({ onOpenHelp, onOpenBugReport }: NavbarProps) {
                   <Link
                     to="/review"
                     onClick={() => setMobileDrawerOpen(false)}
-                    className={`px-3 py-2.5 rounded-lg text-sm font-semibold transition-all flex items-center justify-between ${
-                      isReview
-                        ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
-                        : 'text-[#6b6359] hover:text-[#22201d]'
-                    }`}
+                    className={`px-3 py-2.5 rounded-lg text-sm font-semibold transition-all flex items-center justify-between ${isReview
+                      ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
+                      : 'text-[#6b6359] hover:text-[#22201d]'
+                      }`}
                   >
                     <span className="flex items-center gap-1.5">
                       <SlidersHorizontal className="w-3.5 h-3.5" />
@@ -397,11 +391,10 @@ export function Navbar({ onOpenHelp, onOpenBugReport }: NavbarProps) {
                       role="radio"
                       aria-checked={selected}
                       onClick={() => setLocale(code)}
-                      className={`px-2.5 py-2 rounded-lg text-xs font-semibold transition-all flex items-center justify-center gap-1 cursor-pointer ${
-                        selected
-                          ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
-                          : 'text-[#6b6359] hover:text-[#22201d]'
-                      }`}
+                      className={`px-2.5 py-2 rounded-lg text-xs font-semibold transition-all flex items-center justify-center gap-1 cursor-pointer ${selected
+                        ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
+                        : 'text-[#6b6359] hover:text-[#22201d]'
+                        }`}
                     >
                       <span>{LOCALES[code].meta.name}</span>
                       {selected && <Check className="w-3.5 h-3.5 text-[#2d7a4d] shrink-0" />}

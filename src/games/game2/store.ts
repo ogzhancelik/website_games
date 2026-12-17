@@ -131,7 +131,6 @@ interface ChainState {
   syncMode: (mode: GameMode, daily: DailyPuzzlePayload) => void;
   startNewGame: (forcedStart?: string, forcedTarget?: string) => void;
   submitStep: (code: string) => boolean;
-  undoLastStep: () => void;
   giveUp: () => void;
   clearError: () => void;
 }
@@ -351,22 +350,6 @@ export const useChainStore = create<ChainState>((set, get) => ({
       error: null,
     });
     return true;
-  },
-
-  undoLastStep() {
-    const { status, steps, activeMode, activeDailyDate } = get();
-    if (status !== 'playing' || steps.length === 0) return;
-    const nextSteps = steps.slice(0, -1);
-    if (activeMode === 'daily' && activeDailyDate) {
-      saveDailyProgress({
-        date: activeDailyDate,
-        stepCodes: nextSteps.filter((s) => !s.autoCompleted).map((s) => s.flag.code),
-      });
-    }
-    set({
-      steps: nextSteps,
-      error: null,
-    });
   },
 
   giveUp() {

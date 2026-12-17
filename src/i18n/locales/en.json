@@ -5,7 +5,21 @@
     "name": "English",
     "shortName": "EN",
     "pageTitle": "Flagsle — Daily Flag & Country Guessing Game",
-    "description": "Solve daily flag, flag chain, and country guessing puzzles on Flagsle. Use color, layout, symbol, and region clues to find the target flag."
+    "description": "Solve daily flag, flag chain, and country guessing puzzles on Flagsle. Use color, layout, symbol, and region clues to find the target flag.",
+    "pages": {
+      "wordle": {
+        "title": "Flagsle — Daily Flag Guessing Game",
+        "description": "Guess the mystery world flag in 5 tries using color, layout, symbol, and region clues."
+      },
+      "chain": {
+        "title": "Flag Chain — Flagsle",
+        "description": "Connect the start flag to the target flag in the fewest moves using shared colors, layouts, and symbols."
+      },
+      "countryWordle": {
+        "title": "Country Guesser — Flagsle",
+        "description": "Guess the secret country in 6 tries using region, GDP per capita, population, and area clues."
+      }
+    }
   },
   "languages": {
     "label": "Language",
@@ -20,7 +34,7 @@
   "nav": {
     "game1": "Flagsle",
     "game2": "Flag Chain",
-    "game3": "Country Wordle",
+    "game3": "Country Guesser",
     "game1Short": "Flag",
     "game2Short": "Chain",
     "game3Short": "Country",
@@ -258,8 +272,6 @@
     "input": {
       "placeholder": "Type a country sharing at least 2 categories (color/layout/symbol) with {{country}}...",
       "moveCounter": "Move {{count}}",
-      "undo": "Undo",
-      "undoTitle": "Undo last step",
       "noResults": "No matching or unused country found."
     },
     "errors": {
@@ -315,9 +327,11 @@
       "rulePairTitle": "• Start & Target Selection:",
       "rulePairPart1": " Pairs are chosen so the shortest solution requires at least ",
       "rulePairStrong": "2 bridge flags",
-      "rulePairPart2": ".",
-      "ruleUndoTitle": "• Undo:",
-      "ruleUndoBody": " You can undo your last step anytime to try a different route."
+      "rulePairPart2": "."
+    },
+    "share": {
+      "spoilerFreeHint": "Shares the start, target, and move count while hiding your bridge flags.",
+      "withSpoilersHint": "Shows every flag and country name in your chain from start to target."
     },
     "placeholder": {
       "title": "Game 2 Coming Soon",
@@ -590,8 +604,12 @@
       "areaLabel": "Area:",
       "startNewGame": "Start New Game"
     },
+    "share": {
+      "spoilerFreeHint": "Shares only the colored grid and arrows while hiding the countries you guessed.",
+      "withSpoilersHint": "Shows the countries and flags you guessed on each row."
+    },
     "help": {
-      "title": "Country Wordle — How to Play",
+      "title": "Country Guesser — How to Play",
       "closeAria": "Close",
       "introPrefix": "Guess the secret country in ",
       "introStrong": "{{max}} tries",
