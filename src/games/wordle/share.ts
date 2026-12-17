@@ -69,17 +69,15 @@ export function buildWordleShareText({
     rows.push(targetEmoji ? `🎯 ${targetEmoji} ${targetName}` : `🎯 ${targetName}`);
   }
 
-  const sections: string[] = [header];
-  if (rows.length > 0) {
-    sections.push(rows.join('\n'));
-  }
+  const lines: string[] = [header, ...rows];
+  let text = lines.join('\n');
 
   const trimmedUrl = shareUrl?.trim();
   if (trimmedUrl) {
-    sections.push(trimmedUrl);
+    text += `\n\n${trimmedUrl}`;
   }
 
-  return sections.join('\n\n');
+  return text;
 }
 
 export function getPublicShareUrl(): string | null {
