@@ -1,6 +1,6 @@
 import { MAX_GUESSES } from '../../core/config';
 import type { GameMode } from '../../core/gameMode';
-import type { Flag, GuessRecord, Verdict } from '../../core/types';
+import type { CellComparison, Flag, GuessRecord, Verdict } from '../../core/types';
 import type { GameStatus } from './store';
 
 const VERDICT_EMOJI: Record<Verdict, string> = {
@@ -9,6 +9,13 @@ const VERDICT_EMOJI: Record<Verdict, string> = {
   miss: '🟥',
   neutral: '⬜',
 };
+
+function cellToEmoji(cell: CellComparison): string {
+  if (cell.verdict === 'match') return VERDICT_EMOJI.match;
+  if (cell.direction === 'up') return '⬆️';
+  if (cell.direction === 'down') return '⬇️';
+  return VERDICT_EMOJI[cell.verdict];
+}
 
 export function countryCodeToFlagEmoji(code: string): string {
   const normalized = code.trim().toUpperCase();
@@ -48,7 +55,7 @@ export function buildWordleShareText({
   const header = `Flagsle ${headerTag} — ${score}`;
 
   const rows = guesses.map((record) => {
-    const grid = record.cells.map((cell) => VERDICT_EMOJI[cell.verdict]).join('');
+    const grid = record.cells.map(cellToEmoji).join('');
     if (!includeSpoilers) return grid;
 
     const flagEmoji = countryCodeToFlagEmoji(record.flag.code);

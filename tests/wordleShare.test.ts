@@ -89,4 +89,25 @@ describe('Flagsle share text builder', () => {
     expect(withSpoilers).toContain('🇹🇷 Türkiye');
     expect(withSpoilers).toContain('🎯 🇯🇵 Japonya');
   });
+
+  it('uses ⬆️ and ⬇️ arrows for numeric count columns when higher or lower', () => {
+    const target = getFlagByCode('za')!; // 6 colors, 0 symbols
+    const guess = evaluateGuess(getFlagByCode('tr')!, target); // 2 colors (<6 => up), 2 symbols (>0 => down)
+
+    const text = buildWordleShareText({
+      guesses: [guess],
+      target,
+      status: 'lost',
+      mode: 'daily',
+      dailyDate: '2026-12-17',
+      includeSpoilers: false,
+      endlessLabel: 'Sonsuz',
+      getCountryName: (code) => getCountryName(code, 'tr'),
+    });
+
+    const row = text.split('\n')[2];
+    expect(row).toContain('⬆️');
+    expect(row).toContain('⬇️');
+    expect(row).not.toContain('⬜');
+  });
 });
