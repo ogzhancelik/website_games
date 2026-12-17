@@ -28,8 +28,6 @@ interface DailyOverrideRow {
   country_wordle_code: string | null;
 }
 
-const VALID_CATEGORIES = new Set(['general', 'data', 'gameplay', 'ui', 'other']);
-
 function escapeSlackMrkdwn(value: string): string {
   return value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 }
@@ -98,8 +96,6 @@ async function handleBugReport(request: Request, env: Env): Promise<Response> {
     return jsonResponse({ ok: true, id: 'ignored' }, 200);
   }
 
-  const rawCategory = typeof payload.category === 'string' ? payload.category.trim() : '';
-  const category = rawCategory && VALID_CATEGORIES.has(rawCategory) ? rawCategory : 'general';
   const description = typeof payload.description === 'string' ? payload.description.trim() : '';
   const email = typeof payload.email === 'string' ? payload.email.trim().slice(0, 200) : '';
   const game = typeof payload.game === 'string' ? payload.game.trim().slice(0, 100) : '';
@@ -122,7 +118,6 @@ async function handleBugReport(request: Request, env: Env): Promise<Response> {
       event: 'bug_report',
       id: reportId,
       createdAt,
-      category,
       game,
       locale,
       description,
@@ -138,13 +133,12 @@ async function handleBugReport(request: Request, env: Env): Promise<Response> {
   if (env.DB) {
     try {
       await env.DB.prepare(
-        `INSERT INTO bug_reports (id, created_at, category, game, description, email, locale, page_url, viewport, user_agent)
-         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+        `INSERT INTO bug_reports (id, created_at, game, description, email, locale, page_url, viewport, user_agent)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`,
       )
         .bind(
           reportId,
           createdAt,
-          category,
           game || null,
           description,
           email || null,
@@ -169,7 +163,7 @@ async function handleBugReport(request: Request, env: Env): Promise<Response> {
   if (env.DISCORD_WEBHOOK_URL) {
     try {
       const lines = [
-        `**[Flagsle Bug]** \`${category.toUpperCase()}\` — ${game || 'Unknown'}`,
+        `**[Flagsle Feedback]** ${game || 'Unknown'}`,
         description,
         email ? `**Email:** ${email}` : null,
         viewport || locale ? `**Meta:** ${[locale, viewport, pageUrl].filter(Boolean).join(' · ')}` : null,
@@ -194,14 +188,13 @@ async function handleBugReport(request: Request, env: Env): Promise<Response> {
   if (env.SLACK_WEBHOOK_URL) {
     try {
       const fields: Array<{ type: 'mrkdwn'; text: string }> = [
-        { type: 'mrkdwn', text: `*Kategori:*\n\`${escapeSlackMrkdwn(category.toUpperCase())}\`` },
         { type: 'mrkdwn', text: `*Oyun:*\n${escapeSlackMrkdwn(game || 'Unknown')}` },
       ];
-      if (email) {
-        fields.push({ type: 'mrkdwn', text: `*E-posta:*\n${escapeSlackMrkdwn(email)}` });
-      }
       if (locale) {
         fields.push({ type: 'mrkdwn', text: `*Dil:*\n${escapeSlackMrkdwn(locale)}` });
+      }
+      if (email) {
+        fields.push({ type: 'mrkdwn', text: `*E-posta:*\n${escapeSlackMrkdwn(email)}` });
       }
 
       const metaParts = [
@@ -210,10 +203,7 @@ async function handleBugReport(request: Request, env: Env): Promise<Response> {
         pageUrl ? escapeSlackMrkdwn(pageUrl) : null,
       ].filter(Boolean);
 
-      const fallbackText = `[Flagsle Feedback] ${category.toUpperCase()} — ${game || 'Unknown'}: ${description}`.slice(
-        0,
-        300,
-      );
+      const fallbackText = `[Flagsle Feedback] ${game || 'Unknown'}: ${description}`.slice(0, 300);
 
       const slackRes = await fetch(env.SLACK_WEBHOOK_URL, {
         method: 'POST',
@@ -225,7 +215,7 @@ async function handleBugReport(request: Request, env: Env): Promise<Response> {
               type: 'header',
               text: {
                 type: 'plain_text',
-                text: `Flagsle Feedback — ${category.toUpperCase()}`.slice(0, 150),
+                text: 'Flagsle Feedback',
               },
             },
             {
