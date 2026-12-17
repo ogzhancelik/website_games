@@ -141,11 +141,11 @@ export function CountryComparisonBoard() {
   const latestMobileCardRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    if (guesses.length === 0) return;
+    if (guesses.length === 0 || status !== 'playing') return;
     if (typeof window !== 'undefined' && window.innerWidth < 768) {
       latestMobileCardRef.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }
-  }, [guesses.length]);
+  }, [guesses.length, status]);
 
   return (
     <div className="w-full max-w-[1120px] mx-auto">

@@ -1,4 +1,5 @@
 import { ArrowRight, RotateCcw, Trophy } from 'lucide-react';
+import { useEffect, useRef } from 'react';
 import { DailyCountdown } from '../../components/DailyCountdown';
 import { getSharedFeatures } from '../../core/flagChain';
 import { useGameModeStore } from '../../core/gameMode';
@@ -6,10 +7,32 @@ import { useI18n } from '../../i18n';
 import { FeatureBadges } from './FeatureBadges';
 import { useChainStore } from './store';
 
-export function ChainResultBanner() {
+export function ChainResultBanner({ className = '' }: { className?: string }) {
   const { t, getCountryName } = useI18n();
   const { start, target, steps, optimalPath, status, startNewGame } = useChainStore();
   const mode = useGameModeStore((s) => s.mode);
+  const bannerRef = useRef<HTMLElement>(null);
+  const prevStatusRef = useRef(status);
+
+  useEffect(() => {
+    const prevStatus = prevStatusRef.current;
+    prevStatusRef.current = status;
+
+    if (
+      prevStatus === 'playing' &&
+      status !== 'playing' &&
+      typeof window !== 'undefined' &&
+      window.matchMedia('(max-width: 1023px)').matches
+    ) {
+      const timer = window.setTimeout(() => {
+        bannerRef.current?.scrollIntoView({
+          behavior: 'smooth',
+          block: 'center',
+        });
+      }, 100);
+      return () => window.clearTimeout(timer);
+    }
+  }, [status]);
 
   if (status === 'playing') return null;
 
@@ -20,9 +43,10 @@ export function ChainResultBanner() {
 
   return (
     <section
+      ref={bannerRef}
       className={`max-w-2xl mx-auto w-full rounded-2xl border p-5 shadow-sm animate-tile space-y-4 ${
         isWon ? 'bg-[#eef7f1] border-[#b7dec5]' : 'bg-[#fbf4eb] border-[#e2c9a6]'
-      }`}
+      } ${className}`}
     >
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div className="flex items-start gap-3">

@@ -168,6 +168,7 @@ export function ComparisonBoard() {
     prevGuessCountRef.current = localizedGuesses.length;
 
     if (
+      status === 'playing' &&
       localizedGuesses.length > prevCount &&
       typeof window !== 'undefined' &&
       window.matchMedia('(max-width: 1023px)').matches
@@ -180,7 +181,7 @@ export function ComparisonBoard() {
       }, 80);
       return () => window.clearTimeout(timer);
     }
-  }, [localizedGuesses.length]);
+  }, [localizedGuesses.length, status]);
 
   return (
     <>

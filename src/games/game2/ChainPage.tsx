@@ -62,11 +62,15 @@ export function ChainPage() {
         </div>
       </section>
 
-      <ChainResultBanner />
-      <div className="sticky top-[72px] z-20 py-1.5 bg-[#f6f1e7]/90 backdrop-blur-xs -mx-2 px-2">
-        <ChainInput />
+      <div className="flex flex-col gap-5">
+        <ChainResultBanner className="order-3 lg:order-1" />
+        <div className="order-1 lg:order-2 sticky top-[72px] z-20 py-1.5 bg-[#f6f1e7]/90 backdrop-blur-xs -mx-2 px-2">
+          <ChainInput />
+        </div>
+        <div className="order-2 lg:order-3">
+          <ChainBoard />
+        </div>
       </div>
-      <ChainBoard />
     </main>
   );
 }

@@ -364,13 +364,16 @@ export function ChainBoard() {
   const latestNodeRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
+    const isMobile =
+      typeof window !== 'undefined' && window.matchMedia('(max-width: 1023px)').matches;
+    if (isMobile && status !== 'playing') return;
     if (steps.length > 0 && latestNodeRef.current) {
       latestNodeRef.current.scrollIntoView({
         behavior: 'smooth',
         block: 'center',
       });
     }
-  }, [steps.length]);
+  }, [steps.length, status]);
 
   return (
     <section className="max-w-3xl mx-auto w-full py-2 pb-10">

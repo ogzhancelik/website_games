@@ -1,4 +1,5 @@
 import { RotateCcw, Trophy, XCircle } from 'lucide-react';
+import { useEffect, useRef } from 'react';
 import { DailyCountdown } from '../../components/DailyCountdown';
 import {
   formatArea,
@@ -10,10 +11,32 @@ import { useGameModeStore } from '../../core/gameMode';
 import { useI18n } from '../../i18n';
 import { useCountryWordleStore } from './store';
 
-export function CountryResultBanner() {
+export function CountryResultBanner({ className = '' }: { className?: string }) {
   const { locale, t, getCountryName, getContinentLabel, getSubregionLabel } = useI18n();
   const { status, target, guesses, startNewGame } = useCountryWordleStore();
   const mode = useGameModeStore((s) => s.mode);
+  const bannerRef = useRef<HTMLDivElement>(null);
+  const prevStatusRef = useRef(status);
+
+  useEffect(() => {
+    const prevStatus = prevStatusRef.current;
+    prevStatusRef.current = status;
+
+    if (
+      prevStatus === 'playing' &&
+      status !== 'playing' &&
+      typeof window !== 'undefined' &&
+      window.matchMedia('(max-width: 767px)').matches
+    ) {
+      const timer = window.setTimeout(() => {
+        bannerRef.current?.scrollIntoView({
+          behavior: 'smooth',
+          block: 'center',
+        });
+      }, 100);
+      return () => window.clearTimeout(timer);
+    }
+  }, [status]);
 
   if (status === 'playing') return null;
 
@@ -25,9 +48,10 @@ export function CountryResultBanner() {
 
   return (
     <div
-      className={`max-w-[1120px] mx-auto rounded-2xl border-2 p-4 sm:p-5 shadow-sm flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4 sm:gap-5 ${
+      ref={bannerRef}
+      className={`w-full max-w-[1120px] mx-auto rounded-2xl border-2 p-4 sm:p-5 shadow-sm flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4 sm:gap-5 ${
         won ? 'bg-[#eaf6ee] border-[#2d7a4d]' : 'bg-[#fdf1ee] border-[#c44932]'
-      }`}
+      } ${className}`}
     >
       <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3.5 sm:gap-5">
         <div className="flex items-center gap-3.5 sm:contents">

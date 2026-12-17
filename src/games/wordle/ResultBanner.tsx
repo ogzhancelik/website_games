@@ -1,5 +1,5 @@
 import { RotateCcw, Share2, SlidersHorizontal, Trophy, XCircle } from 'lucide-react';
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { DailyCountdown } from '../../components/DailyCountdown';
 import { useGameModeStore } from '../../core/gameMode';
@@ -7,11 +7,33 @@ import { useI18n } from '../../i18n';
 import { ShareResultModal } from './ShareResultModal';
 import { useWordleStore } from './store';
 
-export function ResultBanner() {
+export function ResultBanner({ className = '' }: { className?: string }) {
   const { t, getCountryName } = useI18n();
   const { status, target, guesses, activeMode, activeDailyDate, startNewGame } = useWordleStore();
   const mode = useGameModeStore((s) => s.mode);
   const [shareOpen, setShareOpen] = useState(false);
+  const bannerRef = useRef<HTMLDivElement>(null);
+  const prevStatusRef = useRef(status);
+
+  useEffect(() => {
+    const prevStatus = prevStatusRef.current;
+    prevStatusRef.current = status;
+
+    if (
+      prevStatus === 'playing' &&
+      status !== 'playing' &&
+      typeof window !== 'undefined' &&
+      window.matchMedia('(max-width: 1023px)').matches
+    ) {
+      const timer = window.setTimeout(() => {
+        bannerRef.current?.scrollIntoView({
+          behavior: 'smooth',
+          block: 'center',
+        });
+      }, 100);
+      return () => window.clearTimeout(timer);
+    }
+  }, [status]);
 
   if (status === 'playing') return null;
 
@@ -24,9 +46,10 @@ export function ResultBanner() {
   return (
     <>
       <div
+        ref={bannerRef}
         className={`rounded-2xl border-2 p-4 sm:p-5 shadow-sm flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4 sm:gap-5 ${
           won ? 'bg-[#eaf6ee] border-[#2d7a4d]' : 'bg-[#fdf1ee] border-[#c44932]'
-        }`}
+        } ${className}`}
       >
         <div className="flex items-center gap-3.5 sm:gap-5">
           <img
