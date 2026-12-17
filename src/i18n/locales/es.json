@@ -4,7 +4,8 @@
     "htmlLang": "es",
     "name": "Español",
     "shortName": "ES",
-    "pageTitle": "Flagsle"
+    "pageTitle": "Flagsle — Juego Diario de Banderas y Países",
+    "description": "Resuelve rompecabezas diarios de banderas, cadenas de banderas y países en Flagsle usando pistas de colores, diseño, símbolos y regiones."
   },
   "languages": {
     "label": "Idioma",

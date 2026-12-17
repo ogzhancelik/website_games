@@ -39,6 +39,10 @@ function applyDocumentLocale(locale: Locale) {
   const meta = LOCALES[locale].meta;
   document.documentElement.lang = meta.htmlLang;
   document.title = meta.pageTitle;
+  const descEl = document.querySelector('meta[name="description"]');
+  if (descEl) {
+    descEl.setAttribute('content', meta.description);
+  }
 }
 
 type Primitive = string | number | boolean;
