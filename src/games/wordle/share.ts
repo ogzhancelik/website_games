@@ -3,6 +3,8 @@ import type { GameMode } from '../../core/gameMode';
 import type { CellComparison, Flag, GuessRecord, Verdict } from '../../core/types';
 import type { GameStatus } from './store';
 
+export const DEFAULT_SHARE_URL = 'https://flagsle.kybele.dev';
+
 const VERDICT_EMOJI: Record<Verdict, string> = {
   match: '🟩',
   partial: '🟨',
@@ -60,7 +62,7 @@ export function buildWordleShareText({
 
     const flagEmoji = countryCodeToFlagEmoji(record.flag.code);
     const name = getCountryName(record.flag.code);
-    return flagEmoji ? `${grid} ${flagEmoji} ${name}` : `${grid} ${name}`;
+    return flagEmoji ? `${flagEmoji} | ${grid} ${name}` : `${grid} ${name}`;
   });
 
   if (includeSpoilers && !won) {
@@ -72,7 +74,8 @@ export function buildWordleShareText({
   const lines: string[] = [header, ...rows];
   let text = lines.join('\n');
 
-  const trimmedUrl = shareUrl?.trim();
+  const resolvedUrl = shareUrl === undefined ? DEFAULT_SHARE_URL : shareUrl;
+  const trimmedUrl = resolvedUrl?.trim();
   if (trimmedUrl) {
     text += `\n\n${trimmedUrl}`;
   }
@@ -80,12 +83,17 @@ export function buildWordleShareText({
   return text;
 }
 
-export function getPublicShareUrl(): string | null {
-  if (typeof window === 'undefined') return null;
+export function getPublicShareUrl(): string {
+  if (typeof window === 'undefined') return DEFAULT_SHARE_URL;
   const { origin, hostname } = window.location;
-  if (!origin || origin === 'null') return null;
-  if (hostname === 'localhost' || hostname === '127.0.0.1' || hostname === '::1') {
-    return null;
+  if (
+    !origin ||
+    origin === 'null' ||
+    hostname === 'localhost' ||
+    hostname === '127.0.0.1' ||
+    hostname === '::1'
+  ) {
+    return DEFAULT_SHARE_URL;
   }
   return origin;
 }

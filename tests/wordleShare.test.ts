@@ -32,6 +32,8 @@ describe('Flagsle share text builder', () => {
     expect(lines[1]).not.toContain('Almanya');
     expect(lines[1]).not.toContain('🇩🇪');
     expect(lines[2]).toBe('🟩🟩🟩🟩🟩🟩');
+    expect(lines[3]).toBe('');
+    expect(lines[4]).toBe('https://flagsle.kybele.dev');
   });
 
   it('includes guessed flag emojis and country names when spoilers are enabled', () => {
@@ -52,8 +54,10 @@ describe('Flagsle share text builder', () => {
 
     const lines = text.split('\n');
     expect(lines[0]).toBe('Flagsle 2026-12-17 — 2/5');
-    expect(lines[1]).toContain('🇩🇪 Almanya');
-    expect(lines[2]).toBe('🟩🟩🟩🟩🟩🟩 🇿🇦 Güney Afrika');
+    expect(lines[1]).toMatch(/^🇩🇪 \| .+ Almanya$/);
+    expect(lines[2]).toBe('🇿🇦 | 🟩🟩🟩🟩🟩🟩 Güney Afrika');
+    expect(lines[3]).toBe('');
+    expect(lines[4]).toBe('https://flagsle.kybele.dev');
     expect(text).not.toContain('🎯');
   });
 
@@ -85,7 +89,7 @@ describe('Flagsle share text builder', () => {
       endlessLabel: 'Sonsuz',
       getCountryName: (code) => getCountryName(code, 'tr'),
     });
-    expect(withSpoilers).toContain('🇹🇷 Türkiye');
+    expect(withSpoilers).toMatch(/🇹🇷 \| .+ Türkiye/);
     expect(withSpoilers).toContain('🎯 🇯🇵 Japonya');
   });
 
