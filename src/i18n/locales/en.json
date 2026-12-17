@@ -4,11 +4,11 @@
     "htmlLang": "en",
     "name": "English",
     "shortName": "EN",
-    "pageTitle": "Flagsle — Daily Flag & Country Guessing Game",
+    "pageTitle": "Flagsle - Daily Flag Guessing Game",
     "description": "Solve daily flag, flag chain, and country guessing puzzles on Flagsle. Use color, layout, symbol, and region clues to find the target flag.",
     "pages": {
       "wordle": {
-        "title": "Flagsle — Daily Flag Guessing Game",
+        "title": "Flagsle - Daily Flag Guessing Game",
         "description": "Guess the mystery world flag in 5 tries using color, layout, symbol, and region clues."
       },
       "chain": {

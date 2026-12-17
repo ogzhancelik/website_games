@@ -4,11 +4,11 @@
     "htmlLang": "tr",
     "name": "Türkçe",
     "shortName": "TR",
-    "pageTitle": "Flagsle — Günlük Bayrak ve Ülke Tahmin Oyunu",
+    "pageTitle": "Flagsle - Günlük Bayrak Tahmin Oyunu",
     "description": "Flagsle ile her gün yeni bayrak, bayrak zinciri ve ülke tahmin bulmacaları çöz. Renkler, biçimler, semboller ve kıta ipuçlarıyla dünya bayraklarını keşfet.",
     "pages": {
       "wordle": {
-        "title": "Flagsle — Günlük Bayrak Tahmin Oyunu",
+        "title": "Flagsle - Günlük Bayrak Tahmin Oyunu",
         "description": "Her gün yeni bir dünya bayrağını renk, biçim, sembol ve kıta ipuçlarıyla 5 tahminde bul."
       },
       "chain": {
