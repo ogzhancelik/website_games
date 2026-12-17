@@ -181,6 +181,19 @@
       "editTags": "Etiketi Düzenle",
       "startNewGame": "Yeni Oyun Başlat"
     },
+    "share": {
+      "button": "Paylaş",
+      "modalTitle": "Sonucu Paylaş",
+      "closeAria": "Kapat",
+      "spoilerFree": "Spoilersız",
+      "withSpoilers": "Spoilerlı",
+      "spoilerFreeHint": "Sadece renkli kareleri paylaşır, tahmin ettiğin bayrakları gizler.",
+      "withSpoilersHint": "Her satırda tahmin ettiğin bayrakları ve ülke adlarını gösterir.",
+      "copyButton": "Metni Kopyala",
+      "copied": "Kopyalandı!",
+      "copyFailed": "Kopyalanamadı, metni seçip manuel kopyalayabilirsin.",
+      "endlessLabel": "Sonsuz"
+    },
     "drawer": {
       "title": "Bayrak Listesi ({{count}} Ülke)",
       "hideHint": "Gizlemek için dokunun",

@@ -11,11 +11,18 @@ export type GameMode = 'daily' | 'endless';
 const ENDLESS_UNLOCKED_KEY = 'flagsle.endlessUnlocked';
 export const SECRET_UNLOCK_CODE = 'sonsuz';
 
+/**
+ * Geçici olarak sonsuz modu varsayılan erişilebilir yapar (test için).
+ * Tekrar sadece "sonsuz" yazarak açılması için `false` yapın.
+ */
+export const ENDLESS_UNLOCKED_BY_DEFAULT = true;
+
 export function isSecretUnlockQuery(raw: string): boolean {
   return raw.trim().toLowerCase() === SECRET_UNLOCK_CODE;
 }
 
 function readEndlessUnlocked(): boolean {
+  if (ENDLESS_UNLOCKED_BY_DEFAULT) return true;
   if (typeof window === 'undefined') return false;
   try {
     return window.localStorage.getItem(ENDLESS_UNLOCKED_KEY) === '1';

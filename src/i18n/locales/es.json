@@ -181,6 +181,19 @@
       "editTags": "Editar Etiquetas",
       "startNewGame": "Iniciar Nuevo Juego"
     },
+    "share": {
+      "button": "Compartir",
+      "modalTitle": "Compartir Resultado",
+      "closeAria": "Cerrar",
+      "spoilerFree": "Sin spoilers",
+      "withSpoilers": "Con spoilers",
+      "spoilerFreeHint": "Comparte solo la cuadrícula de colores y oculta las banderas que adivinaste.",
+      "withSpoilersHint": "Muestra las banderas y los nombres de los países que adivinaste en cada fila.",
+      "copyButton": "Copiar Texto",
+      "copied": "¡Copiado!",
+      "copyFailed": "No se pudo copiar automáticamente. Puedes seleccionar y copiar el texto manualmente.",
+      "endlessLabel": "Infinito"
+    },
     "drawer": {
       "title": "Lista de Banderas ({{count}} Países)",
       "hideHint": "Toca para ocultar",

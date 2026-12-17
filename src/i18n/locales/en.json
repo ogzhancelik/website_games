@@ -181,6 +181,19 @@
       "editTags": "Edit Tags",
       "startNewGame": "Start New Game"
     },
+    "share": {
+      "button": "Share",
+      "modalTitle": "Share Result",
+      "closeAria": "Close",
+      "spoilerFree": "Spoiler-free",
+      "withSpoilers": "With spoilers",
+      "spoilerFreeHint": "Shares only the colored grid and hides the flags you guessed.",
+      "withSpoilersHint": "Shows the flags and country names you guessed on each row.",
+      "copyButton": "Copy Text",
+      "copied": "Copied!",
+      "copyFailed": "Could not copy automatically. You can select and copy the text manually.",
+      "endlessLabel": "Endless"
+    },
     "drawer": {
       "title": "Flag List ({{count}} Countries)",
       "hideHint": "Tap to hide",
