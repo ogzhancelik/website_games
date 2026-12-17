@@ -857,12 +857,15 @@
       "red",
       "white"
     ],
-    "symbols": [],
-    "symbolCount": 0,
+    "symbols": [
+      "cross_emblem"
+    ],
+    "symbolCount": 1,
     "image": "/flags/ch.svg",
-    "reviewed": false,
+    "reviewed": true,
     "layouts": [
-      "cross"
+      "cross",
+      "plain"
     ]
   },
   {
@@ -1951,14 +1954,15 @@
     "subregion": "Karayipler",
     "colors": [
       "blue",
-      "red"
+      "red",
+      "white"
     ],
     "symbols": [
       "coat_of_arms"
     ],
     "symbolCount": 1,
     "image": "/flags/ht.svg",
-    "reviewed": false,
+    "reviewed": true,
     "layouts": [
       "horizontal_bands"
     ]
@@ -3792,7 +3796,8 @@
     "subregion": "Güney Avrupa",
     "colors": [
       "green",
-      "red"
+      "red",
+      "yellow"
     ],
     "symbols": [
       "coat_of_arms"
