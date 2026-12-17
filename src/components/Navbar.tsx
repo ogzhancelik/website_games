@@ -93,7 +93,7 @@ function LanguageSwitcher() {
 }
 
 export function Navbar({ onOpenHelp, onOpenBugReport }: NavbarProps) {
-  const { t } = useI18n();
+  const { locale, setLocale, t } = useI18n();
   const location = useLocation();
   const isWordle = location.pathname === '/' || location.pathname === '/wordle';
   const isGame2 = location.pathname === '/oyun2';
@@ -226,18 +226,17 @@ export function Navbar({ onOpenHelp, onOpenBugReport }: NavbarProps) {
                 type="button"
                 onClick={onOpenHelp}
                 aria-label={t('nav.rulesAria')}
-                className="p-2 sm:px-3 sm:py-2 rounded-xl bg-[#fffdf9] hover:bg-[#ede5d5] border border-[#dfd5c2] text-sm font-semibold text-[#22201d] flex items-center gap-1.5 transition-colors cursor-pointer"
+                className="p-2 rounded-xl bg-[#fffdf9] hover:bg-[#ede5d5] border border-[#dfd5c2] text-[#6b6359] hover:text-[#22201d] flex items-center justify-center transition-colors cursor-pointer"
                 title={t('nav.rules')}
               >
-                <HelpCircle className="w-4 h-4 text-[#6b6359]" />
-                <span className="hidden sm:inline">{t('nav.rules')}</span>
+                <HelpCircle className="w-4 h-4" />
               </button>
 
               <button
                 type="button"
                 onClick={onOpenBugReport}
                 aria-label={t('nav.reportBug')}
-                className="p-2 rounded-xl bg-[#fffdf9] hover:bg-[#ede5d5] border border-[#dfd5c2] text-[#6b6359] hover:text-[#22201d] flex items-center justify-center transition-colors cursor-pointer"
+                className="hidden md:flex p-2 rounded-xl bg-[#fffdf9] hover:bg-[#ede5d5] border border-[#dfd5c2] text-[#6b6359] hover:text-[#22201d] items-center justify-center transition-colors cursor-pointer"
                 title={t('nav.reportBug')}
               >
                 <Bug className="w-4 h-4" />
@@ -265,7 +264,8 @@ export function Navbar({ onOpenHelp, onOpenBugReport }: NavbarProps) {
                   <button
                     type="button"
                     onClick={() => setMode('daily')}
-                    className={`px-2 sm:px-2.5 py-1.5 rounded-lg text-xs font-semibold flex items-center gap-1 transition-all cursor-pointer ${
+                    aria-label={t('mode.daily')}
+                    className={`px-2 py-1.5 rounded-lg flex items-center justify-center transition-all cursor-pointer ${
                       mode === 'daily'
                         ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
                         : 'text-[#6b6359] hover:text-[#22201d]'
@@ -273,12 +273,12 @@ export function Navbar({ onOpenHelp, onOpenBugReport }: NavbarProps) {
                     title={t('mode.daily')}
                   >
                     <Calendar className="w-3.5 h-3.5 shrink-0" />
-                    <span className="hidden sm:inline">{t('mode.daily')}</span>
                   </button>
                   <button
                     type="button"
                     onClick={() => setMode('endless')}
-                    className={`px-2 sm:px-2.5 py-1.5 rounded-lg text-xs font-semibold flex items-center gap-1 transition-all cursor-pointer ${
+                    aria-label={t('mode.endless')}
+                    className={`px-2 py-1.5 rounded-lg flex items-center justify-center transition-all cursor-pointer ${
                       mode === 'endless'
                         ? 'bg-[#22201d] text-[#fffdf9] shadow-xs'
                         : 'text-[#6b6359] hover:text-[#22201d]'
@@ -286,7 +286,6 @@ export function Navbar({ onOpenHelp, onOpenBugReport }: NavbarProps) {
                     title={t('mode.endless')}
                   >
                     <InfinityIcon className="w-3.5 h-3.5 shrink-0" />
-                    <span className="hidden sm:inline">{t('mode.endless')}</span>
                   </button>
                 </div>
               )}
@@ -306,7 +305,9 @@ export function Navbar({ onOpenHelp, onOpenBugReport }: NavbarProps) {
             </>
           )}
 
-          <LanguageSwitcher />
+          <div className="hidden md:block">
+            <LanguageSwitcher />
+          </div>
         </div>
       </div>
 
@@ -314,66 +315,115 @@ export function Navbar({ onOpenHelp, onOpenBugReport }: NavbarProps) {
         {mobileDrawerOpen && (
           <div
             id="mobile-game-drawer"
-            className="md:hidden absolute left-0 right-0 top-full border-b border-[#dfd5c2] bg-[#fbf7ef] shadow-lg px-3 py-3"
+            className="md:hidden absolute left-0 right-0 top-full border-b border-[#dfd5c2] bg-[#fbf7ef] shadow-lg px-3 py-3 space-y-3"
           >
-            <div className="text-[11px] font-bold uppercase tracking-wider text-[#8a8073] px-2 pb-1.5">
-              {t('nav.games')}
-            </div>
-            <nav className="flex flex-col gap-1 bg-[#ede5d5]/70 p-1.5 rounded-xl border border-[#dfd5c2]">
-              <Link
-                to="/"
-                onClick={() => setMobileDrawerOpen(false)}
-                className={`px-3 py-2.5 rounded-lg text-sm font-semibold transition-all flex items-center justify-between ${
-                  isWordle
-                    ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
-                    : 'text-[#6b6359] hover:text-[#22201d]'
-                }`}
-              >
-                <span>{t('nav.game1')}</span>
-                {isWordle && <Check className="w-4 h-4 text-[#2d7a4d] shrink-0" />}
-              </Link>
-              <Link
-                to="/oyun2"
-                onClick={() => setMobileDrawerOpen(false)}
-                className={`px-3 py-2.5 rounded-lg text-sm font-semibold transition-all flex items-center justify-between ${
-                  isGame2
-                    ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
-                    : 'text-[#6b6359] hover:text-[#22201d]'
-                }`}
-              >
-                <span>{t('nav.game2')}</span>
-                {isGame2 && <Check className="w-4 h-4 text-[#2d7a4d] shrink-0" />}
-              </Link>
-              <Link
-                to="/oyun3"
-                onClick={() => setMobileDrawerOpen(false)}
-                className={`px-3 py-2.5 rounded-lg text-sm font-semibold transition-all flex items-center justify-between ${
-                  isGame3
-                    ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
-                    : 'text-[#6b6359] hover:text-[#22201d]'
-                }`}
-              >
-                <span>{t('nav.game3')}</span>
-                {isGame3 && <Check className="w-4 h-4 text-[#2d7a4d] shrink-0" />}
-              </Link>
-              {import.meta.env.DEV && (
+            <div>
+              <div className="text-[11px] font-bold uppercase tracking-wider text-[#8a8073] px-2 pb-1.5">
+                {t('nav.games')}
+              </div>
+              <nav className="flex flex-col gap-1 bg-[#ede5d5]/70 p-1.5 rounded-xl border border-[#dfd5c2]">
                 <Link
-                  to="/review"
+                  to="/"
                   onClick={() => setMobileDrawerOpen(false)}
                   className={`px-3 py-2.5 rounded-lg text-sm font-semibold transition-all flex items-center justify-between ${
-                    isReview
+                    isWordle
                       ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
                       : 'text-[#6b6359] hover:text-[#22201d]'
                   }`}
                 >
-                  <span className="flex items-center gap-1.5">
-                    <SlidersHorizontal className="w-3.5 h-3.5" />
-                    {t('nav.review', { count: ALL_FLAGS.length })}
-                  </span>
-                  {isReview && <Check className="w-4 h-4 text-[#2d7a4d] shrink-0" />}
+                  <span>{t('nav.game1')}</span>
+                  {isWordle && <Check className="w-4 h-4 text-[#2d7a4d] shrink-0" />}
                 </Link>
-              )}
-            </nav>
+                <Link
+                  to="/oyun2"
+                  onClick={() => setMobileDrawerOpen(false)}
+                  className={`px-3 py-2.5 rounded-lg text-sm font-semibold transition-all flex items-center justify-between ${
+                    isGame2
+                      ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
+                      : 'text-[#6b6359] hover:text-[#22201d]'
+                  }`}
+                >
+                  <span>{t('nav.game2')}</span>
+                  {isGame2 && <Check className="w-4 h-4 text-[#2d7a4d] shrink-0" />}
+                </Link>
+                <Link
+                  to="/oyun3"
+                  onClick={() => setMobileDrawerOpen(false)}
+                  className={`px-3 py-2.5 rounded-lg text-sm font-semibold transition-all flex items-center justify-between ${
+                    isGame3
+                      ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
+                      : 'text-[#6b6359] hover:text-[#22201d]'
+                  }`}
+                >
+                  <span>{t('nav.game3')}</span>
+                  {isGame3 && <Check className="w-4 h-4 text-[#2d7a4d] shrink-0" />}
+                </Link>
+                {import.meta.env.DEV && (
+                  <Link
+                    to="/review"
+                    onClick={() => setMobileDrawerOpen(false)}
+                    className={`px-3 py-2.5 rounded-lg text-sm font-semibold transition-all flex items-center justify-between ${
+                      isReview
+                        ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
+                        : 'text-[#6b6359] hover:text-[#22201d]'
+                    }`}
+                  >
+                    <span className="flex items-center gap-1.5">
+                      <SlidersHorizontal className="w-3.5 h-3.5" />
+                      {t('nav.review', { count: ALL_FLAGS.length })}
+                    </span>
+                    {isReview && <Check className="w-4 h-4 text-[#2d7a4d] shrink-0" />}
+                  </Link>
+                )}
+              </nav>
+            </div>
+
+            <div>
+              <div className="text-[11px] font-bold uppercase tracking-wider text-[#8a8073] px-2 pb-1.5 flex items-center gap-1.5">
+                <Globe className="w-3.5 h-3.5" />
+                <span>{t('languages.label')}</span>
+              </div>
+              <div
+                role="radiogroup"
+                aria-label={t('languages.label')}
+                className="grid grid-cols-3 gap-1 bg-[#ede5d5]/70 p-1.5 rounded-xl border border-[#dfd5c2]"
+              >
+                {SUPPORTED_LOCALES.map((code) => {
+                  const selected = code === locale;
+                  return (
+                    <button
+                      key={code}
+                      type="button"
+                      role="radio"
+                      aria-checked={selected}
+                      onClick={() => setLocale(code)}
+                      className={`px-2.5 py-2 rounded-lg text-xs font-semibold transition-all flex items-center justify-center gap-1 cursor-pointer ${
+                        selected
+                          ? 'bg-[#fffdf9] text-[#22201d] shadow-xs'
+                          : 'text-[#6b6359] hover:text-[#22201d]'
+                      }`}
+                    >
+                      <span>{LOCALES[code].meta.name}</span>
+                      {selected && <Check className="w-3.5 h-3.5 text-[#2d7a4d] shrink-0" />}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            {activeGame && (
+              <button
+                type="button"
+                onClick={() => {
+                  setMobileDrawerOpen(false);
+                  onOpenBugReport();
+                }}
+                className="w-full px-3 py-2.5 rounded-xl bg-[#fffdf9] hover:bg-[#ede5d5] border border-[#dfd5c2] text-sm font-semibold text-[#22201d] flex items-center gap-2 transition-colors cursor-pointer"
+              >
+                <Bug className="w-4 h-4 text-[#6b6359] shrink-0" />
+                <span>{t('nav.reportBug')}</span>
+              </button>
+            )}
           </div>
         )}
       </header>

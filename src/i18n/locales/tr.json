@@ -75,8 +75,7 @@
     "lowerAria": "Hedefte daha az",
     "differentBandDirection": "Şerit yönü farklı",
     "differentCrossType": "Haç türü farklı",
-    "none": "Yok",
-    "noSymbols": "Sembolsüz"
+    "none": "Yok"
   },
   "colors": {
     "red": "Kırmızı",
@@ -231,7 +230,22 @@
       "ruleLayoutTitle": "• Biçim Aileleri:",
       "ruleLayoutPrefix": " Yatay/dikey şeritlerde şerit sayısı önemsenmez. Yatay, dikey ve çapraz şeritler aynı ailededir (birbirine ",
       "ruleLayoutYellow": "Sarı",
-      "ruleLayoutSuffix": " verir); haç türleri de kendi aralarında sarı verir."
+      "ruleLayoutSuffix": " verir); haç türleri de kendi aralarında sarı verir.",
+      "viewExampleGame": "Örnek Oyunu Gör"
+    },
+    "welcome": {
+      "title": "Nasıl Oynanır?",
+      "subtitle": "Gizli bayrağı 6 ipucu sütunuyla tahmin et. İşte örnek bir oyun:",
+      "legendGreen": "Yeşil = Aynı",
+      "legendYellow": "Sarı = Yakın / Ortak",
+      "legendRed": "Kırmızı = Farklı",
+      "legendGray": "Gri = Sayı ↑↓",
+      "exampleBadge": "Örnek Oyun",
+      "targetLabel": "Hedef:",
+      "solvedIn": "{{count}} tahminde bulundu",
+      "guessColumn": "Tahmin",
+      "footerHint": "Her tahmin sonrası renk ve ok ipuçlarını takip ederek hedef bayrağa ulaş.",
+      "startPlaying": "Oyuna Başla"
     }
   },
   "chain": {

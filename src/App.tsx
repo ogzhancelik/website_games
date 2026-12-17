@@ -11,18 +11,46 @@ import { ChainHelpModal } from './games/game2/ChainHelpModal';
 import { ChainPage } from './games/game2/ChainPage';
 import { useChainStore } from './games/game2/store';
 import { HelpModal } from './games/wordle/HelpModal';
+import { WelcomeDemoModal } from './games/wordle/WelcomeDemoModal';
 import { WordlePage } from './games/wordle/WordlePage';
 import { useWordleStore } from './games/wordle/store';
 import { useI18n } from './i18n';
 import { ReviewPage } from './review/ReviewPage';
+
+const WELCOME_SEEN_KEY = 'flagsle_welcome_demo_seen_v1';
+
+function hasSeenWelcomeDemo(): boolean {
+  try {
+    return typeof window !== 'undefined' && window.localStorage.getItem(WELCOME_SEEN_KEY) === '1';
+  } catch {
+    return false;
+  }
+}
+
+function markWelcomeDemoSeen(): void {
+  try {
+    if (typeof window !== 'undefined') {
+      window.localStorage.setItem(WELCOME_SEEN_KEY, '1');
+    }
+  } catch {
+    // ignore storage errors
+  }
+}
 
 function AppShell() {
   const { t } = useI18n();
   const [helpOpen, setHelpOpen] = useState(false);
   const [bugReportOpen, setBugReportOpen] = useState(false);
   const location = useLocation();
+  const isWordle = location.pathname === '/' || location.pathname === '/wordle';
   const isGame2 = location.pathname === '/oyun2';
   const isGame3 = location.pathname === '/oyun3';
+  const [welcomeOpen, setWelcomeOpen] = useState(() => isWordle && !hasSeenWelcomeDemo());
+
+  const handleCloseWelcome = () => {
+    markWelcomeDemoSeen();
+    setWelcomeOpen(false);
+  };
 
   const mode = useGameModeStore((s) => s.mode);
   const daily = useGameModeStore((s) => s.daily);
@@ -85,8 +113,13 @@ function AppShell() {
       ) : isGame3 ? (
         <CountryHelpModal open={helpOpen} onClose={() => setHelpOpen(false)} />
       ) : (
-        <HelpModal open={helpOpen} onClose={() => setHelpOpen(false)} />
+        <HelpModal
+          open={helpOpen}
+          onClose={() => setHelpOpen(false)}
+          onOpenDemo={() => setWelcomeOpen(true)}
+        />
       )}
+      <WelcomeDemoModal open={welcomeOpen} onClose={handleCloseWelcome} />
       <BugReportModal open={bugReportOpen} onClose={() => setBugReportOpen(false)} />
     </div>
   );

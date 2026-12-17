@@ -75,8 +75,7 @@
     "lowerAria": "Target has fewer",
     "differentBandDirection": "Different band direction",
     "differentCrossType": "Different cross type",
-    "none": "None",
-    "noSymbols": "No symbols"
+    "none": "None"
   },
   "colors": {
     "red": "Red",
@@ -231,7 +230,22 @@
       "ruleLayoutTitle": "• Layout Families:",
       "ruleLayoutPrefix": " Band count is ignored for horizontal/vertical bands. Horizontal, vertical, and diagonal bands share a family (giving ",
       "ruleLayoutYellow": "Yellow",
-      "ruleLayoutSuffix": "); cross types also give yellow to each other."
+      "ruleLayoutSuffix": "); cross types also give yellow to each other.",
+      "viewExampleGame": "View Example Game"
+    },
+    "welcome": {
+      "title": "How to Play",
+      "subtitle": "Find the mystery flag using 6 clue columns. Here is a quick example:",
+      "legendGreen": "Green = Exact",
+      "legendYellow": "Yellow = Close / Shared",
+      "legendRed": "Red = No match",
+      "legendGray": "Gray = Count ↑↓",
+      "exampleBadge": "Example Game",
+      "targetLabel": "Target:",
+      "solvedIn": "Solved in {{count}}",
+      "guessColumn": "Guess",
+      "footerHint": "Follow the color and arrow clues after each guess to narrow down the target flag.",
+      "startPlaying": "Start Playing"
     }
   },
   "chain": {

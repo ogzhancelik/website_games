@@ -75,8 +75,7 @@
     "lowerAria": "El objetivo tiene menos",
     "differentBandDirection": "Dirección de franjas distinta",
     "differentCrossType": "Tipo de cruz distinto",
-    "none": "Ninguno",
-    "noSymbols": "Sin símbolos"
+    "none": "Ninguno"
   },
   "colors": {
     "red": "Rojo",
@@ -231,7 +230,22 @@
       "ruleLayoutTitle": "• Familias de Diseño:",
       "ruleLayoutPrefix": " En franjas horizontales/verticales no importa la cantidad. Las franjas horizontales, verticales y diagonales pertenecen a la misma familia (dan ",
       "ruleLayoutYellow": "Amarillo",
-      "ruleLayoutSuffix": "); los tipos de cruz también se dan amarillo entre sí."
+      "ruleLayoutSuffix": "); los tipos de cruz también se dan amarillo entre sí.",
+      "viewExampleGame": "Ver Partida de Ejemplo"
+    },
+    "welcome": {
+      "title": "¿Cómo Jugar?",
+      "subtitle": "Adivina la bandera oculta usando 6 columnas de pistas. Aquí tienes un ejemplo:",
+      "legendGreen": "Verde = Exacto",
+      "legendYellow": "Amarillo = Cerca / Común",
+      "legendRed": "Rojo = Sin coincidencia",
+      "legendGray": "Gris = Cantidad ↑↓",
+      "exampleBadge": "Partida de Ejemplo",
+      "targetLabel": "Objetivo:",
+      "solvedIn": "Resuelto en {{count}}",
+      "guessColumn": "Intento",
+      "footerHint": "Sigue las pistas de color y flechas tras cada intento hasta encontrar la bandera objetivo.",
+      "startPlaying": "Empezar a Jugar"
     }
   },
   "chain": {

@@ -1,13 +1,14 @@
-import { X } from 'lucide-react';
+import { Play, X } from 'lucide-react';
 import { MAX_GUESSES } from '../../core/config';
 import { useI18n } from '../../i18n';
 
 interface HelpModalProps {
   open: boolean;
   onClose: () => void;
+  onOpenDemo?: () => void;
 }
 
-export function HelpModal({ open, onClose }: HelpModalProps) {
+export function HelpModal({ open, onClose, onOpenDemo }: HelpModalProps) {
   const { t } = useI18n();
 
   if (!open) return null;
@@ -84,6 +85,22 @@ export function HelpModal({ open, onClose }: HelpModalProps) {
             {t('wordle.help.ruleLayoutSuffix')}
           </li>
         </ul>
+
+        {onOpenDemo && (
+          <div className="flex justify-end pt-1">
+            <button
+              type="button"
+              onClick={() => {
+                onClose();
+                onOpenDemo();
+              }}
+              className="px-4 py-2 rounded-xl bg-[#22201d] hover:bg-[#383530] text-[#fffdf9] text-xs sm:text-sm font-semibold inline-flex items-center gap-1.5 transition-colors cursor-pointer"
+            >
+              <Play className="w-3.5 h-3.5 fill-current" />
+              <span>{t('wordle.help.viewExampleGame')}</span>
+            </button>
+          </div>
+        )}
       </div>
     </div>
   );

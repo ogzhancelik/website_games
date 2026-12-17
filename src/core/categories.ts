@@ -166,7 +166,6 @@ export function getCategoryRegistry(locale: Locale = 'tr'): Record<string, Categ
             categoryId: 'symbols',
             verdict: 'match',
             primaryText: cmp.none,
-            secondaryText: cmp.noSymbols,
             overlapCount: 0,
           };
         }
