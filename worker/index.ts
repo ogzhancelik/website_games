@@ -18,6 +18,7 @@ interface Env {
   ASSETS: AssetsBinding;
   DB?: D1Database;
   DISCORD_WEBHOOK_URL?: string;
+  SLACK_WEBHOOK_URL?: string;
 }
 
 interface DailyOverrideRow {
@@ -28,6 +29,10 @@ interface DailyOverrideRow {
 }
 
 const VALID_CATEGORIES = new Set(['general', 'data', 'gameplay', 'ui', 'other']);
+
+function escapeSlackMrkdwn(value: string): string {
+  return value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
 
 function jsonResponse(body: unknown, status = 200, extraHeaders?: Record<string, string>): Response {
   return new Response(JSON.stringify(body), {
@@ -179,6 +184,89 @@ async function handleBugReport(request: Request, env: Env): Promise<Response> {
       console.error(
         JSON.stringify({
           event: 'bug_report_discord_failed',
+          id: reportId,
+          error: err instanceof Error ? err.message : String(err),
+        }),
+      );
+    }
+  }
+
+  if (env.SLACK_WEBHOOK_URL) {
+    try {
+      const fields: Array<{ type: 'mrkdwn'; text: string }> = [
+        { type: 'mrkdwn', text: `*Kategori:*\n\`${escapeSlackMrkdwn(category.toUpperCase())}\`` },
+        { type: 'mrkdwn', text: `*Oyun:*\n${escapeSlackMrkdwn(game || 'Unknown')}` },
+      ];
+      if (email) {
+        fields.push({ type: 'mrkdwn', text: `*E-posta:*\n${escapeSlackMrkdwn(email)}` });
+      }
+      if (locale) {
+        fields.push({ type: 'mrkdwn', text: `*Dil:*\n${escapeSlackMrkdwn(locale)}` });
+      }
+
+      const metaParts = [
+        `ID: \`${reportId}\``,
+        viewport ? escapeSlackMrkdwn(viewport) : null,
+        pageUrl ? escapeSlackMrkdwn(pageUrl) : null,
+      ].filter(Boolean);
+
+      const fallbackText = `[Flagsle Feedback] ${category.toUpperCase()} — ${game || 'Unknown'}: ${description}`.slice(
+        0,
+        300,
+      );
+
+      const slackRes = await fetch(env.SLACK_WEBHOOK_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          text: fallbackText,
+          blocks: [
+            {
+              type: 'header',
+              text: {
+                type: 'plain_text',
+                text: `Flagsle Feedback — ${category.toUpperCase()}`.slice(0, 150),
+              },
+            },
+            {
+              type: 'section',
+              fields,
+            },
+            {
+              type: 'section',
+              text: {
+                type: 'mrkdwn',
+                text: `*Mesaj:*\n${escapeSlackMrkdwn(description)}`,
+              },
+            },
+            {
+              type: 'context',
+              elements: [
+                {
+                  type: 'mrkdwn',
+                  text: metaParts.join(' · ').slice(0, 2900),
+                },
+              ],
+            },
+          ],
+        }),
+      });
+
+      if (!slackRes.ok) {
+        const bodyText = await slackRes.text().catch(() => '');
+        console.error(
+          JSON.stringify({
+            event: 'bug_report_slack_failed',
+            id: reportId,
+            status: slackRes.status,
+            body: bodyText.slice(0, 500),
+          }),
+        );
+      }
+    } catch (err) {
+      console.error(
+        JSON.stringify({
+          event: 'bug_report_slack_failed',
           id: reportId,
           error: err instanceof Error ? err.message : String(err),
         }),
