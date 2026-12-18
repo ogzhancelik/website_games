@@ -22,16 +22,21 @@ function isLocale(value: string | null | undefined): value is Locale {
 }
 
 function detectInitialLocale(): Locale {
-  if (typeof window === 'undefined') return 'tr';
+  if (typeof window === 'undefined') return 'en';
   try {
     const stored = window.localStorage.getItem(STORAGE_KEY);
     if (isLocale(stored)) return stored;
   } catch {
     // ignore storage access errors
   }
-  const browserLang = window.navigator.language?.slice(0, 2).toLowerCase();
-  if (isLocale(browserLang)) return browserLang;
-  return 'tr';
+  const browserLanguages = window.navigator.languages?.length
+    ? window.navigator.languages
+    : [window.navigator.language];
+  for (const lang of browserLanguages) {
+    const code = lang?.slice(0, 2).toLowerCase();
+    if (isLocale(code)) return code;
+  }
+  return 'en';
 }
 
 function applyDocumentLocale(locale: Locale) {
