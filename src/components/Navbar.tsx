@@ -2,7 +2,6 @@ import {
   Bug,
   Calendar,
   Check,
-  Eye,
   Flag as FlagIcon,
   Globe,
   HelpCircle,
@@ -123,28 +122,18 @@ export function Navbar({ onOpenHelp, onOpenBugReport }: NavbarProps) {
   const { mode, endlessUnlocked, setMode } = useGameModeStore();
 
   const activeGame: {
-    status: string;
     onNewGame: () => void;
-    onGiveUp?: () => void;
-    giveUpLabel?: string;
-    giveUpTitle?: string;
   } | null = isWordle
       ? {
-        status: wordle.status,
         onNewGame: () => wordle.startNewGame(),
       }
       : isGame2
         ? {
-          status: chain.status,
           onNewGame: () => chain.startNewGame(),
         }
         : isGame3
           ? {
-            status: countryWordle.status,
             onNewGame: () => countryWordle.startNewGame(),
-            onGiveUp: countryWordle.giveUp,
-            giveUpLabel: t('nav.showAnswer'),
-            giveUpTitle: t('nav.showCountryAnswerTitle'),
           }
           : null;
 
@@ -241,19 +230,6 @@ export function Navbar({ onOpenHelp, onOpenBugReport }: NavbarProps) {
                 >
                   <Bug className="w-4 h-4" />
                 </button>
-
-                {activeGame.status === 'playing' && activeGame.onGiveUp && (
-                  <button
-                    type="button"
-                    onClick={activeGame.onGiveUp}
-                    aria-label={activeGame.giveUpLabel}
-                    className="p-2 sm:px-3 sm:py-2 rounded-xl bg-[#fffdf9] hover:bg-[#fbeae5] border border-[#dfd5c2] hover:border-[#e3b5a8] text-sm font-semibold text-[#9e3521] flex items-center gap-1.5 transition-colors cursor-pointer"
-                    title={activeGame.giveUpTitle}
-                  >
-                    <Eye className="w-4 h-4" />
-                    <span className="hidden sm:inline">{activeGame.giveUpLabel}</span>
-                  </button>
-                )}
 
                 {endlessUnlocked && (
                   <div
