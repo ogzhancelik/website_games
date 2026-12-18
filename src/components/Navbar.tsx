@@ -19,6 +19,7 @@ import { useCountryWordleStore } from '../games/country-wordle/store';
 import { useChainStore } from '../games/game2/store';
 import { useWordleStore } from '../games/wordle/store';
 import { LOCALES, SUPPORTED_LOCALES, useI18n, type Locale } from '../i18n';
+import { NotificationButton } from './NotificationButton';
 
 interface NavbarProps {
   onOpenHelp: () => void;
@@ -221,6 +222,10 @@ export function Navbar({ onOpenHelp, onOpenBugReport }: NavbarProps) {
                   <HelpCircle className="w-4 h-4" />
                 </button>
 
+                <div className="hidden md:block">
+                  <NotificationButton variant="icon" />
+                </div>
+
                 <button
                   type="button"
                   onClick={onOpenBugReport}
@@ -381,17 +386,20 @@ export function Navbar({ onOpenHelp, onOpenBugReport }: NavbarProps) {
             </div>
 
             {activeGame && (
-              <button
-                type="button"
-                onClick={() => {
-                  setMobileDrawerOpen(false);
-                  onOpenBugReport();
-                }}
-                className="w-full px-3 py-2.5 rounded-xl bg-[#fffdf9] hover:bg-[#ede5d5] border border-[#dfd5c2] text-sm font-semibold text-[#22201d] flex items-center gap-2 transition-colors cursor-pointer"
-              >
-                <Bug className="w-4 h-4 text-[#6b6359] shrink-0" />
-                <span>{t('nav.reportBug')}</span>
-              </button>
+              <div className="space-y-2">
+                <NotificationButton variant="drawer" />
+                <button
+                  type="button"
+                  onClick={() => {
+                    setMobileDrawerOpen(false);
+                    onOpenBugReport();
+                  }}
+                  className="w-full px-3 py-2.5 rounded-xl bg-[#fffdf9] hover:bg-[#ede5d5] border border-[#dfd5c2] text-sm font-semibold text-[#22201d] flex items-center gap-2 transition-colors cursor-pointer"
+                >
+                  <Bug className="w-4 h-4 text-[#6b6359] shrink-0" />
+                  <span>{t('nav.reportBug')}</span>
+                </button>
+              </div>
             )}
           </div>
         )}

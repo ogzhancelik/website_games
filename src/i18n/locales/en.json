@@ -658,5 +658,16 @@
     "nextDailyIn": "Next puzzle:",
     "playEndless": "Endless Mode",
     "endlessUnlockedToast": "Endless mode unlocked!"
+  },
+  "notifications": {
+    "ariaLabel": "Daily notification settings",
+    "title": "Daily Reminder",
+    "subtitle": "Get a browser notification at 12:00 PM your local time when new puzzles arrive.",
+    "enable": "Enable Notifications",
+    "disable": "Disable Notifications",
+    "activeStatus": "Active · 12:00 PM ({{timeZone}})",
+    "deniedHint": "Notifications are blocked in your browser. You can re-enable them from the site settings in your address bar.",
+    "iosHint": "On iPhone/iPad, tap Share → \"Add to Home Screen\" and open Flagsle from your Home Screen to enable notifications.",
+    "errorGeneric": "Could not update notification settings. Please try again."
   }
 }

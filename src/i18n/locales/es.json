@@ -658,5 +658,16 @@
     "nextDailyIn": "Próximo reto:",
     "playEndless": "Modo Infinito",
     "endlessUnlockedToast": "¡Modo infinito activado!"
+  },
+  "notifications": {
+    "ariaLabel": "Ajustes de notificaciones diarias",
+    "title": "Recordatorio Diario",
+    "subtitle": "Recibe una notificación del navegador a las 12:00 hora local cuando lleguen los nuevos retos.",
+    "enable": "Activar Notificaciones",
+    "disable": "Desactivar Notificaciones",
+    "activeStatus": "Activo · 12:00 ({{timeZone}})",
+    "deniedHint": "Las notificaciones están bloqueadas en tu navegador. Puedes volver a permitirlas desde los ajustes del sitio en la barra de direcciones.",
+    "iosHint": "En iPhone/iPad, pulsa Compartir → \"Añadir a pantalla de inicio\" y abre Flagsle desde allí para activar las notificaciones.",
+    "errorGeneric": "No se pudo actualizar la configuración de notificaciones. Inténtalo de nuevo."
   }
 }

@@ -13,6 +13,7 @@
     "data:colors": "tsx scripts/extract-colors.ts",
     "data:curate": "tsx scripts/curate-flags.ts",
     "data:countries": "tsx scripts/build-country-stats.ts",
+    "push:vapid": "tsx scripts/generate-vapid.ts",
     "validate": "tsx scripts/validate.ts"
   },
   "dependencies": {

@@ -658,5 +658,16 @@
     "nextDailyIn": "Yeni oyun:",
     "playEndless": "Sonsuz Mod",
     "endlessUnlockedToast": "Sonsuz mod aktif edildi!"
+  },
+  "notifications": {
+    "ariaLabel": "Günlük bildirim ayarları",
+    "title": "Günlük Hatırlatıcı",
+    "subtitle": "Yeni oyun geldiğinde yerel saatle öğlen 12:00'de tarayıcı bildirimi al.",
+    "enable": "Bildirimleri Aç",
+    "disable": "Bildirimleri Kapat",
+    "activeStatus": "Aktif · 12:00 ({{timeZone}})",
+    "deniedHint": "Tarayıcı bildirim izni engellenmiş. Adres çubuğundaki site ayarlarından bildirimlere izin verebilirsiniz.",
+    "iosHint": "iPhone/iPad'de bildirim almak için Paylaş menüsünden \"Ana Ekrana Ekle\" deyip uygulamayı ana ekrandan açın.",
+    "errorGeneric": "Bildirim ayarı güncellenemedi. Lütfen tekrar deneyin."
   }
 }
